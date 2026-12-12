@@ -1,6 +1,6 @@
 # Section 02 — Installation et préparation de l'environnement Docker sous Ubuntu
 
-Statut : en conception ; progression validée le 12/12/2026, aucune manipulation exécutée. Support oral formateur à élaborer par micro-unités après réception et examen du simulateur indépendant 01, développé dans le projet du site SORIA Académie. La progression ci-dessous reste une base à rapprocher du fonctionnement réel du modèle. Les résultats attendus ne sont pas des preuves.
+Statut : support formateur HTML livré pour relecture après approbation du modèle 01 v2 ; aucune manipulation Docker réelle exécutée. Support oral formateur à élaborer par micro-unités après réception et examen du simulateur indépendant 01, développé dans le projet du site SORIA Académie. La progression ci-dessous reste une base à rapprocher du fonctionnement réel du modèle. Les résultats attendus ne sont pas des preuves.
 
 ## Progression retenue
 | Unité | Sujet | État |
@@ -23,4 +23,7 @@ Statut : en conception ; progression validée le 12/12/2026, aucune manipulation
 - VM, version Ubuntu, droits, version Docker et compatibilité à confirmer. Vérifier le catalogue pour la version annoncée (29.9.3), sans la présenter comme vérifiée. Aucune commande réelle déclenchée par l'application web.
 
 ## Coordination avec le simulateur 01
-Le modèle 01 est distinct de la section 01 introductive déjà clôturée. Il couvre l'installation Docker, le premier conteneur et l'architecture. Attendre la transmission de sa version fonctionnelle avant de poursuivre le support formateur. Le PDF participant ultérieur contiendra son lien réel et les commandes essentielles. URL non encore connue, aucune validation du modèle à ce jour.
+Le modèle 01 est distinct de la section 01 introductive déjà clôturée. Il couvre l'installation Docker, le premier conteneur et l'architecture. Le modèle 01 v2 a été approuvé par le formateur ; le PDF participant ultérieur contiendra son lien réel et les commandes essentielles. URL non encore connue ; validation de simulation distincte des tests de lab.
+
+## Livraison formateur — modèle 01 v2
+Support local Docker_Ansible_Section_02_Formateur.html (22 écrans), non publié dans le dépôt public. L'ordre est 2.1 Ubuntu (3 min), 2.2 APT (8 min), 2.3 installation et contrôle (8–11 min, dont hello-world comme test technique), 2.4 Nginx/cycle de vie (20 min), 2.5 architecture après pratique (9–11 min), synthèse (1 min). Total indicatif 49–54 min, marge 5–10 min. Capture du modèle v2 et repères A/B/C ; commandes et scripts indépendants, notes dépliables, diagnostic PREP. Nginx est le premier serveur web, pas le premier conteneur si hello-world exécuté. Le parcours Nginx commence par pull explicite, puis run, ps, HTTP, inspect, logs, stop/start/restart, rm, nouvelle instance, nettoyage ; image conservée. Les neuf phases internes sont explorées après la pratique. Navigation, zoom et projection du document testés dans Chromium ; aucune preuve de lab réel. Version finale du support à valider par le formateur.
