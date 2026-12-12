@@ -48,3 +48,6 @@ Le modèle 01 v2 est un modèle architectural interactif sans terminal émulé. 
 
 ## Repères section 03 / modèle 02
 Support formateur HTML livré pour relecture. Le futur PDF reprendra la séquence réelle A/B/C/D, les fichiers complets hello.sh, .dockerignore, Dockerfile, main.c, Dockerfile.single et Dockerfile.multi, les commandes, les contrôles et les résultats attendus. Lien contextuel du modèle 02 v1 à renseigner après publication vérifiée. Le registre HTTP local est limité au lab isolé ; la variante registre privé distant TLS et authentifié reste à confirmer et tester. Les résultats réels, tailles, versions et digests devront être consignés avant validation. Aucun PDF commencé.
+
+## Repères section 04 / modèle 03
+Support formateur HTML livré pour relecture. Le futur PDF reprendra la séquence réelle A/B/C/D : couche inscriptible et persistance, volume nommé et partage, bind mount Nginx RO/RW, NFSv4 entre deux hôtes Docker. Inclure les commandes, options, contrôles et résultats attendus, et un lien contextuel vers le modèle 03 après publication vérifiée. Séparer la configuration serveur NFS PREP des opérations CLASS, documenter la topologie réelle et les droits validés. Les IP documentaires du modèle ne sont pas déployables telles quelles. Aucune preuve de TP réel ni PDF commencé.
