@@ -56,3 +56,9 @@
 
 ## Trois ressources complémentaires
 Le support formateur HTML, le support participant autonome (PDF ou HTML, à décider) et l'application interactive sur le site du formateur sont distincts et synchronisés par le référentiel commun. Le support participant contient les commandes essentielles et des liens contextuels vers l'application. Le support formateur reste séparé, sans notes privées diffusées aux participants.
+
+## Simulateurs indépendants — nouvelle organisation validée le 12/12/2026
+- Remplacer le projet d'une application unique couvrant les trois jours par des simulateurs indépendants, intégrés à la collection « Simulateurs » du site SORIA Académie. Chaque simulateur possède son moteur d'état, son URL, ses tests et sa publication indépendants ; mutualiser le design, les composants, le terminal simulé et les mécanismes d'animation.
+- Ordre de travail obligatoire à partir du modèle 01 : le simulateur est conçu dans le projet de développement du site ; le formateur transmet ensuite son résultat (URL, code ou captures et déroulé) à ce projet. Examiner son fonctionnement réel et ses limites, puis concevoir ici le support formateur correspondant, par micro-unités. Ne pas anticiper le support d'un modèle non transmis.
+- Le support participant PDF autonome reste prévu en complément des simulateurs. Ajouter des liens contextuels vers leurs URL réelles une fois publiées ; ne pas inventer d'adresses. Ne pas commencer le PDF avant instruction.
+- Le découpage provisoire des neuf modèles est dans SUPPORT_PARTICIPANT.md. Préserver la couverture du catalogue, notamment l'orchestration et les commandes ad hoc. La numérotation des modèles est distincte de celle des sections du support formateur. Ces décisions remplacent les consignes antérieures relatives à l'application monolithique et à la conception parallèle des supports.
