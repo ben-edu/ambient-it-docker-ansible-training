@@ -28,21 +28,21 @@ Prototyper avec Google AI Studio Build un support participant interactif et auto
 Le support participant PDF ou HTML reste une ressource distincte et autonome, avec notions, TP, commandes et configurations. L'application interactive est intégrée au site du formateur et accessible par des liens contextuels depuis le support, idéalement vers les étapes précises. Ne pas remplacer le document par l'application. URL et format final à définir après réalisation et validation.
 
 ## Nouvelle architecture des simulateurs — 12/12/2026
-Le support participant PDF autonome est maintenu. Il renverra, aux endroits pertinents, vers les simulateurs indépendants publiés dans la collection Simulateurs de SORIA Académie. Les URL restent à renseigner après publication vérifiée. Le projet de développement du site produit les simulateurs en premier ; le présent projet construit ensuite le support formateur correspondant. Le PDF sera conçu ultérieurement sur instruction du formateur.
+Le support participant PDF autonome est maintenu. Il renverra, aux endroits pertinents, vers les simulateurs indépendants publiés dans la collection Simulateurs de SORIA Académie. Les URL restent à renseigner après publication vérifiée. Le présent projet construit les simulateurs et les supports formateur correspondants ; le projet de développement du site intègre les simulateurs après transmission. Le PDF sera conçu ultérieurement sur instruction du formateur.
 
 | Modèle | Sujet | Jour | URL / statut |
 |---|---|---|---|
 | 01 | Installation, architecture Docker & premier conteneur | J1 | Modèle v2 approuvé ; URL publique à renseigner |
-| 02 | Images, Dockerfile, Registry & Multi-stage build | J1 | À renseigner |
-| 03 | Volumes, Bind mounts & NFS | J1 | À renseigner |
-| 04 | Docker Networking & HAProxy | J1 | À renseigner |
+| 02 | Images, Dockerfile, Registry & Multi-stage build | J1 | v1 livré ; URL à renseigner |
+| 03 | Volumes, Bind mounts & NFS | J1 | v1 livré ; URL à renseigner |
+| 04 | Docker Networking & HAProxy | J1 | v1 livré ; URL à renseigner |
 | 05 | Docker Compose | J2 | À renseigner |
 | 06 | Architecture Ansible & Inventaires | J2 | À renseigner |
 | 07 | Playbooks, Tasks & Facts | J3 | À renseigner |
 | 08 | Ansible Vault & gestion des erreurs | J3 | À renseigner |
 | 09 | Automatisation Docker avec Ansible | J3 | À renseigner |
 
-Découpage proposé par le formateur, évolutif. Vérifier la couverture complète du catalogue au fil de la conception, notamment orchestration, installation Ansible, ad hoc, inspection/redémarrage des conteneurs et évaluation. Chaque simulateur a son propre moteur de simulation, adresse, tests et publication ; mutualiser design, composants, terminal et système d'animation. Simulation distincte des opérations réelles. Le PDF conserve les commandes, configurations et résultats attendus même sans accès au site.
+Découpage proposé par le formateur, évolutif. Vérifier la couverture complète du catalogue au fil de la conception, notamment orchestration, installation Ansible, ad hoc, inspection/redémarrage des conteneurs et évaluation. Chaque simulateur a son propre moteur de simulation, adresse, tests et publication ; mutualiser design, composants graphiques, inspecteur et système d'animation ; aucun terminal simulé. Simulation distincte des opérations réelles. Le PDF conserve les commandes, configurations et résultats attendus même sans accès au site.
 
 Le modèle 01 v2 est un modèle architectural interactif sans terminal émulé. Les commandes et la configuration restent contextuelles ; les manipulations sont faites dans Ubuntu. Le futur PDF devra reprendre le parcours réel du support formateur section 02, avec lien public vérifié et sans dépendre de l'accès au modèle. Aucun PDF commencé.
 
@@ -51,3 +51,6 @@ Support formateur HTML livré pour relecture. Le futur PDF reprendra la séquenc
 
 ## Repères section 04 / modèle 03
 Support formateur HTML livré pour relecture. Le futur PDF reprendra la séquence réelle A/B/C/D : couche inscriptible et persistance, volume nommé et partage, bind mount Nginx RO/RW, NFSv4 entre deux hôtes Docker. Inclure les commandes, options, contrôles et résultats attendus, et un lien contextuel vers le modèle 03 après publication vérifiée. Séparer la configuration serveur NFS PREP des opérations CLASS, documenter la topologie réelle et les droits validés. Les IP documentaires du modèle ne sont pas déployables telles quelles. Aucune preuve de TP réel ni PDF commencé.
+
+## Repères section 05 / modèle 04
+Support formateur HTML livré pour relecture. Le futur PDF reprendra la séquence réelle A/B/C/D : drivers, bridge personnalisé et DNS, publication de ports, deux Nginx et HAProxy (pages distinctes, bind mounts RO, fichier haproxy.cfg complet, contrôle de syntaxe, round robin, health checks et reprise). Conserver le dossier ~/docker-model04 pour Compose. Inclure les commandes et options essentielles, résultats attendus, vérifications et diagnostic ; lien du modèle 04 à renseigner après publication vérifiée. Voir [SECTION_05.md](SECTION_05.md). Le PDF reste à rédiger sur instruction ; aucun résultat de TP réel confirmé.
