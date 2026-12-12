@@ -11,13 +11,13 @@
 | J1 | [03 — Images, Dockerfile, Registry, Multi-stage](docs/pedagogy/SECTION_03.md) | 02 v1 | Livré ; poursuite demandée | Livré | À tester | 69 min |
 | J1 | [04 — Persistance, volumes, bind, NFS](docs/pedagogy/SECTION_04.md) | 03 v1 | Livré ; poursuite demandée | Livré | À tester | 75 min |
 | J1 | [05 — Networking & HAProxy](docs/pedagogy/SECTION_05.md) | 04 v1 | Livré ; poursuite demandée | Livré pour relecture | À tester | 82 min |
-| J2 | [06 — Docker Compose et orchestration](docs/pedagogy/SECTION_06.md) | 05 v1 | Livré pour relecture | À concevoir | À tester | À estimer |
+| J2 | [06 — Docker Compose et orchestration](docs/pedagogy/SECTION_06.md) | 05 v1 | Livré ; poursuite demandée | Livré pour relecture | À tester | 81 min |
 | J2 | 07 — Architecture Ansible et inventaires | 06 | À concevoir | À concevoir | À tester | À estimer |
 | J3 | 08 — Playbooks, Tasks et Facts | 07 | À concevoir | À concevoir | À tester | À estimer |
 | J3 | 09 — Vault et gestion des erreurs | 08 | À concevoir | À concevoir | À tester | À estimer |
 | J3 | 10 — Automatisation Docker avec Ansible | 09 | À concevoir | À concevoir | À tester | À estimer |
 
-Numéros des sections 06–10 prévisionnels. La demande de poursuivre autorise la conception suivante sans impliquer une validation technique ou une approbation explicite de tous les livrables. 5/9 modèles livrés ; 5/10 sections formateur prévisionnelles livrées. Cela ne représente pas un pourcentage d'achèvement des 21 h.
+Numéros des sections 06–10 prévisionnels. La demande de poursuivre autorise la conception suivante sans impliquer une validation technique ou une approbation explicite de tous les livrables. 5/9 modèles livrés ; 6/10 sections formateur prévisionnelles livrées. Cela ne représente pas un pourcentage d'achèvement des 21 h.
 
 ## Inventaire des fichiers livrés localement (non publiés dans le dépôt public)
 | Modèle | HTML + archive source (suffixe _Sources.zip) | Support HTML formateur | Tests de simulation documentés |
@@ -27,12 +27,15 @@ Numéros des sections 06–10 prévisionnels. La demande de poursuivre autorise 
 | 02 | SORIA_Docker_Modele_02_v1.html | Docker_Ansible_Section_03_Formateur.html | 16 assertions, 25 phases |
 | 03 | SORIA_Docker_Modele_03_v1.html | Docker_Ansible_Section_04_Formateur.html | 64 assertions, 26 phases |
 | 04 | SORIA_Docker_Modele_04_v1.html | Docker_Ansible_Section_05_Formateur.html | 58 assertions, 25 phases |
-| 05 | SORIA_Docker_Modele_05_v1.html | À concevoir | 74 assertions, 23 phases ; analyse YAML statique |
+| 05 | SORIA_Docker_Modele_05_v1.html | Docker_Ansible_Section_06_Formateur.html | 74 assertions, 23 phases ; analyse YAML statique |
 
 Les noms ci-dessus sont un inventaire, pas des liens de téléchargement. Les URL publiques SORIA Académie des cinq modèles ne sont pas confirmées. Les HTML formateur et ZIP livrés dans la conversation ne sont pas archivés dans ce dépôt public.
 
 ## Budget J1
 Sections 01–05 : 295–305 min (4 h 55–5 h 05) hors marges ; marge cumulée 35–55 min (section 02 : 5–10, sections 03–05 : 10–15 chacune), soit 330–360 min (5 h 30–6 h). Variante registre distant : 5–10 min supplémentaires. Temps de parole/pratique à mesurer ; ne pas assimiler ces estimations à un minutage réel.
+
+## Budget J2 (provisoire)
+Section 06 : 81 min hors marge, 91–96 min avec marge ; section 07 Ansible à concevoir et estimer. Temps non mesurés.
 
 ## Jalons transversaux
 - [Support participant PDF](docs/pedagogy/SUPPORT_PARTICIPANT.md) : structure définie, rédaction non commencée ; liens contextuels vers les URL vérifiées.
