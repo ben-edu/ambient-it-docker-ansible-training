@@ -47,3 +47,9 @@
 
 ## Style des visuels à partir de la section 02
 - Revenir aux schémas techniques épurés du premier projet (couches, blocs, flèches, libellés courts, couleur fonctionnelle), plutôt qu'aux infographies récentes. Conserver les visuels fixes et la progression contrôlée par le formateur.
+
+## Stratégie pratique et application participant — 12/12/2026
+- Donner le besoin en une ou deux phrases avant la manipulation, expliquer les commandes essentielles pendant leur exécution, puis interpréter le résultat et approfondir seulement selon le besoin. Garder les explications complètes dans les supports.
+- Démarrer avec des VM participantes sans Docker ni image Nginx préchargée. Installer Docker Engine puis transférer l'ancienne démonstration Nginx (1.6) dans la section 02 ; ne pas la supprimer.
+- Application web pédagogique participant à prototyper via Google AI Studio Build : installation guidée, premier conteneur, architecture et flux interactifs pilotés manuellement, commandes copiables, explications courtes et résultats attendus. La simulation ne déclenche aucune commande réelle ; les participants exécutent dans leurs VM. Les scripts formateur restent distincts et conçus par micro-unités. Les animations interactives manuelles de cette application sont autorisées, pas de motion design automatique imposé.
+- Construire le socle de l'application et le premier module seulement ; étendre au fil des validations, avec contenu versionné et vérifié en lab. Aucun secret ni accès Docker distant ; aucune dépendance à un modèle IA à l'exécution si non nécessaire.
