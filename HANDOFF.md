@@ -10,5 +10,7 @@
 
 - Stratégie validée : section 01 condensée à l'oral (20–25 min cible), explications pendant les manipulations, installation Docker sur VM initialement sans Docker, puis Nginx et architecture interactive. Application web participant via Google AI Studio Build à prototyper ; support oral formateur séparé. Voir [SECTION_02](docs/pedagogy/SECTION_02.md) et [SUPPORT_PARTICIPANT](docs/pedagogy/SUPPORT_PARTICIPANT.md).
 
+- Organisation retenue : support formateur HTML distinct ; support participant autonome PDF ou HTML avec liens contextuels vers l'application intégrée au site du formateur. URL non encore définie. La section 01 fait l'objet d'une consolidation HTML locale sur demande ; ne pas annoncer un archivage du fichier dans GitHub sans preuve.
+
 ## NEXT
 Le formateur lance le prototype Google AI Studio à partir du prompt fourni dans la conversation. Revoir le résultat et le code exporté, puis continuer le support formateur par micro-unités, à partir de la préparation APT (2.2), après validation du rythme et de 2.1. Tester les commandes et Nginx sur VM isolée, sans annoncer de succès avant preuve. Ne pas développer les modules suivants du catalogue en bloc.
