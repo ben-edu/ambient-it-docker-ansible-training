@@ -7,3 +7,16 @@
 - Ne déclarer un test réussi qu'avec preuves réelles, versions, conditions et limites. Un résultat attendu n'est pas un résultat observé. Dimensionnement des VM après mesures, pas par hypothèse.
 - Après une décision durable ou un test, mettre à jour le handoff et les preuves pertinentes. Ne pas dupliquer l'historique.
 - Dépôt public : exclure identifiants, secrets, données de participants, documents contractuels, finance et communications privées. Les sources publiques sont liées, pas recopiées intégralement. Séparer les supports diffusables des corrigés/notes confidentielles (ces derniers hors dépôt public).
+
+## Principes de conception pédagogique validés le 12/12/2026
+
+- Concevoir section par section, puis soumettre chaque section à la relecture et aux corrections du formateur. Enregistrer les supports définitifs après son accord explicite ; ne pas passer à la suivante sans son accord.
+- Utiliser dans chaque section des visuels pédagogiques utiles (schémas d'architecture, flux, diagrammes, graphiques, illustrations), adaptés au sujet et intégrés à l'explication pour le formateur comme pour les participants. Le choix du type et de la conception du visuel est délégué à l'assistant.
+- Rédiger le discours pédagogique en français très oral, conversationnel et naturel, avec des mots courants et des phrases courtes, faciles à prononcer et à dire à voix haute. Expliquer les termes techniques nécessaires sans jargon superflu.
+- Au début de chaque section et sous-section, expliciter l'objectif, le besoin, ce que l'on va faire et pourquoi ce choix est pertinent, selon le contexte. Privilégier la pratique, sans sacrifier les explications conceptuelles et techniques ni le sens des manipulations.
+- Les participants utiliseront des VM Ubuntu avec interface graphique. Les caractéristiques exactes et les ressources restent à vérifier dans les documents et par des mesures ; ne pas les présumer.
+- Préparer les VM avant la formation uniquement pour éviter les pertes de temps. Ne jamais masquer, préexécuter à l'insu des participants ou supprimer une étape qui constitue un objectif pédagogique. Séparer explicitement PREP et CLASS et documenter ce qui est préparé et pourquoi.
+- Éviter les scripts d'automatisation opaques dans le parcours normal. Les scripts de préparation/récupération d'un état de lab à une étape donnée sont réservés au secours (panne ou environnement bloqué) ; les documenter et les tester avant usage. Cette règle ne supprime pas l'apprentissage explicite des scripts ou de l'automatisation lorsque ceux-ci constituent le sujet du cours.
+- Privilégier des commandes courtes, utiles et compréhensibles ; éviter les longues chaînes, filtres, arguments et commandes sans apport pédagogique. Si une commande complexe est réellement nécessaire, expliquer son rôle et la décomposer lorsque possible.
+- Intégrer la gestion du temps à la conception et à l'exécution : privilégier les manipulations à valeur pédagogique, anticiper les temps d'attente et les incidents, sans escamoter les apprentissages.
+- Pour compléter les documents, consulter de façon ciblée les dépôts Ambient IT Kubernetes et Pilotage si un besoin concret le justifie, en distinguant les pratiques réutilisables des contraintes spécifiques à Docker & Ansible ; ne transférer aucune donnée privée dans ce dépôt public.
