@@ -12,7 +12,7 @@ Statut : conception pédagogique clôturée par décision du formateur le 12/12/
 | 1.3 | Quatre visuels fixes : 3 VM, 10 VM dans l'hypothèse d'une VM par application, maintenance et ressources, question de l'OS complet | 4–6 min |
 | 1.4 | Quatre visuels fixes : principe, contenu du conteneur, plusieurs conteneurs sur un hôte, question de l'isolation. Cinquième visuel : noyau Linux, namespaces, cgroups | 5–7 min pour le principe ; complément bref |
 | 1.5 | Pourquoi Docker ; image, conteneur, registre ; reprendre les explications de la première proposition comme demandé par le formateur | 5 min indicatives |
-Les durées ne sont pas mesurées ; le formateur adapte le discours en classe.
+Les durées ne sont pas mesurées ; objectif oral condensé de la section 01 : 20–25 min, à tester. Le script détaillé reste disponible au formateur.
 
 ## Trame pédagogique à conserver
 - Problème : le même code peut avoir un comportement différent lorsque les versions, bibliothèques et paramètres changent. Le besoin est de recréer un environnement cohérent, pas seulement de copier le code.
@@ -24,6 +24,6 @@ Les durées ne sont pas mesurées ; le formateur adapte le discours en classe.
 
 ## Décisions et exclusions
 - Pas de TP autonomes Linux avec unshare, namespaces réseau ou cgroups. Prévoir dans le futur support participant un lien vers un contenu Linux du formateur à publier (URL non disponible).
-- Ne pas reprendre l'ancienne démonstration 1.6 Nginx avant installation. L'exercice Nginx/serveur web du catalogue reste à traiter dans les sections pratiques ultérieures.
+- Décision explicite : l'ancienne 1.6 « Première démonstration pratique » (Nginx) est transférée, non supprimée, vers la [section 02](SECTION_02.md), après installation et vérification de Docker Engine. Aucun Docker préinstallé ni image Nginx préchargée sur les VM participantes. La section 01 se termine après 1.5.
 - Visuels fixes séparés et contrôlés manuellement, sans logo Ambient IT. Le style graphique demandé pour la section 02 revient aux schémas techniques épurés du premier projet de section 01, plutôt qu'aux infographies récentes.
 - Supports participant et formateur distincts ; structure participant dans [SUPPORT_PARTICIPANT.md](SUPPORT_PARTICIPANT.md).
