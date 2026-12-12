@@ -5,5 +5,11 @@
 - Le formateur a accepté le principe d'une introduction « Pourquoi Docker ? Du problème à la solution ». Première version de la section 01 proposée dans la conversation de conception, non encore approuvée ni archivée comme support définitif. Durée cible proposée : 40 min. Progression : problème des dépendances, installation directe et VM, limites, conteneurisation, rôle de Docker, démonstration web Nginx sur VM formateur, synthèse.
 - L'installation de Docker sur les VM des participants est envisagée comme section distincte, après l'introduction ; méthode, versions, caractéristiques des VM et accès à vérifier. Aucun TP exécuté, aucune preuve de réussite, aucun dimensionnement ni réservation d'infrastructure validés.
 
+## Retour du formateur — révision de la section 01
+- Refaire l'ouverture sous forme de récit court et accrocheur ; ne pas exposer les décisions de conception aux participants. Le texte de « Le problème initial » est apprécié et doit rester essentiellement inchangé.
+- Revoir les visuels de l'installation directe, des VM, de la conteneurisation et de la comparaison VM/conteneurs ; pour les limites des solutions classiques, envisager une animation avant/après mettant en évidence les compromis face aux besoins, en conservant les explications.
+- Introduire les questions sur namespaces et cgroups par le suspense pédagogique ; différer les réponses vers des manipulations Linux simples, utiles aussi pour apprécier le niveau des participants. Prévoir un visuel et les réponses de secours dans les notes du formateur.
+- Réécrire « Pourquoi Docker ? » en continuité avec ces manipulations. Introduire l'image en posant la question de la création d'un conteneur, puis basculer vers l'installation de Docker et l'apprentissage pratique. Ne pas exécuter ni retravailler pour l'instant l'ancienne démonstration Nginx (1.6). La durée et l'ancien découpage sont à réévaluer, pas validés.
+
 ## NEXT
-Attendre la relecture du formateur de la section 01. Corriger selon son retour ; tester la démonstration dans une VM de lab isolée et documenter les preuves lorsqu'elles seront disponibles. Enregistrer les supports définitifs de la section après accord explicite. Ne pas démarrer la conception de la section suivante avant son feu vert.
+Ouverture narrative révisée présentée dans la conversation, en attente de validation. Ne présenter ensuite qu'une petite sous-section à la fois, dans l'ordre, après accord du formateur. Aucun support définitif archivé, aucun lab exécuté.
