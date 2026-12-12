@@ -1,6 +1,6 @@
 # Section 06 — Docker Compose et introduction à l'orchestration
 
-Statut : modèle 05 v1 livré pour relecture le 12/12/2026 ; support formateur HTML non commencé, en attente d'instruction. Aucun TP réel exécuté.
+Statut : modèle 05 v1 livré ; support formateur HTML livré pour relecture à la demande du formateur le 12/12/2026. Aucun TP réel exécuté.
 
 ## Modèle 05
 HTML autonome SORIA_Docker_Modele_05_v1.html et archive SORIA_Docker_Modele_05_v1_Sources.zip (modules, tests, README et fichiers lab). Pas de terminal simulé, aucun accès Docker. Quatre contextes, 23 phases :
@@ -15,7 +15,7 @@ HTML autonome SORIA_Docker_Modele_05_v1.html et archive SORIA_Docker_Modele_05_v
 - Projet séparé compose05-data (-p et -f compose.data.yaml), alpine:3.23, volume compose05-data_data, message bonjour-compose. Down conserve le volume ; down -v uniquement pour données jetables après vérification. Pas de prune.
 - Orchestration : pas de TP cluster, pas de promesse de reprise automatique garantie ; capacité, quorum, stockage et configuration conditionnent le placement. Compose sur un moteur ne replanifie pas sur un second nœud. Les manifests Kubernetes et la configuration Swarm diffèrent du fichier Compose.
 - Tests effectués : 74 assertions, Chromium sur 23 phases via set_content (navigation, sélection, paramètres, HTTP, stop/start, erreurs, volumes, orchestration, lecture/pause, zoom, mobile), analyse statique des deux YAML avec PyYAML. Aucun test Docker Compose réel ni publication site/vidéoprojecteur. Les états sont des instantanés pédagogiques indépendants, non une trace réelle.
-- Temps, versions, digests, commandes et résultats réels à relever en PREP. Support formateur et PDF à concevoir sur instruction.
+- Temps, versions, digests, commandes et résultats réels à relever en PREP. Support formateur livré ; PDF à concevoir sur instruction.
 
 ## Références
 https://docs.docker.com/reference/compose-file/
@@ -26,3 +26,16 @@ https://docs.docker.com/reference/cli/docker/compose/down/
 https://docs.docker.com/engine/swarm/stack-deploy/
 https://kubernetes.io/docs/concepts/overview/
 https://docs.redhat.com/en/documentation/openshift_container_platform/
+
+## Livraison du support formateur
+Fichier local Docker_Ansible_Section_06_Formateur.html, 27 écrans, 24 captures du modèle 05, 3,3 Mo, non publié dans le dépôt public. Scripts oraux autonomes, commandes copiables, fichiers YAML complets, haproxy.cfg et procédure de reprise sans écraser les fichiers, deux fiches PREP masquées en projection. Contrôle Chromium via set_content : navigation des 27 écrans, 24 images chargées, notes, zoom, copie, projection privée, largeur mobile ; aucune erreur JS relevée lors de ces essais. Contrôle visuel de l'écran d'observation du projet. Aucun test Compose/HAProxy réel.
+
+| Unité | Durée indicative |
+|---|---:|
+| 6.1 / A — Du manuel au déclaratif | 16 min |
+| 6.2 / B — Déploiement et cycle de vie | 35 min |
+| 6.3 / C — Volumes avec Compose | 16 min |
+| 6.4 / D — Introduction à l'orchestration | 12 min |
+| Synthèse et transition Ansible | 2 min |
+
+Total 81 min non mesurées, marge 10–15 min. Contrôle HAProxy après lancement des backends, avant up complet : cohérent avec l'inspecteur du modèle. Comparer les IDs pour stop/start et modification du port ; ne pas garantir la conservation des IDs si d'autres paramètres changent. Parcours de nettoyage conservateur par défaut ; down -v facultatif uniquement sur données jetables vérifiées. Orchestration conceptuelle sans TP cluster, pas de test de haute disponibilité. Les résultats, versions et durées restent à valider en PREP.
