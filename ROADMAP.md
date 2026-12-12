@@ -1,0 +1,41 @@
+# Roadmap — Docker & Ansible
+
+État consolidé au 12/12/2026. Référentiel : [catalogue](docs/requirements/CATALOGUE.md), 21 h / 3 jours, 40 % théorie et 60 % pratique à vérifier lors des essais.
+
+## Registre des livrables et des jalons
+
+| Jour | Section formateur | Modèle | État du modèle | État du support HTML formateur | TP réel | Durée cible |
+|---|---|---|---|---|---|---|
+| J1 | [01 — Pourquoi Docker ?](docs/pedagogy/SECTION_01.md) | — | — | Livré ; conception clôturée | Sans TP autonome | 20–25 min |
+| J1 | [02 — Installation et premier conteneur](docs/pedagogy/SECTION_02.md) | 01 v2 | Livré, approuvé explicitement | Livré | À tester | 49–54 min |
+| J1 | [03 — Images, Dockerfile, Registry, Multi-stage](docs/pedagogy/SECTION_03.md) | 02 v1 | Livré ; poursuite demandée | Livré | À tester | 69 min |
+| J1 | [04 — Persistance, volumes, bind, NFS](docs/pedagogy/SECTION_04.md) | 03 v1 | Livré ; poursuite demandée | Livré | À tester | 75 min |
+| J1 | [05 — Networking & HAProxy](docs/pedagogy/SECTION_05.md) | 04 v1 | Livré ; poursuite demandée | Livré pour relecture | À tester | 82 min |
+| J2 | 06 — Docker Compose | 05 | À concevoir sur instruction | À concevoir | À tester | À estimer |
+| J2 | 07 — Architecture Ansible et inventaires | 06 | À concevoir | À concevoir | À tester | À estimer |
+| J3 | 08 — Playbooks, Tasks et Facts | 07 | À concevoir | À concevoir | À tester | À estimer |
+| J3 | 09 — Vault et gestion des erreurs | 08 | À concevoir | À concevoir | À tester | À estimer |
+| J3 | 10 — Automatisation Docker avec Ansible | 09 | À concevoir | À concevoir | À tester | À estimer |
+
+Numéros des sections 06–10 prévisionnels. La demande de poursuivre autorise la conception suivante sans impliquer une validation technique ou une approbation explicite de tous les livrables. 4/9 modèles livrés ; 5/10 sections formateur prévisionnelles livrées. Cela ne représente pas un pourcentage d'achèvement des 21 h.
+
+## Inventaire des fichiers livrés localement (non publiés dans le dépôt public)
+| Modèle | HTML + archive source (suffixe _Sources.zip) | Support HTML formateur | Tests de simulation documentés |
+|---|---|---|---|
+| — | — | Docker_Ansible_Section_01_Formateur.html | Navigation Chromium |
+| 01 | SORIA_Docker_Modele_01_v2.html | Docker_Ansible_Section_02_Formateur.html | État + Chromium ; 3 contextes, 13 opérations C |
+| 02 | SORIA_Docker_Modele_02_v1.html | Docker_Ansible_Section_03_Formateur.html | 16 assertions, 25 phases |
+| 03 | SORIA_Docker_Modele_03_v1.html | Docker_Ansible_Section_04_Formateur.html | 64 assertions, 26 phases |
+| 04 | SORIA_Docker_Modele_04_v1.html | Docker_Ansible_Section_05_Formateur.html | 58 assertions, 25 phases |
+
+Les noms ci-dessus sont un inventaire, pas des liens de téléchargement. Les URL publiques SORIA Académie des quatre modèles ne sont pas confirmées. Les HTML formateur et ZIP livrés dans la conversation ne sont pas archivés dans ce dépôt public.
+
+## Budget J1
+Sections 01–05 : 295–305 min (4 h 55–5 h 05) hors marges ; marge cumulée 35–55 min (section 02 : 5–10, sections 03–05 : 10–15 chacune), soit 330–360 min (5 h 30–6 h). Variante registre distant : 5–10 min supplémentaires. Temps de parole/pratique à mesurer ; ne pas assimiler ces estimations à un minutage réel.
+
+## Jalons transversaux
+- [Support participant PDF](docs/pedagogy/SUPPORT_PARTICIPANT.md) : structure définie, rédaction non commencée ; liens contextuels vers les URL vérifiées.
+- Couverture catalogue à maintenir : registre privé réellement accessible, NFS, réseau bridge HAProxy ; Compose et introduction Swarm/Kubernetes/OpenShift en J2 ; installation Ansible, ad hoc, facts, Vault, blocs, automatisation Docker, QCM final. Les points futurs ne sont pas validés.
+- PREP : versions/digests, topologie, isolation, droits et ressources des VM ; registre privé TLS/authentifié et NFS dédié ; tests réels de toutes les sections. Aucune preuve de lab réel ni dimensionnement validé.
+- Recette site, vidéoprojecteur et liens publics : à confirmer. Livraison, approbation pédagogique, publication et test réel sont quatre états distincts.
+- Prochaine action autorisée : voir [HANDOFF](HANDOFF.md). À chaque livraison, mettre à jour la fiche section, ce tableau, le handoff et les repères participant concernés ; après test réel, consigner preuves et limites.
