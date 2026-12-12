@@ -32,7 +32,7 @@ Le support participant PDF autonome est maintenu. Il renverra, aux endroits pert
 
 | Modèle | Sujet | Jour | URL / statut |
 |---|---|---|---|
-| 01 | Installation, architecture Docker & premier conteneur | J1 | À renseigner ; non transmis |
+| 01 | Installation, architecture Docker & premier conteneur | J1 | Modèle v2 approuvé ; URL publique à renseigner |
 | 02 | Images, Dockerfile, Registry & Multi-stage build | J1 | À renseigner |
 | 03 | Volumes, Bind mounts & NFS | J1 | À renseigner |
 | 04 | Docker Networking & HAProxy | J1 | À renseigner |
@@ -43,3 +43,5 @@ Le support participant PDF autonome est maintenu. Il renverra, aux endroits pert
 | 09 | Automatisation Docker avec Ansible | J3 | À renseigner |
 
 Découpage proposé par le formateur, évolutif. Vérifier la couverture complète du catalogue au fil de la conception, notamment orchestration, installation Ansible, ad hoc, inspection/redémarrage des conteneurs et évaluation. Chaque simulateur a son propre moteur de simulation, adresse, tests et publication ; mutualiser design, composants, terminal et système d'animation. Simulation distincte des opérations réelles. Le PDF conserve les commandes, configurations et résultats attendus même sans accès au site.
+
+Le modèle 01 v2 est un modèle architectural interactif sans terminal émulé. Les commandes et la configuration restent contextuelles ; les manipulations sont faites dans Ubuntu. Le futur PDF devra reprendre le parcours réel du support formateur section 02, avec lien public vérifié et sans dépendre de l'accès au modèle. Aucun PDF commencé.
