@@ -44,3 +44,6 @@
 
 ## Révision du périmètre Linux — 12/12/2026
 - Pour cette formation, remplacer les manipulations Linux autonomes envisagées (namespaces, cgroups) par une explication conceptuelle brève et un visuel. La décision remplace les consignes antérieures de découverte pratique Linux. Réserver l'approfondissement à une future ressource facultative liée depuis le support participant. Recentrer immédiatement la suite sur Docker, les images et l'installation.
+
+## Style des visuels à partir de la section 02
+- Revenir aux schémas techniques épurés du premier projet (couches, blocs, flèches, libellés courts, couleur fonctionnelle), plutôt qu'aux infographies récentes. Conserver les visuels fixes et la progression contrôlée par le formateur.
