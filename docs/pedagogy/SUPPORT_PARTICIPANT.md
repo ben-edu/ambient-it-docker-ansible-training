@@ -26,3 +26,20 @@ Prototyper avec Google AI Studio Build un support participant interactif et auto
 
 ## Articulation documentaire et application web
 Le support participant PDF ou HTML reste une ressource distincte et autonome, avec notions, TP, commandes et configurations. L'application interactive est intégrée au site du formateur et accessible par des liens contextuels depuis le support, idéalement vers les étapes précises. Ne pas remplacer le document par l'application. URL et format final à définir après réalisation et validation.
+
+## Nouvelle architecture des simulateurs — 12/12/2026
+Le support participant PDF autonome est maintenu. Il renverra, aux endroits pertinents, vers les simulateurs indépendants publiés dans la collection Simulateurs de SORIA Académie. Les URL restent à renseigner après publication vérifiée. Le projet de développement du site produit les simulateurs en premier ; le présent projet construit ensuite le support formateur correspondant. Le PDF sera conçu ultérieurement sur instruction du formateur.
+
+| Modèle | Sujet | Jour | URL / statut |
+|---|---|---|---|
+| 01 | Installation, architecture Docker & premier conteneur | J1 | À renseigner ; non transmis |
+| 02 | Images, Dockerfile, Registry & Multi-stage build | J1 | À renseigner |
+| 03 | Volumes, Bind mounts & NFS | J1 | À renseigner |
+| 04 | Docker Networking & HAProxy | J1 | À renseigner |
+| 05 | Docker Compose | J2 | À renseigner |
+| 06 | Architecture Ansible & Inventaires | J2 | À renseigner |
+| 07 | Playbooks, Tasks & Facts | J3 | À renseigner |
+| 08 | Ansible Vault & gestion des erreurs | J3 | À renseigner |
+| 09 | Automatisation Docker avec Ansible | J3 | À renseigner |
+
+Découpage proposé par le formateur, évolutif. Vérifier la couverture complète du catalogue au fil de la conception, notamment orchestration, installation Ansible, ad hoc, inspection/redémarrage des conteneurs et évaluation. Chaque simulateur a son propre moteur de simulation, adresse, tests et publication ; mutualiser design, composants, terminal et système d'animation. Simulation distincte des opérations réelles. Le PDF conserve les commandes, configurations et résultats attendus même sans accès au site.
