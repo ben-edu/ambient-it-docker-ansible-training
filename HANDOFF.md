@@ -12,4 +12,7 @@
 - Réécrire « Pourquoi Docker ? » en continuité avec ces manipulations. Introduire l'image en posant la question de la création d'un conteneur, puis basculer vers l'installation de Docker et l'apprentissage pratique. Ne pas exécuter ni retravailler pour l'instant l'ancienne démonstration Nginx (1.6). La durée et l'ancien découpage sont à réévaluer, pas validés.
 
 ## NEXT
-Ouverture narrative révisée présentée dans la conversation, en attente de validation. Ne présenter ensuite qu'une petite sous-section à la fois, dans l'ordre, après accord du formateur. Aucun support définitif archivé, aucun lab exécuté.
+- Le formateur conserve l'ouverture narrative comme option, sans obligation de la raconter. La sous-section 1.1 doit fonctionner indépendamment de cette ouverture.
+- Sous-section 1.1 « Le problème initial » présentée à la relecture, avec contenu initial conservé, objectif intégré au discours et transition autonome vers les solutions classiques.
+- Après accord du formateur, passer uniquement à 1.2, en commençant par « Solution A — Installation directe sur le système » : conserver le texte approuvé, améliorer le visuel. Ne pas anticiper les sous-sections suivantes.
+- Aucun support définitif de la section 01 archivé, aucun lab exécuté.
