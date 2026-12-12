@@ -36,3 +36,8 @@
 - Privilégier une ouverture narrative courte et engageante, un problème concret avant ses solutions et des techniques de narration (questions ouvertes, suspense pédagogique, réponse différée par une manipulation). Prévoir en notes formateur les réponses techniques anticipées aux questions éventuellement posées immédiatement.
 - Pour les visuels, privilégier la clarté explicative et la qualité plutôt que la quantité ; comparer visuellement les architectures et, lorsque pertinent, utiliser une animation avant/après, sans présenter les VM comme incapables par principe de répondre aux besoins.
 - Pour la découverte des mécanismes Linux (namespaces et cgroups), envisager des commandes simples et utiles, expliquées en détail, permettant aussi d'observer le niveau Linux du groupe. Introduire les questions avant les réponses pratiques.
+
+## Supports distincts et visuels — décision du 12/12/2026
+
+- Remplacer les animations automatiques par des visuels statiques séparés, défilés manuellement par le formateur. Associer le discours oral à chaque image ; ne pas ajouter le logo Ambient IT. Cette décision remplace la suggestion antérieure de motion design.
+- Concevoir deux supports distincts : formateur (script oral détaillé, transitions, notes techniques et secours), participant (concepts synthétiques et visuels validés réutilisables, TP comme partie principale, commandes, configurations et interprétations). Structure provisoire dans [SUPPORT_PARTICIPANT.md](docs/pedagogy/SUPPORT_PARTICIPANT.md), à enrichir progressivement sans rédiger le support participant avant instruction.
