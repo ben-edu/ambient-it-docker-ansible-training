@@ -1,0 +1,28 @@
+# Section 04 — Persistance, Volumes, Bind mounts & NFS
+
+Statut : support formateur HTML livré pour relecture, à la demande du formateur, sur la base du modèle 03 v1. Aucun TP Docker/NFS réel exécuté.
+
+| Unité | Contenu | Durée indicative |
+|---|---|---:|
+| 4.1 / A | Couche inscriptible, fichier alpha, stop/start, rm et recréation | 11 min |
+| 4.2 / B | Volume nommé vol03-data, partage A/B, RO, retrait refusé, recréation et nettoyage ciblé | 19 min |
+| 4.3 / C | Dossier hôte, Nginx sur boucle locale 8081, modification hôte, comparaison RO/RW, retrait du montage | 20 min |
+| 4.4 / D | NFSv4, deux hôtes Docker, déclarations locales, montage, écriture/lecture, retrait/recréation, diagnostic | 23 min |
+| Synthèse | Vérification des acquis et transition réseaux | 2 min |
+
+Total 75 min non mesurées, marge 10–15 min. Support local Docker_Ansible_Section_04_Formateur.html, 25 écrans, 22 captures du modèle réel, deux fiches PREP masquées en projection. Scripts oraux autonomes, commandes copiables, indications de projection, vérifications et diagnostic. Tests Chromium : 25 écrans, 22 images chargées, sommaire, notes, zoom, copie, projection privée et largeur mobile ; aucune erreur JS relevée. Fichier non publié dans le dépôt public.
+
+## Contrats de lab
+- Ubuntu isolée, Docker Engine natif avec sudo, Alpine 3.23 et nginx:alpine repris des sections précédentes ; curl, noms vol03-* libres et port 8081 disponible. Vérifier les tags/digests, la durée et les permissions en PREP.
+- A : conserver image, retirer seulement conteneur de test. B : volume neuf jetable, ne retirer qu'après vérification des références et des données. Recréer B pour changer le mode RO ; pas de changement à chaud.
+- C : dossier dédié $HOME/docker-model03/site, bind mount vers /usr/share/nginx/html, port 127.0.0.1:8081:80 ; comparer RO/RW avec même UID/GID que l'utilisateur hôte, sous hypothèse rootful natif sans remapping. Conserver dossier après retrait.
+- D : serveur NFSv4 dédié préparé avant classe, deux hôtes Docker distincts. Exemple fsid=0, root_squash, UID/GID 1000, AUTH_SYS sur réseau de confiance isolé, TCP 2049 autorisé seulement aux clients. IP documentaires à remplacer ; aucun dimensionnement. Si serveur mutualisé, isoler exports/droits par groupe et adapter la configuration.
+- Les objets vol03-nfs sont locaux ; fichiers distants sur export. Retirer les objets locaux ne supprime pas l'export. Conserver données distantes jusqu'à décision explicite. Pannes NFS représentées dans le modèle uniquement ; ne pas couper le réseau en cours d'I/O avec montage hard. Aucun chmod 777, no_root_squash, prune global, ni infrastructure de production.
+- Si lab NFS indisponible, démonstration visuelle possible mais objectif pratique non validé. Tester réellement en PREP, consigner preuves, topologie, versions, temps et résultats. Le modèle et les captures ne constituent pas une preuve de TP.
+
+## Références
+https://docs.docker.com/engine/storage/
+https://docs.docker.com/engine/storage/volumes/
+https://docs.docker.com/engine/storage/bind-mounts/
+https://docs.docker.com/reference/cli/docker/volume/create/
+https://ubuntu.com/server/docs/how-to/networking/install-nfs/
