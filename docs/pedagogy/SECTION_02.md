@@ -1,6 +1,6 @@
 # Section 02 — Installation et préparation de l'environnement Docker sous Ubuntu
 
-Statut : en conception ; progression validée le 12/12/2026, aucune manipulation exécutée. Support oral formateur à élaborer par micro-unités ; application web participant à prototyper en parallèle via Google AI Studio. Les résultats attendus ne sont pas des preuves.
+Statut : en conception ; progression validée le 12/12/2026, aucune manipulation exécutée. Support oral formateur à élaborer par micro-unités après réception et examen du simulateur indépendant 01, développé dans le projet du site SORIA Académie. La progression ci-dessous reste une base à rapprocher du fonctionnement réel du modèle. Les résultats attendus ne sont pas des preuves.
 
 ## Progression retenue
 | Unité | Sujet | État |
@@ -21,3 +21,6 @@ Statut : en conception ; progression validée le 12/12/2026, aucune manipulation
 - https://docs.docker.com/engine/install/ubuntu/
 - https://docs.docker.com/get-started/docker-overview/
 - VM, version Ubuntu, droits, version Docker et compatibilité à confirmer. Vérifier le catalogue pour la version annoncée (29.9.3), sans la présenter comme vérifiée. Aucune commande réelle déclenchée par l'application web.
+
+## Coordination avec le simulateur 01
+Le modèle 01 est distinct de la section 01 introductive déjà clôturée. Il couvre l'installation Docker, le premier conteneur et l'architecture. Attendre la transmission de sa version fonctionnelle avant de poursuivre le support formateur. Le PDF participant ultérieur contiendra son lien réel et les commandes essentielles. URL non encore connue, aucune validation du modèle à ce jour.
