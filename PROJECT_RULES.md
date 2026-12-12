@@ -20,3 +20,11 @@
 - Privilégier des commandes courtes, utiles et compréhensibles ; éviter les longues chaînes, filtres, arguments et commandes sans apport pédagogique. Si une commande complexe est réellement nécessaire, expliquer son rôle et la décomposer lorsque possible.
 - Intégrer la gestion du temps à la conception et à l'exécution : privilégier les manipulations à valeur pédagogique, anticiper les temps d'attente et les incidents, sans escamoter les apprentissages.
 - Pour compléter les documents, consulter de façon ciblée les dépôts Ambient IT Kubernetes et Pilotage si un besoin concret le justifie, en distinguant les pratiques réutilisables des contraintes spécifiques à Docker & Ansible ; ne transférer aucune donnée privée dans ce dépôt public.
+
+## Précisions du formateur — 12/12/2026
+
+- Le catalogue de référence Ambient IT (synthèse dans docs/requirements/CATALOGUE.md, annexe du 11/11/2026 prioritaire) détermine le périmètre et les objectifs. Ne pas substituer un programme générique. Le formateur a confirmé que la synthèse disponible suffit pour commencer ; signaler les détails non vérifiables.
+- Échanger et produire les supports entièrement en français à partir de cette décision. Le discours oral du formateur doit rester naturel et très simple, mais être complet, détaillé et suffisamment riche pour permettre au formateur de sélectionner lui-même ce qu'il dira en classe.
+- Proposer un temps cible réaliste par section et sous-section, distinguer le noyau indispensable des compléments facultatifs et préserver tous les objectifs clés du catalogue sur les 21 h. Ne pas confondre longueur du script de référence et durée de prise de parole.
+- Pour chaque manipulation pratique (installation, configuration, commandes), documenter précisément les prérequis, machine et contexte, objectif, étapes, syntaxe et interprétation de chaque commande/option utile, résultat attendu, vérification et diagnostic pertinent. Ne pas présenter un résultat attendu comme observé. L'installation de Docker est à prévoir comme bloc de conception distinct ; méthode et versions à confirmer.
+- Examiner de manière indépendante les propositions du formateur, argumenter les alternatives utiles sans acquiescement systématique. Pour les demandes d'avis ou d'analyse, répondre de manière synthétique ; réserver le détail aux supports pédagogiques et aux opérations pratiques.
