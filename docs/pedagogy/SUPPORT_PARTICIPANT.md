@@ -36,7 +36,7 @@ Le support participant PDF autonome est maintenu. Il renverra, aux endroits pert
 | 02 | Images, Dockerfile, Registry & Multi-stage build | J1 | v1 livré ; URL à renseigner |
 | 03 | Volumes, Bind mounts & NFS | J1 | v1 livré ; URL à renseigner |
 | 04 | Docker Networking & HAProxy | J1 | v1 livré ; URL à renseigner |
-| 05 | Docker Compose | J2 | À renseigner |
+| 05 | Docker Compose et introduction à l'orchestration | J2 | v1 livré ; URL à renseigner |
 | 06 | Architecture Ansible & Inventaires | J2 | À renseigner |
 | 07 | Playbooks, Tasks & Facts | J3 | À renseigner |
 | 08 | Ansible Vault & gestion des erreurs | J3 | À renseigner |
@@ -54,3 +54,6 @@ Support formateur HTML livré pour relecture. Le futur PDF reprendra la séquenc
 
 ## Repères section 05 / modèle 04
 Support formateur HTML livré pour relecture. Le futur PDF reprendra la séquence réelle A/B/C/D : drivers, bridge personnalisé et DNS, publication de ports, deux Nginx et HAProxy (pages distinctes, bind mounts RO, fichier haproxy.cfg complet, contrôle de syntaxe, round robin, health checks et reprise). Conserver le dossier ~/docker-model04 pour Compose. Inclure les commandes et options essentielles, résultats attendus, vérifications et diagnostic ; lien du modèle 04 à renseigner après publication vérifiée. Voir [SECTION_05.md](SECTION_05.md). Le PDF reste à rédiger sur instruction ; aucun résultat de TP réel confirmé.
+
+## Repères section 06 / modèle 05
+Modèle v1 livré ; futur PDF reprendra la séquence réelle après création du support formateur. Fichiers compose.yaml, compose.data.yaml, haproxy.cfg et pages Nginx, commandes config/up/ps/logs/stop/start/down, vérification HTTP et persistance ; distinction down/-v, dépendances et santé, comparaison Compose/Swarm/Kubernetes/OpenShift. Lien contextuel à renseigner après publication vérifiée. Voir [SECTION_06.md](SECTION_06.md). Aucun test réel ni PDF commencé.
