@@ -17,3 +17,6 @@ Un document autonome, utilisable pendant les TP puis comme référence après la
 - Les éléments ajoutés ci-dessus constituent des propositions de structure, non un format définitif. Mettre à jour cette structure au fil des validations pédagogiques, sans commencer la rédaction du support participant avant instruction.
 - Privilégier des commandes simples, pas de scripts opaques de rattrapage dans le parcours normal. Documenter les prérequis préparés sans masquer une étape pédagogique.
 - Les visuels sont statiques et séparés, défilement manuel, sans logo Ambient IT ; associer les scripts formateur à chaque visuel. Ne plus produire de motion design automatique.
+
+## Ressource complémentaire Linux — à produire
+À la fin de la partie conteneurisation (1.4), prévoir un lien vers un futur contenu du formateur consacré au noyau Linux, aux namespaces et aux cgroups. Ce contenu est facultatif et hors du parcours obligatoire Docker & Ansible. URL à renseigner après publication réelle ; ne pas inventer de lien et ne pas annoncer une ressource disponible avant sa création. Conserver dans le support participant un résumé des deux mécanismes et le visuel validé.
