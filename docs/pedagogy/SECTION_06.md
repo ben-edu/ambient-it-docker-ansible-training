@@ -1,0 +1,28 @@
+# Section 06 — Docker Compose et introduction à l'orchestration
+
+Statut : modèle 05 v1 livré pour relecture le 12/12/2026 ; support formateur HTML non commencé, en attente d'instruction. Aucun TP réel exécuté.
+
+## Modèle 05
+HTML autonome SORIA_Docker_Modele_05_v1.html et archive SORIA_Docker_Modele_05_v1_Sources.zip (modules, tests, README et fichiers lab). Pas de terminal simulé, aucun accès Docker. Quatre contextes, 23 phases :
+- A (5) : traduction du TP HAProxy manuel en services, images, montages, réseau, ports et dépendances Compose.
+- B (8) : vérifications, config, up, ps/logs, HTTP, stop/start, modification de port et up, down ; réseau non déclaré et conflit de port.
+- C (6) : projet séparé, volume nommé, écriture, down, up, lecture et variante destructive down -v.
+- D (4) : Compose, Swarm, Kubernetes, OpenShift, perte d'un nœud (comparaison conceptuelle uniquement).
+
+## Contrat de lab
+- Ubuntu isolée, Docker Engine avec plugin Compose et sudo, curl, éditeur. Reprendre ~/docker-model04/a/index.html, b/index.html et haproxy.cfg sans changer les noms DNS attendus. Le ZIP contient ces fichiers et les deux YAML. Vérifier ports et noms, nettoyer uniquement les ressources du TP manuel avant Compose. Ne pas écraser les fichiers existants.
+- Projet compose05 (name:), services net04-a, net04-b et proxy, bridge compose05_lb ; nginx:alpine et haproxy:3.2-alpine, bind mounts RO relatifs, proxy seul publié en 127.0.0.1:8083:80 (variante 8090, modification vers 8084 supposé libre). Pas de container_name. depends_on simple n'attend pas la santé HTTP. Valider HAProxy avec compose run --rm --no-deps proxy haproxy -c après démarrage des backends, puis vérifier HTTP après convergence. Vérifier DNS et recharger/redémarrer HAProxy si IP backend modifiée.
+- Projet séparé compose05-data (-p et -f compose.data.yaml), alpine:3.23, volume compose05-data_data, message bonjour-compose. Down conserve le volume ; down -v uniquement pour données jetables après vérification. Pas de prune.
+- Orchestration : pas de TP cluster, pas de promesse de reprise automatique garantie ; capacité, quorum, stockage et configuration conditionnent le placement. Compose sur un moteur ne replanifie pas sur un second nœud. Les manifests Kubernetes et la configuration Swarm diffèrent du fichier Compose.
+- Tests effectués : 74 assertions, Chromium sur 23 phases via set_content (navigation, sélection, paramètres, HTTP, stop/start, erreurs, volumes, orchestration, lecture/pause, zoom, mobile), analyse statique des deux YAML avec PyYAML. Aucun test Docker Compose réel ni publication site/vidéoprojecteur. Les états sont des instantanés pédagogiques indépendants, non une trace réelle.
+- Temps, versions, digests, commandes et résultats réels à relever en PREP. Support formateur et PDF à concevoir sur instruction.
+
+## Références
+https://docs.docker.com/reference/compose-file/
+https://docs.docker.com/compose/how-tos/networking/
+https://docs.docker.com/compose/how-tos/startup-order/
+https://docs.docker.com/reference/cli/docker/compose/up/
+https://docs.docker.com/reference/cli/docker/compose/down/
+https://docs.docker.com/engine/swarm/stack-deploy/
+https://kubernetes.io/docs/concepts/overview/
+https://docs.redhat.com/en/documentation/openshift_container_platform/
