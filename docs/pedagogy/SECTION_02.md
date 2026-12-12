@@ -1,0 +1,23 @@
+# Section 02 — Installation et préparation de l'environnement Docker sous Ubuntu
+
+Statut : en conception ; progression validée le 12/12/2026, aucune manipulation exécutée. Support oral formateur à élaborer par micro-unités ; application web participant à prototyper en parallèle via Google AI Studio. Les résultats attendus ne sont pas des preuves.
+
+## Progression retenue
+| Unité | Sujet | État |
+|---|---|---|
+| 2.1 | Docker Engine natif / vérifications Ubuntu, architecture, Docker absent | Première proposition disponible ; condenser à l'oral |
+| 2.2 | Préparation du dépôt APT officiel : prérequis, clé, source, index | À concevoir et tester |
+| 2.3 | Installer les paquets Docker Engine, CLI, containerd, Buildx, Compose ; vérifier service et client/serveur | À concevoir et tester |
+| 2.4 | Première démonstration pratique Nginx (ancienne 1.6, transférée intégralement dans son principe) | Conservée, à adapter aux droits et à la version retenus |
+| 2.5 | Architecture Docker à partir des manipulations réelles : CLI, API, daemon, images locales, registre, containerd/runc (niveau adapté), conteneur et ports | À concevoir et tester |
+
+## 2.4 — Première démonstration pratique (ancienne 1.6)
+- État initial : Docker vient d'être installé et vérifié ; aucune image Nginx préchargée, pas de serveur Nginx installé directement. VM Ubuntu isolée, accès registre, port local 8080 libre, navigateur dans la VM.
+- Reprendre le déroulé de la démonstration initiale avec téléchargement explicite désormais en CLASS : `nginx -v` (absence du programme dans PATH, pas preuve exhaustive), `sudo docker pull nginx:alpine`, `sudo docker run -d --name web -p 127.0.0.1:8080:80 nginx:alpine`, `sudo docker ps`, navigateur à http://127.0.0.1:8080, `sudo docker stop web`, rechargement du navigateur, `sudo docker rm web`. Retirer sudo seulement si les droits ont été configurés explicitement et leurs implications expliquées. Tag mutable, relever digest et version pendant le test. Ne pas supprimer l'image pour ce nettoyage.
+- Conserver les explications des commandes/options et du flux navigateur → port hôte → conteneur → Nginx, ainsi que le diagnostic de l'ancienne démonstration. Distinguer vérification officielle hello-world (si retenue) et premier serveur web. Le détail de l'inspection et du redémarrage prévu au catalogue reste à couvrir.
+- Estimations cibles après condensation de la section 01 à 20–25 min : installation 15–20 min, Nginx 5–10 min, architecture 10–15 min. Non mesurées.
+
+## Références et limites
+- https://docs.docker.com/engine/install/ubuntu/
+- https://docs.docker.com/get-started/docker-overview/
+- VM, version Ubuntu, droits, version Docker et compatibilité à confirmer. Vérifier le catalogue pour la version annoncée (29.9.3), sans la présenter comme vérifiée. Aucune commande réelle déclenchée par l'application web.
