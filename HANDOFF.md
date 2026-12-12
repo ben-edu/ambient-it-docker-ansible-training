@@ -12,7 +12,7 @@
 - Réécrire « Pourquoi Docker ? » en continuité avec ces manipulations. Introduire l'image en posant la question de la création d'un conteneur, puis basculer vers l'installation de Docker et l'apprentissage pratique. Ne pas exécuter ni retravailler pour l'instant l'ancienne démonstration Nginx (1.6). La durée et l'ancien découpage sont à réévaluer, pas validés.
 
 ## NEXT
-- Ouverture narrative conservée comme option ; sous-section 1.1 « Le problème initial » validée explicitement par le formateur.
-- Sous-section 1.2, Solution A « Installation directe sur le système » : texte initial conservé, nouveau visuel pédagogique demandé pour illustrer la cohabitation des applications et les conflits potentiels de dépendances. Présentation pour validation dans la conversation.
-- Après accord du formateur, passer uniquement à Solution B « Les machines virtuelles », conserver le texte initial et améliorer le visuel.
+- Ouverture narrative facultative ; sous-section 1.1 validée. Solution A (installation directe) validée par le passage à la suite après révision du visuel ; privilégier des visuels épurés, sans logo Ambient IT.
+- Solution B « Les machines virtuelles » présentée à la relecture : texte initial conservé, visuel à trois VM (Ubuntu, Debian, Rocky Linux), chacune avec ses applications, dépendances et noyau invité, sur un hyperviseur et un serveur physique communs.
+- Après accord du formateur, passer uniquement à 1.3 « Les limites des solutions classiques », avec animation avant/après envisagée et texte conservé.
 - Aucun support définitif de la section 01 archivé, aucun lab exécuté.
