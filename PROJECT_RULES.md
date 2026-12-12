@@ -41,3 +41,6 @@
 
 - Remplacer les animations automatiques par des visuels statiques séparés, défilés manuellement par le formateur. Associer le discours oral à chaque image ; ne pas ajouter le logo Ambient IT. Cette décision remplace la suggestion antérieure de motion design.
 - Concevoir deux supports distincts : formateur (script oral détaillé, transitions, notes techniques et secours), participant (concepts synthétiques et visuels validés réutilisables, TP comme partie principale, commandes, configurations et interprétations). Structure provisoire dans [SUPPORT_PARTICIPANT.md](docs/pedagogy/SUPPORT_PARTICIPANT.md), à enrichir progressivement sans rédiger le support participant avant instruction.
+
+## Révision du périmètre Linux — 12/12/2026
+- Pour cette formation, remplacer les manipulations Linux autonomes envisagées (namespaces, cgroups) par une explication conceptuelle brève et un visuel. La décision remplace les consignes antérieures de découverte pratique Linux. Réserver l'approfondissement à une future ressource facultative liée depuis le support participant. Recentrer immédiatement la suite sur Docker, les images et l'installation.
