@@ -78,3 +78,6 @@ Concevoir les TP pour une seule VM par participant ; toute cible supplémentaire
 
 ## Autorisation de préparation des VM — 13/12/2026
 Le formateur confirme que les VM Ambient IT peuvent être préparées et modifiées selon les besoins pédagogiques. Isoler les TP, préserver les ressources existantes hors périmètre, documenter les modifications et leur réversibilité. Ne pas confondre autorisation de préparation, disponibilité de snapshots et validation technique.
+
+## État initial des VM participantes — rappel 13/12/2026
+Le formateur réaffirme que les VM participants doivent être propres à l'ouverture du cours : Ubuntu GUI, Docker et Ansible non installés, aucune image ni cible de lab préchargée. Les installations actuelles sont exclusivement une recette sur VM de référence, non un template participant. Préparer les cibles après installation Docker en classe ; conserver l'installation Ansible comme objectif. Utiliser une base propre distincte, vérifier son état avant clonage ; ne pas cloner la VM de test.
