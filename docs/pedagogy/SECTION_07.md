@@ -1,6 +1,6 @@
 # Section 07 — Architecture Ansible, installation et inventaires
 
-Statut : modèle 06 v1 livré pour relecture le 13/12/2026 ; support formateur HTML non commencé, en attente d'instruction. Aucun TP Ansible réel exécuté.
+Statut : modèle 06 v1 livré pour relecture le 13/12/2026 ; support formateur HTML livré pour relecture le 13/12/2026, directement avec guidage précis. Aucun TP Ansible réel exécuté.
 
 ## Modèle 06
 Fichiers locaux SORIA_Ansible_Modele_06_v1.html et SORIA_Ansible_Modele_06_v1_Sources.zip. Architecture SVG interactive et inspecteur, sans terminal simulé, backend ni accès SSH. 23 phases réparties en quatre contextes :
@@ -27,3 +27,19 @@ https://docs.ansible.com/projects/ansible/latest/inventory_guide/intro_inventory
 https://docs.ansible.com/projects/ansible/latest/inventory_guide/connection_details.html
 https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/file_module.html
 https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/ping_module.html
+
+## Livraison du support formateur (13/12/2026)
+Fichier local Docker_Ansible_Section_07_Formateur.html (4,9 Mo), 26 écrans, 105 instructions APP/VM/VÉRIFIER/PREP et 23 captures du modèle 06 v1. Scripts oraux par action et version continue dépliable ; commandes copiables, notes, mode projection, deux fiches PREP privées. Progression A1–A3, B1–B5, C1–C6, D1–D7, A4–A5, synthèse. Inventaires YAML/INI complets ; remplacer les valeurs documentaires avant exécution. Clé de lab dédiée, empreintes hôtes vérifiées par console, accès initial autorisé ; commandes SSH avec variables saisies pour les trois cibles (exemples compte/port communs, adapter sinon). Test ping réel unique pour les phases D4–D6, diagnostic ciblé si besoin. Stat avant/après file, deuxième passage sans dérive, nettoyage facultatif par rmdir seulement si dossier vide de lab identifié. Ne pas utiliser sudo pour pipx ou Ansible côté contrôleur ; version compatible à fixer en PREP. Pas de modification réelle des VM par le modèle.
+
+| Unité | Durée nominale |
+|---|---:|
+| 7.1 / A1–A3 — Architecture et état souhaité | 9 min |
+| 7.2 / B — Installation | 19 min |
+| 7.3 / C — Inventaires et ciblage | 27 min |
+| 7.4 / D — SSH et premier contact | 34 min |
+| 7.5 / A4–A5 — Application et idempotence | 11 min |
+| Synthèse | 3 min |
+
+Total 103 min nominales, cible 95–115 min hors incidents, marge 10–15 min. Temps non mesurés, PREP hors classe.
+
+Contrôles exécutés : test-model.mjs (71 assertions), test-browser.py contre le HTML original (23 phases, paramètres, sélection, erreurs, animation, zoom, mobile). Capture réelle des 23 phases et vérification des libellés, sélection des nœuds. Support testé dans Chromium via set_content : navigation des 26 écrans, 105 instructions, 23 images chargées, volet oral, copie, zoom, projection des visuels et masquage des deux fiches privées, largeur mobile. Correction de la règle CSS de masquage avant recette finale ; aucune erreur JS relevée lors du test final. Aucun Ansible/SSH réel exécuté. Modèle inchangé. Fichier non publié dans le dépôt public ; relecture attendue.
