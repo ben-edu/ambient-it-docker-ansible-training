@@ -1,7 +1,8 @@
 # Section 05 — Docker Networking & HAProxy
 
-Statut : support formateur HTML livré pour relecture après demande du formateur, sur la base du modèle 04 v1. Aucun TP Docker/HAProxy réel exécuté. Le support est indépendant du simulateur mais synchronisé.
+Statut : support formateur HTML v2 livré pour relecture le 13/12/2026, sur la base du modèle 04 v1 ; première version livrée précédemment. Aucun TP Docker/HAProxy réel exécuté. Le support est indépendant du simulateur mais synchronisé.
 
+## Progression initiale (v1, remplacée pour le minutage par la v2)
 | Unité | Contenu | Durée indicative |
 |---|---|---:|
 | 5.1 / A | Drivers bridge personnalisé/par défaut, host, none ; interfaces, routes, nettoyage | 15 min |
@@ -26,3 +27,10 @@ https://docs.docker.com/engine/network/drivers/
 https://docs.docker.com/engine/network/drivers/bridge/
 https://docs.docker.com/engine/network/port-publishing/
 https://docs.haproxy.org/3.2/configuration.html
+
+## Révision v2 — conducteur détaillé (13/12/2026)
+Fichier local Docker_Ansible_Section_05_Formateur_v2.html, 28 écrans, 101 instructions APP/VM/VÉRIFIER/PREP. 25 captures, commandes, configurations et scripts originaux conservés ; scripts complets dépliables. Guidage par libellés exacts du modèle 04 v1 : contexte, phase, composant, paramètre, zone à observer, discours associé, commande réelle et contrôle. Les phases sont des instantanés ; changement de driver ou de publication n'affecte pas la VM. Host/None facultatifs en réel ; conflit de port simulé uniquement. B : décocher le paramètre de réseau commun pour observer la séparation, réaliser disconnect/connect réellement, puis phase 6 et nettoyage ciblé distinct. D : découverte globale avant le TP, fichier HAProxy intégral, validation syntaxique puis démarrage ; boutons Nouvelle requête HTTP, phase 7 après convergence des checks, phase 8 état rétabli. Cases A/B valables pour la phase panne seulement. Pas de garantie d'alternance stricte ou de délai exact. Conserver les fichiers pour Compose. Deux fiches PREP masquées en projection.
+
+Contrôles exécutés : test-model.mjs (58 assertions) ; test-browser.py contre le HTML original du modèle 04 v1 (25 phases, modes, DNS, publication, round robin, pannes, sélection, lecture/pause, zoom, mobile). Support contrôlé dans Chromium via set_content : navigation 28 écrans, 101 instructions, chargement des 25 images, volet oral, zoom, copie, projection privée et largeur mobile, aucune erreur JS relevée. Contrôle visuel écran round robin. Aucun Docker/HAProxy réel exécuté. Modèle inchangé, fichier non publié dans le dépôt public.
+
+Durée cible 85–95 min, nominal 89 min (A 16, B 18, C 12, D 41, synthèse 2), marge 10–15 min. Temps estimés non mesurés. Relecture attendue.
