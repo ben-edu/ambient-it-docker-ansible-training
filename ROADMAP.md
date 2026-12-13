@@ -7,7 +7,7 @@
 | Jour | Section formateur | Modèle | État du modèle | État du support HTML formateur | TP réel | Durée cible |
 |---|---|---|---|---|---|---|
 | J1 | [01 — Pourquoi Docker ?](docs/pedagogy/SECTION_01.md) | — | — | Livré ; conception clôturée | Sans TP autonome | 20–25 min |
-| J1 | [02 — Installation et premier conteneur](docs/pedagogy/SECTION_02.md) | 01 v2 | Livré, approuvé explicitement | Livré | À tester | 49–54 min |
+| J1 | [02 — Installation et premier conteneur](docs/pedagogy/SECTION_02.md) | 01 v2 | Livré, approuvé explicitement | v2 guidage précis livrée pour relecture | À tester | 55–65 min |
 | J1 | [03 — Images, Dockerfile, Registry, Multi-stage](docs/pedagogy/SECTION_03.md) | 02 v1 | Livré ; poursuite demandée | Livré | À tester | 69 min |
 | J1 | [04 — Persistance, volumes, bind, NFS](docs/pedagogy/SECTION_04.md) | 03 v1 | Livré ; poursuite demandée | Livré | À tester | 75 min |
 | J1 | [05 — Networking & HAProxy](docs/pedagogy/SECTION_05.md) | 04 v1 | Livré ; poursuite demandée | Livré pour relecture | À tester | 82 min |
@@ -23,7 +23,7 @@ Numéros des sections 06–10 prévisionnels. La demande de poursuivre autorise 
 | Modèle | HTML + archive source (suffixe _Sources.zip) | Support HTML formateur | Tests de simulation documentés |
 |---|---|---|---|
 | — | — | Docker_Ansible_Section_01_Formateur.html | Navigation Chromium |
-| 01 | SORIA_Docker_Modele_01_v2.html | Docker_Ansible_Section_02_Formateur.html | État + Chromium ; 3 contextes, 13 opérations C |
+| 01 | SORIA_Docker_Modele_01_v2.html | Docker_Ansible_Section_02_Formateur_v2.html (remplace v1 pour relecture) | État + Chromium ; 3 contextes, 13 opérations C |
 | 02 | SORIA_Docker_Modele_02_v1.html | Docker_Ansible_Section_03_Formateur.html | 16 assertions, 25 phases |
 | 03 | SORIA_Docker_Modele_03_v1.html | Docker_Ansible_Section_04_Formateur.html | 64 assertions, 26 phases |
 | 04 | SORIA_Docker_Modele_04_v1.html | Docker_Ansible_Section_05_Formateur.html | 58 assertions, 25 phases |
@@ -33,7 +33,7 @@ Numéros des sections 06–10 prévisionnels. La demande de poursuivre autorise 
 Les noms ci-dessus sont un inventaire, pas des liens de téléchargement. Les URL publiques SORIA Académie des six modèles ne sont pas confirmées. Les HTML formateur et ZIP livrés dans la conversation ne sont pas archivés dans ce dépôt public.
 
 ## Budget J1
-Sections 01–05 : 295–305 min (4 h 55–5 h 05) hors marges ; marge cumulée 35–55 min (section 02 : 5–10, sections 03–05 : 10–15 chacune), soit 330–360 min (5 h 30–6 h). Variante registre distant : 5–10 min supplémentaires. Temps de parole/pratique à mesurer ; ne pas assimiler ces estimations à un minutage réel.
+Sections 01–05 : 301–316 min (5 h 01–5 h 16) hors marges ; marge cumulée 35–55 min (section 02 : 5–10, sections 03–05 : 10–15 chacune), soit 336–371 min (5 h 36–6 h 11). Variante registre distant : 5–10 min supplémentaires. Temps de parole/pratique à mesurer ; ne pas assimiler ces estimations à un minutage réel.
 
 ## Budget J2 (provisoire)
 Section 06 : 81 min hors marge, 91–96 min avec marge ; modèle 06 Ansible livré ; support section 07 et durée à concevoir. Temps non mesurés.
@@ -44,3 +44,6 @@ Section 06 : 81 min hors marge, 91–96 min avec marge ; modèle 06 Ansible livr
 - PREP : versions/digests, topologie, isolation, droits et ressources des VM ; registre privé TLS/authentifié et NFS dédié ; tests réels de toutes les sections. Aucune preuve de lab réel ni dimensionnement validé.
 - Recette site, vidéoprojecteur et liens publics : à confirmer. Livraison, approbation pédagogique, publication et test réel sont quatre états distincts.
 - Prochaine action autorisée : voir [HANDOFF](HANDOFF.md). À chaque livraison, mettre à jour la fiche section, ce tableau, le handoff et les repères participant concernés ; après test réel, consigner preuves et limites.
+
+## Révision des conducteurs formateur
+Section 01 théorique : version personnelle du formateur conservée. Section 02 v2 : 104 instructions précises, livrée pour relecture et testée côté interface contre le modèle 01 v2. Sections 03–06 : versions initiales livrées, guidage renforcé à réviser sur instruction. Sections 07–10 : à concevoir avec cette exigence. Les tests de lab et la publication restent distincts.
