@@ -34,3 +34,6 @@ Fichier local Docker_Ansible_Section_04_Formateur_v2.html, 25 écrans, 106 instr
 Contrôle Chromium via set_content : parcours des 26 phases, sélections des composants, RO/RW B/C, source bind absente, NFS réseau indisponible/export refusé/écriture refusée ; support : navigation des 25 écrans, 106 étapes, chargement des images, volet oral, zoom, copie, projection privée et largeur mobile. Aucune erreur JS relevée lors de ces essais. Aucun Docker/NFS réel exécuté. Modèle inchangé. Fichier non publié dans le dépôt public.
 
 Durée cible 80–90 min, nominal 85 min (A 13, B 22, C 23, D 25, synthèse 2), marge 10–15 min. Temps estimés non mesurés. Relecture attendue.
+
+## Alerte infrastructure — 13/12/2026
+Une seule VM Ubuntu GUI par participant confirmée. Le contrat D supposant deux hôtes Docker et un serveur NFS dédié n'est pas acquis. Étudier un serveur NFS autorisé et isolé (local ou fourni), et deux conteneurs clients via volumes locaux distincts sur un seul moteur ; distinguer explicitement ce TP d'une démonstration multi-hôtes. Aucune solution retenue ni testée. Adapter modèle/support après décision et preuves réelles, conserver objectif NFS.
