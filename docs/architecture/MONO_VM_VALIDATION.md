@@ -40,3 +40,6 @@ Diagnostic du 13/12/2026 : ambient-user (UID/GID 1000) est déclaré membre du g
 
 ## Préflight du kit observé — 13/12/2026
 13/12/2026 — clone Git réussi dans ~/soria-ansible-probe-v1 ; 15 fichiers présents, preflight.sh exécuté. Ubuntu 24.04.5 x86_64, 6 CPU, 15 GiB RAM dont 13 disponibles, 71G disque disponible, Python 3.12.3, client/serveur Docker 29.10.2, Compose v5.8.1, 0 conteneur actif, AppArmor/seccomp/cgroupns signalés. docker, python3, ssh, ssh-keygen, curl, ss présents ; pipx absent ; import venv/ensurepip non confirmé. NFS serveur inactif, rpc.nfsd et mount.nfs absents. Aucun listener sur les ports de recette recherchés. Préflight favorable sauf venv à préparer ; aucune recette réelle effectuée. Demander sudo apt update puis sudo apt install -y python3-venv et vérifier import venv,ensurepip. Pas d'installation pipx nécessaire pour la recette ; conserver l'objectif installation en classe. NFS distinct, ne pas installer maintenant.
+
+## Prérequis Python confirmé
+13/12/2026 — le formateur confirme la réussite de python3 -c 'import venv, ensurepip; print("VENV OK")' : imports disponibles. La création effective du venv et l'installation Ansible restent à vérifier lors du start. Commande suivante depuis le dossier du kit : bash run.sh start --confirm-dedicated-lab. Attendre la sortie avant test ; aucune cible encore observée.
