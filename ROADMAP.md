@@ -12,12 +12,12 @@
 | J1 | [04 — Persistance, volumes, bind, NFS](docs/pedagogy/SECTION_04.md) | 03 v1 | Livré ; poursuite demandée | v2 guidage précis livrée pour relecture | À tester | 80–90 min |
 | J1 | [05 — Networking & HAProxy](docs/pedagogy/SECTION_05.md) | 04 v1 | Livré ; poursuite demandée | v2 guidage précis livrée pour relecture | À tester | 85–95 min |
 | J2 | [06 — Docker Compose et orchestration](docs/pedagogy/SECTION_06.md) | 05 v1 | Livré ; poursuite demandée | v2 guidage précis livrée pour relecture | À tester | 85–95 min |
-| J2 | [07 — Architecture Ansible et inventaires](docs/pedagogy/SECTION_07.md) | 06 v1 | Livré pour relecture | À concevoir | À tester | À estimer |
+| J2 | [07 — Architecture Ansible et inventaires](docs/pedagogy/SECTION_07.md) | 06 v1 | Livré ; poursuite demandée | Guidage précis livré pour relecture | À tester | 95–115 min |
 | J3 | 08 — Playbooks, Tasks et Facts | 07 | À concevoir | À concevoir | À tester | À estimer |
 | J3 | 09 — Vault et gestion des erreurs | 08 | À concevoir | À concevoir | À tester | À estimer |
 | J3 | 10 — Automatisation Docker avec Ansible | 09 | À concevoir | À concevoir | À tester | À estimer |
 
-Numéros des sections 06–10 prévisionnels. La demande de poursuivre autorise la conception suivante sans impliquer une validation technique ou une approbation explicite de tous les livrables. 6/9 modèles livrés ; 6/10 sections formateur prévisionnelles livrées. Cela ne représente pas un pourcentage d'achèvement des 21 h.
+Numéros des sections 06–10 prévisionnels. La demande de poursuivre autorise la conception suivante sans impliquer une validation technique ou une approbation explicite de tous les livrables. 6/9 modèles livrés ; 7/10 sections formateur prévisionnelles livrées. Cela ne représente pas un pourcentage d'achèvement des 21 h.
 
 ## Inventaire des fichiers livrés localement (non publiés dans le dépôt public)
 | Modèle | HTML + archive source (suffixe _Sources.zip) | Support HTML formateur | Tests de simulation documentés |
@@ -28,7 +28,7 @@ Numéros des sections 06–10 prévisionnels. La demande de poursuivre autorise 
 | 03 | SORIA_Docker_Modele_03_v1.html | Docker_Ansible_Section_04_Formateur_v2.html (remplace v1 pour relecture) | 64 assertions, 26 phases |
 | 04 | SORIA_Docker_Modele_04_v1.html | Docker_Ansible_Section_05_Formateur_v2.html (remplace v1 pour relecture) | 58 assertions, 25 phases |
 | 05 | SORIA_Docker_Modele_05_v1.html | Docker_Ansible_Section_06_Formateur_v2.html (remplace v1 pour relecture) | 74 assertions, 23 phases ; analyse YAML statique |
-| 06 | SORIA_Ansible_Modele_06_v1.html | À concevoir | 71 assertions, 23 phases ; analyse YAML statique |
+| 06 | SORIA_Ansible_Modele_06_v1.html | Docker_Ansible_Section_07_Formateur.html | 71 assertions, 23 phases ; analyse YAML statique |
 
 Les noms ci-dessus sont un inventaire, pas des liens de téléchargement. Les URL publiques SORIA Académie des six modèles ne sont pas confirmées. Les HTML formateur et ZIP livrés dans la conversation ne sont pas archivés dans ce dépôt public.
 
@@ -36,7 +36,7 @@ Les noms ci-dessus sont un inventaire, pas des liens de téléchargement. Les UR
 Sections 01–05 : 315–360 min (5 h 15–6 h) hors marges ; marge cumulée 35–55 min (section 02 : 5–10, sections 03–05 : 10–15 chacune), soit 350–415 min (5 h 50–6 h 55). Variante registre distant : 5–10 min supplémentaires ; total avec marges et variante 355–425 min (5 h 55–7 h 05). Préserver les TP obligatoires, limiter les compléments facultatifs et mesurer les temps pour respecter les 7 h. Temps de parole/pratique à mesurer ; ne pas assimiler ces estimations à un minutage réel.
 
 ## Budget J2 (provisoire)
-Section 06 : 85–95 min hors marge, 95–110 min avec marge ; modèle 06 Ansible livré ; support section 07 et durée à concevoir. Temps non mesurés.
+Section 06 : 85–95 min hors marge, 95–110 min avec marge ; section 07 : 95–115 min hors marge, 105–130 min avec marge ; total des sections 06–07 : 180–210 min hors marges, 200–240 min avec marges. Temps non mesurés ; répartition du reste de J2 à préciser lors des essais.
 
 ## Jalons transversaux
 - [Support participant PDF](docs/pedagogy/SUPPORT_PARTICIPANT.md) : structure définie, rédaction non commencée ; liens contextuels vers les URL vérifiées.
@@ -46,4 +46,4 @@ Section 06 : 85–95 min hors marge, 95–110 min avec marge ; modèle 06 Ansibl
 - Prochaine action autorisée : voir [HANDOFF](HANDOFF.md). À chaque livraison, mettre à jour la fiche section, ce tableau, le handoff et les repères participant concernés ; après test réel, consigner preuves et limites.
 
 ## Révision des conducteurs formateur
-Section 01 théorique : version personnelle du formateur conservée. Section 02 v2 : 104 instructions précises, livrée pour relecture et testée côté interface contre le modèle 01 v2. Section 03 v2 : 104 instructions, livrée pour relecture ; parcours des 25 phases du modèle 02 v1 et interface du support vérifiés dans Chromium. Section 04 v2 : 106 instructions, livrée pour relecture ; parcours des 26 phases du modèle 03 v1, paramètres RO/RW, erreurs et interface vérifiés dans Chromium. Section 05 v2 : 101 instructions, livrée pour relecture ; parcours des 25 phases du modèle 04 v1 et interface vérifiés dans Chromium. Section 06 v2 : 90 instructions, livrée pour relecture ; parcours des 23 phases du modèle 05 v1 et interface vérifiés dans Chromium. Sections 07–10 : à concevoir avec cette exigence. Les tests de lab et la publication restent distincts.
+Section 01 théorique : version personnelle du formateur conservée. Section 02 v2 : 104 instructions précises, livrée pour relecture et testée côté interface contre le modèle 01 v2. Section 03 v2 : 104 instructions, livrée pour relecture ; parcours des 25 phases du modèle 02 v1 et interface du support vérifiés dans Chromium. Section 04 v2 : 106 instructions, livrée pour relecture ; parcours des 26 phases du modèle 03 v1, paramètres RO/RW, erreurs et interface vérifiés dans Chromium. Section 05 v2 : 101 instructions, livrée pour relecture ; parcours des 25 phases du modèle 04 v1 et interface vérifiés dans Chromium. Section 06 v2 : 90 instructions, livrée pour relecture ; parcours des 23 phases du modèle 05 v1 et interface vérifiés dans Chromium. Section 07 : 105 instructions, livrée pour relecture directement avec guidage précis ; 23 phases et interface vérifiées dans Chromium. Sections 08–10 : à concevoir avec cette exigence. Les tests de lab et la publication restent distincts.
