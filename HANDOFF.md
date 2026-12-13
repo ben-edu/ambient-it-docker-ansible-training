@@ -1,7 +1,7 @@
 # HANDOFF — état consolidé au 13/12/2026
 
 ## Point de reprise immédiat
-**Phase actuelle : recette technique mono-VM, étape 5.1 achevée pour les collections ; étape 5.2 à préparer.** La conception des modèles est temporairement interrompue pour valider la faisabilité des TP. Ne pas repartir du début, ni recréer les trois cibles, ni relancer l'installation Docker/Ansible sur la VM de référence.
+**Phase actuelle : recette technique mono-VM, étape 5.2 : prérequis collection et requests confirmés ; test Docker local non exécuté.** La conception des modèles est temporairement interrompue pour valider la faisabilité des TP. Ne pas repartir du début, ni recréer les trois cibles, ni relancer l'installation Docker/Ansible sur la VM de référence.
 
 Lire [PROJECT_RULES.md](PROJECT_RULES.md), [ROADMAP.md](ROADMAP.md), [recette et preuves](docs/architecture/MONO_VM_VALIDATION.md) et les [sources de recette](labs/mono-vm-probe/README.md). Le catalogue de référence est [CATALOGUE.md](docs/requirements/CATALOGUE.md), annexe 11/11/2026, 21 h / 3 jours, 40 % théorie et 60 % pratique. L'original contractuel reste côté pilotage privé.
 
@@ -37,8 +37,11 @@ Six modèles 01 v2, 02–06 v1 et sept sections formateur livrés pour relecture
 - Modèles 07, 08, 09 / sections 08, 09, 10 : à concevoir (ad hoc/playbooks/facts, Vault/blocs/erreurs, automatisation Docker). Modèle 07 suspendu pendant cette recette. Garder périmètre catalogue, QCM et contraintes 21 h ; temps non mesurés. Pas de nouveau modèle avant instruction de reprise du formateur.
 
 ## NEXT — action exacte
-1. Dans le dossier de recette existant, vérifier requests avec `.venv/bin/python -c 'import requests; print(requests.__version__)'` ; confirmer aussi accès Docker local sans sudo si session changée. Ne pas répéter ansible-galaxy install.
+1. Prérequis requests et résolution du module Docker confirmés ; ne pas répéter les installations. Confirmer accès Docker local sans sudo si session changée. Le formateur rappelle la priorité des quatre livrables existants ; voir note ci-dessous avant de choisir la prochaine action.
 2. Préparer un **nouveau playbook de recette** versionné, dédié à community.docker 5.4.1 : localhost, ansible_connection=local, ansible_python_interpreter={{ ansible_playbook_python }}, ANSIBLE_COLLECTIONS_PATH=$PWD/.state/collections, contexte/socket Docker local. Vérifier documentation exacte des modules et dépendances. Créer une image et un conteneur jetables aux noms dédiés, contrôler l'état, rejouer pour idempotence, tester stop/start et nettoyage ciblé. Refuser les collisions et ne jamais toucher au projet soriaansibleprobe ni à CloudShop. Ne pas prétendre que le playbook existe déjà.
 3. Recueillir sortie du formateur ; enregistrer preuve/versions/limites et prochaine action. Puis recette NFS, registre privé ; adapter les modèles sur base de preuves et instruction. Conserver une base participante propre.
 
 Le présent fichier remplace les anciennes étapes obsolètes de HANDOFF ; l'historique détaillé demeure dans MONO_VM_VALIDATION.md et Git.
+
+## Dernier point de reprise et périmètre des corrections
+13/12/2026 — requests 2.34.2 importé avec succès dans .venv ; ansible-doc -t module -s community.docker.docker_container trouve le module dans .state/collections avec ANSIBLE_COLLECTIONS_PATH explicite. Warning DSA non bloquant. Aucun appel de module à l'API Docker encore exécuté. Le formateur rappelle le périmètre des corrections existantes : modèle 06/support 07 (architecture mono-VM déjà validée) et modèle 03/support 04 (NFS à valider). L'automatisation Docker concerne le futur modèle 09/section 10 ; le registre privé est une validation distincte du catalogue, pas une refonte identifiée. Recommandation : prioriser correction modèle 06/support 07 et validation NFS/modèle 03/support 04 ; différer le test Docker local complet à la conception du modèle 09 si le formateur retient cette priorité. Ordre définitif à confirmer par son instruction. Ne pas réinstaller les dépendances ni recréer les cibles.
