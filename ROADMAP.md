@@ -12,7 +12,7 @@
 | J1 | [04 — Persistance, volumes, bind, NFS](docs/pedagogy/SECTION_04.md) | 03 v1 | Livré ; poursuite demandée | v2 guidage précis livrée pour relecture | À tester | 80–90 min |
 | J1 | [05 — Networking & HAProxy](docs/pedagogy/SECTION_05.md) | 04 v1 | Livré ; poursuite demandée | v2 guidage précis livrée pour relecture | À tester | 85–95 min |
 | J2 | [06 — Docker Compose et orchestration](docs/pedagogy/SECTION_06.md) | 05 v1 | Livré ; poursuite demandée | v2 guidage précis livrée pour relecture | À tester | 85–95 min |
-| J2 | [07 — Architecture Ansible et inventaires](docs/pedagogy/SECTION_07.md) | 06 v1 | Livré ; poursuite demandée | Guidage précis livré pour relecture | À tester | 95–115 min |
+| J2 | [07 — Architecture Ansible et inventaires](docs/pedagogy/SECTION_07.md) | 06 v1 | Livré ; adaptation infrastructure requise | Livré ; adaptation requise | À tester | 95–115 min |
 | J3 | 08 — Playbooks, Tasks et Facts | 07 | À concevoir | À concevoir | À tester | À estimer |
 | J3 | 09 — Vault et gestion des erreurs | 08 | À concevoir | À concevoir | À tester | À estimer |
 | J3 | 10 — Automatisation Docker avec Ansible | 09 | À concevoir | À concevoir | À tester | À estimer |
@@ -47,3 +47,7 @@ Section 06 : 85–95 min hors marge, 95–110 min avec marge ; section 07 : 95�
 
 ## Révision des conducteurs formateur
 Section 01 théorique : version personnelle du formateur conservée. Section 02 v2 : 104 instructions précises, livrée pour relecture et testée côté interface contre le modèle 01 v2. Section 03 v2 : 104 instructions, livrée pour relecture ; parcours des 25 phases du modèle 02 v1 et interface du support vérifiés dans Chromium. Section 04 v2 : 106 instructions, livrée pour relecture ; parcours des 26 phases du modèle 03 v1, paramètres RO/RW, erreurs et interface vérifiés dans Chromium. Section 05 v2 : 101 instructions, livrée pour relecture ; parcours des 25 phases du modèle 04 v1 et interface vérifiés dans Chromium. Section 06 v2 : 90 instructions, livrée pour relecture ; parcours des 23 phases du modèle 05 v1 et interface vérifiés dans Chromium. Section 07 : 105 instructions, livrée pour relecture directement avec guidage précis ; 23 phases et interface vérifiées dans Chromium. Sections 08–10 : à concevoir avec cette exigence. Les tests de lab et la publication restent distincts.
+
+## Contrainte infrastructure confirmée
+Contrainte confirmée par le formateur le 13/12/2026 : une seule VM Ubuntu GUI par participant. Référence historique Kubernetes (26/11) : 6 vCPU, 16 Go RAM alloués (15 GiB visibles), disque 96 Go ; sudo et SSH observés sur cette ancienne VM. Ubuntu 24.04.5 LTS confirmé par sortie actuelle du formateur. Allocation et capacités de la prochaine session à recontrôler ; ne pas assimiler l'ancienne VM à un clone Docker & Ansible validé. Préserver la VM CloudShop existante. Aucune modification de VM effectuée.
+Revoir le modèle 06 et support 07 (cibles SSH internes en conteneurs : proposition à valider), ainsi que le contrat NFS du modèle 03/support 04 ; vérifier registre privé et automatisation Docker. Suspendre les nouveaux modèles Ansible jusqu'à validation de la solution. Les livrables existants restent archivés, pas de validation des TP.
