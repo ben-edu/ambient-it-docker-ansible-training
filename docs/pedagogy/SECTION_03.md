@@ -1,8 +1,8 @@
 # Section 03 — Images, Dockerfile, Registry & Multi-stage build
 
-Statut : support formateur HTML livré pour relecture, à la demande du formateur le 12/12/2026, sur la base du modèle 02 v1. Aucun TP Docker réel exécuté. La demande autorise la conception du support, pas la validation technique ni la publication définitive.
+Statut : support formateur HTML v2 livré pour relecture le 13/12/2026, sur la base du modèle 02 v1 ; première version livrée le 12/12/2026. Aucun TP Docker réel exécuté. La demande autorise la conception du support, pas la validation technique ni la publication définitive.
 
-## Progression
+## Progression initiale (v1, remplacée pour le minutage par la v2)
 | Unité | Contenu | Durée indicative |
 |---|---|---:|
 | 3.1 / A | Alpine 3.23, inspect/history, deux conteneurs, écriture isolée et suppression ciblée | 11 min |
@@ -26,3 +26,10 @@ https://docs.docker.com/reference/dockerfile/
 https://docs.docker.com/build/cache/invalidation/
 https://docs.docker.com/build/building/multi-stage/
 https://docs.docker.com/build/ci/github-actions/local-registry/
+
+## Révision v2 — conducteur détaillé (13/12/2026)
+Fichier local Docker_Ansible_Section_03_Formateur_v2.html, 23 écrans, 104 instructions APP/VM/VÉRIFIER/PREP. Captures, commandes, configurations et scripts oraux originaux conservés ; anciens scripts dépliables. Guidage par libellés exacts du modèle 02 v1 : contexte, phase, composant, état pédagogique, paramètres de cache/registre/compilation, discours associé, manipulation réelle et contrôle. Les paramètres recalculent la phase courante ; les erreurs peuvent ramener à la première phase bloquée. Les deux phases du push correspondent à une seule commande réelle. En multi-stage, ne pas refaire les builds du bloc récapitulatif du modèle. La variante privée distante reste conditionnée à la préparation du registre approuvé ; pas de substitution du registre local à cet objectif.
+
+Contrôle Chromium via set_content : parcours des 25 phases, sélection des composants, paramètres de cache, erreur COPY, refus/indisponibilité registre, références de tag, choix single/multi et erreur de compilation ; support : navigation 23 écrans, 104 étapes, chargement des 22 images (21 captures et un visuel complémentaire), volet oral, zoom, copie, projection avec fiche PREP masquée, largeur mobile. Aucune erreur JS relevée pendant ces essais. Aucun Docker réel exécuté. Modèle inchangé. Fichier non publié dans le dépôt public.
+
+Durée cible révisée 75–85 min, nominal 79 min hors incidents et variante distante ; marge 10–15 min, variante distante 5–10 min si préparée. Temps estimés et non mesurés. Relecture attendue.
