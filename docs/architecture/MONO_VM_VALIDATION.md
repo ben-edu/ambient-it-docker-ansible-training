@@ -43,3 +43,6 @@ Diagnostic du 13/12/2026 : ambient-user (UID/GID 1000) est déclaré membre du g
 
 ## Prérequis Python confirmé
 13/12/2026 — le formateur confirme la réussite de python3 -c 'import venv, ensurepip; print("VENV OK")' : imports disponibles. La création effective du venv et l'installation Ansible restent à vérifier lors du start. Commande suivante depuis le dossier du kit : bash run.sh start --confirm-dedicated-lab. Attendre la sortie avant test ; aucune cible encore observée.
+
+## Démarrage des trois cibles observé
+13/12/2026 — run.sh start --confirm-dedicated-lab : construction image soria-ansible-probe:local observée (ID sha256:f7be5be542db5f4168f14724a9dca7e1fbb0cddfe6d5ce715d298d54368bebb7), réseau soriaansibleprobe_lab créé, trois conteneurs proxy/web1/web2 Up, publications loopback 22211/22212/22213 vers 22 et 28083 vers 80 sur proxy. Trois empreintes hôtes ED25519 distinctes affichées, marqueur PREPARED observé. Extrait final de sortie seulement, version exacte ansible-core non communiquée. Statut TARGETS_STARTED_OBSERVED ; SSH, Ansible, HAProxy, HTTP et consommation non encore validés. Prochaine commande bash run.sh test ; examiner la sortie complète et le marqueur final. Ne pas supprimer ni modifier CloudShop. NFS, registre privé et automatisation Docker distincts restent ouverts.
