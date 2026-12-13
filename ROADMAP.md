@@ -55,3 +55,5 @@ Revoir le modèle 06 et support 07 (cibles SSH internes en conteneurs : proposit
 Recette mono-VM : [protocole et statut](docs/architecture/MONO_VM_VALIDATION.md). Prototype Ansible/SSH/HAProxy préparé et contrôlé statiquement, archive locale livrée. Exécution sur VM en attente du préflight ; NFS, registre TLS et automatisation Docker encore à tester. Aucune modification des modèles ni validation réelle.
 
 Préflight partiel observé le 13/12 : VM actuelle 6 CPU, 15 GiB RAM (13 disponibles), 70G disque disponible, Python 3.12.3, client Docker 29.10.2 et Compose v5.8.1 ; moteur local et collisions à vérifier avant recette. Voir MONO_VM_VALIDATION.md. Pas de test réel du prototype.
+
+Sources de la recette mono-VM v1 publiées dans [labs/mono-vm-probe](labs/mono-vm-probe/) (15 fichiers, empreintes vérifiées). Récupération Git plutôt que ZIP ; préflight du kit puis test réel en attente.
