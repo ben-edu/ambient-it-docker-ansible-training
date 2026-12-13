@@ -1,7 +1,8 @@
 # Section 04 — Persistance, Volumes, Bind mounts & NFS
 
-Statut : support formateur HTML livré pour relecture, à la demande du formateur, sur la base du modèle 03 v1. Aucun TP Docker/NFS réel exécuté.
+Statut : support formateur HTML v2 livré pour relecture le 13/12/2026, sur la base du modèle 03 v1 ; première version livrée précédemment. Aucun TP Docker/NFS réel exécuté.
 
+## Progression initiale (v1, remplacée pour le minutage par la v2)
 | Unité | Contenu | Durée indicative |
 |---|---|---:|
 | 4.1 / A | Couche inscriptible, fichier alpha, stop/start, rm et recréation | 11 min |
@@ -26,3 +27,10 @@ https://docs.docker.com/engine/storage/volumes/
 https://docs.docker.com/engine/storage/bind-mounts/
 https://docs.docker.com/reference/cli/docker/volume/create/
 https://ubuntu.com/server/docs/how-to/networking/install-nfs/
+
+## Révision v2 — conducteur détaillé (13/12/2026)
+Fichier local Docker_Ansible_Section_04_Formateur_v2.html, 25 écrans, 106 instructions APP/VM/VÉRIFIER/PREP. Captures, commandes et scripts originaux conservés, compléments dépliables. Guidage par libellés exacts du modèle 03 v1 : contexte, phase, composant, état pédagogique, paramètres RO/RW et erreurs NFS, discours associé, manipulation réelle et contrôle. Les paramètres recalculent la phase courante ; une erreur peut ramener à la première phase bloquée. Les changements RO/RW réels nécessitent la recréation du conteneur. Distinguer VM A, VM B et serveur NFS ; ne pas utiliser les IP documentaires ni provoquer de panne réelle. Le nettoyage final NFS est une opération réelle distincte sans phase correspondante dans D. Deux fiches PREP masquées en projection.
+
+Contrôle Chromium via set_content : parcours des 26 phases, sélections des composants, RO/RW B/C, source bind absente, NFS réseau indisponible/export refusé/écriture refusée ; support : navigation des 25 écrans, 106 étapes, chargement des images, volet oral, zoom, copie, projection privée et largeur mobile. Aucune erreur JS relevée lors de ces essais. Aucun Docker/NFS réel exécuté. Modèle inchangé. Fichier non publié dans le dépôt public.
+
+Durée cible 80–90 min, nominal 85 min (A 13, B 22, C 23, D 25, synthèse 2), marge 10–15 min. Temps estimés non mesurés. Relecture attendue.
