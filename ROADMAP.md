@@ -57,3 +57,5 @@ Recette mono-VM : [protocole et statut](docs/architecture/MONO_VM_VALIDATION.md)
 Préflight partiel observé le 13/12 : VM actuelle 6 CPU, 15 GiB RAM (13 disponibles), 70G disque disponible, Python 3.12.3, client Docker 29.10.2 et Compose v5.8.1 ; moteur local et collisions à vérifier avant recette. Voir MONO_VM_VALIDATION.md. Pas de test réel du prototype.
 
 Sources de la recette mono-VM v1 publiées dans [labs/mono-vm-probe](labs/mono-vm-probe/) (15 fichiers, empreintes vérifiées). Récupération Git plutôt que ZIP ; préflight du kit puis test réel en attente.
+
+Recette réelle mono-VM : SSH, inventaires, ping, facts et file idempotent validés sur la VM de test ; Nginx installé mais HTTP refusé, HAProxy non exécuté. Diagnostic en cours. VM participants propres, Docker/Ansible non installés au départ. Voir MONO_VM_VALIDATION.md.
