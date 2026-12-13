@@ -61,3 +61,5 @@ Sources de la recette mono-VM v1 publiées dans [labs/mono-vm-probe](labs/mono-v
 Recette réelle mono-VM : SSH, inventaires, ping, facts et file idempotent validés sur la VM de test ; Nginx installé mais HTTP refusé, HAProxy non exécuté. Diagnostic en cours. VM participants propres, Docker/Ansible non installés au départ. Voir MONO_VM_VALIDATION.md.
 
 13/12/2026 — EXECUTED_PASS SSH/Ansible/HAProxy mono-VM : 3 cibles, 0 échec, 12 HTTP alternées, 66,30 MiB conteneurs en instantané. Architecture de la section 07 confirmée sur VM testée ; adaptation modèle 06/support 07 requise. NFS, registre privé et automatisation Docker non testés. Voir MONO_VM_VALIDATION.md.
+
+Rejeu complet de la recette Ansible/HAProxy réussi : changed=0 et failed=0 sur les trois cibles, 12 HTTP alternées, 66,00 MiB conteneurs en instantané. Idempotence du playbook complet sur état convergé validée. Automatisation Docker, NFS et registre privé restent à tester.
