@@ -1,0 +1,98 @@
+---
+- name: Verifier les facts reels sur les trois cibles
+  hosts: lab
+  gather_facts: true
+  tasks:
+    - name: Prouver la distinction des cibles et du controleur
+      ansible.builtin.assert:
+        that:
+          - ansible_facts.hostname == inventory_hostname
+          - ansible_facts.distribution == 'Ubuntu'
+          - ansible_facts.python.version.major == 3
+          - ansible_facts.service_mgr != 'systemd'
+    - name: Afficher les facts utiles
+      ansible.builtin.debug:
+        msg: "{{ inventory_hostname }} : {{ ansible_facts.distribution }} {{ ansible_facts.distribution_version }}, {{ ansible_facts.service_mgr }}, Python {{ ansible_facts.python.version.major }}.{{ ansible_facts.python.version.minor }}"
+    - name: Creer le repertoire de test
+      ansible.builtin.file:
+        path: /home/lab/ansible-probe-demo
+        state: directory
+        mode: '0755'
+      register: first_pass
+    - name: Rejouer le meme etat
+      ansible.builtin.file:
+        path: /home/lab/ansible-probe-demo
+        state: directory
+        mode: '0755'
+      register: second_pass
+    - name: Verifier idempotence du module file
+      ansible.builtin.assert:
+        that: not second_pass.changed
+
+- name: Installer et demarrer les deux serveurs web
+  hosts: web
+  become: true
+  gather_facts: false
+  tasks:
+    - name: Installer Nginx sans auto-demarrage par APT
+      ansible.builtin.apt:
+        name: nginx
+        state: present
+        update_cache: true
+        cache_valid_time: 3600
+        policy_rc_d: 101
+    - name: Ecrire la page de test
+      ansible.builtin.copy:
+        content: "{{ inventory_hostname }}\n"
+        dest: /var/www/html/index.html
+        owner: root
+        group: root
+        mode: '0644'
+    - name: Valider la configuration
+      ansible.builtin.command: nginx -t
+      changed_when: false
+    - name: Demarrer Nginx sans systemd (conteneurs jetables)
+      ansible.builtin.command: nginx
+      args:
+        creates: /run/nginx.pid
+    - name: Verifier HTTP local
+      ansible.builtin.uri:
+        url: http://127.0.0.1/
+        return_content: true
+      register: page
+      until: page.status == 200 and (page.content | trim) == inventory_hostname
+      retries: 10
+      delay: 1
+
+- name: Installer HAProxy par playbook
+  hosts: proxies
+  become: true
+  gather_facts: false
+  tasks:
+    - name: Installer HAProxy sans auto-demarrage
+      ansible.builtin.apt:
+        name: haproxy
+        state: present
+        update_cache: true
+        cache_valid_time: 3600
+        policy_rc_d: 101
+    - name: Installer la configuration de lab
+      ansible.builtin.copy:
+        src: haproxy.cfg
+        dest: /etc/haproxy/haproxy.cfg
+        owner: root
+        group: root
+        mode: '0644'
+        validate: 'haproxy -c -f %s'
+    - name: Demarrer HAProxy sans systemd (conteneur jetable)
+      ansible.builtin.command: haproxy -D -f /etc/haproxy/haproxy.cfg -p /run/haproxy-probe.pid
+      args:
+        creates: /run/haproxy-probe.pid
+    - name: Verifier une reponse HTTP apres convergence
+      ansible.builtin.uri:
+        url: http://127.0.0.1/
+        return_content: true
+      register: proxy_page
+      until: proxy_page.status == 200 and (proxy_page.content | trim) in ['web1', 'web2']
+      retries: 20
+      delay: 1

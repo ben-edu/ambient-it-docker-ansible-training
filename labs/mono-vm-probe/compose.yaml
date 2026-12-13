@@ -1,0 +1,29 @@
+name: soriaansibleprobe
+x-target: &target
+  image: soria-ansible-probe:local
+  init: true
+  restart: 'no'
+  volumes:
+    - type: bind
+      source: ./.state/id_ed25519.pub
+      target: /run/lab-authorized-key.pub
+      read_only: true
+      bind:
+        create_host_path: false
+  networks: [lab]
+services:
+  proxy:
+    <<: *target
+    hostname: proxy
+    ports: ['127.0.0.1:22211:22', '127.0.0.1:28083:80']
+  web1:
+    <<: *target
+    hostname: web1
+    ports: ['127.0.0.1:22212:22']
+  web2:
+    <<: *target
+    hostname: web2
+    ports: ['127.0.0.1:22213:22']
+networks:
+  lab:
+    driver: bridge
