@@ -53,3 +53,5 @@ Contrainte confirmée par le formateur le 13/12/2026 : une seule VM Ubuntu GUI p
 Revoir le modèle 06 et support 07 (cibles SSH internes en conteneurs : proposition à valider), ainsi que le contrat NFS du modèle 03/support 04 ; vérifier registre privé et automatisation Docker. Suspendre les nouveaux modèles Ansible jusqu'à validation de la solution. Les livrables existants restent archivés, pas de validation des TP.
 
 Recette mono-VM : [protocole et statut](docs/architecture/MONO_VM_VALIDATION.md). Prototype Ansible/SSH/HAProxy préparé et contrôlé statiquement, archive locale livrée. Exécution sur VM en attente du préflight ; NFS, registre TLS et automatisation Docker encore à tester. Aucune modification des modèles ni validation réelle.
+
+Préflight partiel observé le 13/12 : VM actuelle 6 CPU, 15 GiB RAM (13 disponibles), 70G disque disponible, Python 3.12.3, client Docker 29.10.2 et Compose v5.8.1 ; moteur local et collisions à vérifier avant recette. Voir MONO_VM_VALIDATION.md. Pas de test réel du prototype.
