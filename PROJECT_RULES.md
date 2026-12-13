@@ -75,3 +75,6 @@ Le formateur conserve sa propre section 01 théorique, sans modification. À par
 ## Contrainte d'infrastructure — 13/12/2026
 Contrainte confirmée par le formateur le 13/12/2026 : une seule VM Ubuntu GUI par participant. Référence historique Kubernetes (26/11) : 6 vCPU, 16 Go RAM alloués (15 GiB visibles), disque 96 Go ; sudo et SSH observés sur cette ancienne VM. Ubuntu 24.04.5 LTS confirmé par sortie actuelle du formateur. Allocation et capacités de la prochaine session à recontrôler ; ne pas assimiler l'ancienne VM à un clone Docker & Ansible validé. Préserver la VM CloudShop existante. Aucune modification de VM effectuée.
 Concevoir les TP pour une seule VM par participant ; toute cible supplémentaire doit être logique/interne ou explicitement fournie et validée. Vérifier la faisabilité de tous les TP avant de poursuivre les modèles Ansible. Ne pas présumer un accès inter-VM ou un serveur NFS fourni.
+
+## Autorisation de préparation des VM — 13/12/2026
+Le formateur confirme que les VM Ambient IT peuvent être préparées et modifiées selon les besoins pédagogiques. Isoler les TP, préserver les ressources existantes hors périmètre, documenter les modifications et leur réversibilité. Ne pas confondre autorisation de préparation, disponibilité de snapshots et validation technique.
