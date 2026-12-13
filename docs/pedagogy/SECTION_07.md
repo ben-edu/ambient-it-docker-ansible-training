@@ -57,3 +57,5 @@ Recette réelle partielle du 13/12/2026 : SSH, deux inventaires, ping, facts et 
 Retenir pour la V2 le contrôleur natif et trois conteneurs cibles Ubuntu SSH/Python, groupes lab/proxies/web, ports loopback 22211–22213, compte lab, clés générées individuellement. Distinguer cibles conteneurisées des VM indépendantes, prévoir préparation après installation Docker, conserver installation Ansible en classe. Pas de systemctl dans les cibles. Le modèle et le support ne sont pas encore modifiés.
 
 Rejeu intégral du playbook corrigé observé : changed=0, failed=0, unreachable=0 sur les trois cibles ; 12 HTTP réparties également. Idempotence du playbook en état convergé validée ; pas de test à froid complet ni validation des autres TP. Modèle 06/support 07 à adapter.
+
+Point de reprise 13/12/2026 : ansible-core 2.21.7 et Python 3.12.3 observés dans le venv de recette ; topologie mono-VM et idempotence confirmées. La version pipx pédagogique reste à éprouver sur VM propre. Ne pas confondre recette et TP final. V2 modèle/support non réalisée ; reprise après instruction. Voir HANDOFF.md.
