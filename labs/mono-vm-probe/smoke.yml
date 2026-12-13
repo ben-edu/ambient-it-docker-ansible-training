@@ -51,10 +51,18 @@
     - name: Valider la configuration
       ansible.builtin.command: nginx -t
       changed_when: false
-    - name: Demarrer Nginx sans systemd (conteneurs jetables)
+    - name: Observer le processus Nginx dans le conteneur
+      ansible.builtin.shell: |
+        for f in /proc/[0-9]*/comm; do
+          if grep -qx nginx "$f" 2>/dev/null; then exit 0; fi
+        done
+        exit 1
+      register: nginx_process
+      changed_when: false
+      failed_when: nginx_process.rc not in [0, 1]
+    - name: Demarrer Nginx sans systemd si aucun processus actif
       ansible.builtin.command: nginx
-      args:
-        creates: /run/nginx.pid
+      when: nginx_process.rc == 1
     - name: Verifier HTTP local
       ansible.builtin.uri:
         url: http://127.0.0.1/
@@ -84,10 +92,18 @@
         group: root
         mode: '0644'
         validate: 'haproxy -c -f %s'
-    - name: Demarrer HAProxy sans systemd (conteneur jetable)
+    - name: Observer le processus HAProxy dans le conteneur
+      ansible.builtin.shell: |
+        for f in /proc/[0-9]*/comm; do
+          if grep -qx haproxy "$f" 2>/dev/null; then exit 0; fi
+        done
+        exit 1
+      register: haproxy_process
+      changed_when: false
+      failed_when: haproxy_process.rc not in [0, 1]
+    - name: Demarrer HAProxy sans systemd si aucun processus actif
       ansible.builtin.command: haproxy -D -f /etc/haproxy/haproxy.cfg -p /run/haproxy-probe.pid
-      args:
-        creates: /run/haproxy-probe.pid
+      when: haproxy_process.rc == 1
     - name: Verifier une reponse HTTP apres convergence
       ansible.builtin.uri:
         url: http://127.0.0.1/
