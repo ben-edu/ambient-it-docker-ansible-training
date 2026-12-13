@@ -37,7 +37,7 @@ Le support participant PDF autonome est maintenu. Il renverra, aux endroits pert
 | 03 | Volumes, Bind mounts & NFS | J1 | v1 livré ; URL à renseigner |
 | 04 | Docker Networking & HAProxy | J1 | v1 livré ; URL à renseigner |
 | 05 | Docker Compose et introduction à l'orchestration | J2 | v1 livré ; URL à renseigner |
-| 06 | Architecture Ansible & Inventaires | J2 | À renseigner |
+| 06 | Architecture Ansible & Inventaires | J2 | v1 livré ; URL à renseigner |
 | 07 | Playbooks, Tasks & Facts | J3 | À renseigner |
 | 08 | Ansible Vault & gestion des erreurs | J3 | À renseigner |
 | 09 | Automatisation Docker avec Ansible | J3 | À renseigner |
@@ -58,3 +58,6 @@ Support formateur HTML livré pour relecture. Le futur PDF reprendra la séquenc
 ## Repères section 06 / modèle 05
 Modèle 05 v1 et support formateur section 06 livrés ; le futur PDF reprendra la séquence réelle A/B/C/D. Fichiers compose.yaml, compose.data.yaml, haproxy.cfg et pages Nginx, commandes config/up/ps/logs/stop/start/down, vérification HTTP et persistance ; distinction down/-v, dépendances et santé, comparaison Compose/Swarm/Kubernetes/OpenShift. Lien contextuel à renseigner après publication vérifiée. Voir [SECTION_06.md](SECTION_06.md). Aucun test réel ni PDF commencé.
 Le support section 06 inclut les fichiers complets et la reprise autonome des pages Nginx et haproxy.cfg, la validation HAProxy avant mise en service, les IDs avant/après stop/start et changement de port, le projet de volume distinct et le choix de nettoyage conservateur ou destructif facultatif. Ne pas confondre simulation et preuve de TP. URL publique du modèle 05 à renseigner.
+
+## Repères section 07 / modèle 06
+Modèle Ansible v1 livré pour relecture ; support formateur à concevoir sur instruction. Le futur PDF reprendra la séquence réelle : contrôleur/cibles, installation ansible-core, inventaires INI/YAML complets, groupes lab/proxies/web, motifs et --list-hosts, SSH avec contrôle d'identité, ping Ansible, module file et idempotence. Les IP documentaires et le compte illustratif devront être remplacés par les valeurs validées du lab. Pas de secret ni de clé privée dans le PDF. Lien contextuel du modèle 06 à renseigner après publication vérifiée. Voir [SECTION_07.md](SECTION_07.md). Aucun test réel ni PDF commencé.
