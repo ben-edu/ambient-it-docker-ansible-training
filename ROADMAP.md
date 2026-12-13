@@ -59,3 +59,5 @@ Préflight partiel observé le 13/12 : VM actuelle 6 CPU, 15 GiB RAM (13 disponi
 Sources de la recette mono-VM v1 publiées dans [labs/mono-vm-probe](labs/mono-vm-probe/) (15 fichiers, empreintes vérifiées). Récupération Git plutôt que ZIP ; préflight du kit puis test réel en attente.
 
 Recette réelle mono-VM : SSH, inventaires, ping, facts et file idempotent validés sur la VM de test ; Nginx installé mais HTTP refusé, HAProxy non exécuté. Diagnostic en cours. VM participants propres, Docker/Ansible non installés au départ. Voir MONO_VM_VALIDATION.md.
+
+13/12/2026 — EXECUTED_PASS SSH/Ansible/HAProxy mono-VM : 3 cibles, 0 échec, 12 HTTP alternées, 66,30 MiB conteneurs en instantané. Architecture de la section 07 confirmée sur VM testée ; adaptation modèle 06/support 07 requise. NFS, registre privé et automatisation Docker non testés. Voir MONO_VM_VALIDATION.md.
