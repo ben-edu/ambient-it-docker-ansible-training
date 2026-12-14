@@ -34,7 +34,7 @@ Le support participant PDF autonome est maintenu. Il renverra, aux endroits pert
 |---|---|---|---|
 | 01 | Installation, architecture Docker & premier conteneur | J1 | Modèle v2 approuvé ; URL publique à renseigner |
 | 02 | Images, Dockerfile, Registry & Multi-stage build | J1 | v1 livré ; URL à renseigner |
-| 03 | Volumes, Bind mounts & NFS | J1 | v1 livré ; URL à renseigner |
+| 03 | Volumes, Bind mounts & NFS | J1 | v2 mono-VM livrée pour staging ; URL à vérifier |
 | 04 | Docker Networking & HAProxy | J1 | v1 livré ; URL à renseigner |
 | 05 | Docker Compose et introduction à l'orchestration | J2 | v1 livré ; URL à renseigner |
 | 06 | Architecture Ansible & Inventaires | J2 | v2 mono-VM livrée pour staging ; URL à vérifier |
@@ -65,3 +65,5 @@ Le conducteur V2 (26 écrans, 116 instructions) est la référence pédagogique 
 
 ## Mise à jour du contrat NFS — 14/12/2026
 Recette NFS mono-VM réussie, remplace le contrat multi-hôtes des anciens repères section 04. Le futur PDF devra reprendre la V2 du modèle 03 et le support 04 V3 (non encore produits), deux volumes local distincts sur même moteur, export natif loopback NFSv4.2, UID/GID1000:1000, root_squash, RO et persistance après retrait/recréation. Distinguer PREP serveur et CLASS commandes Docker. Ne pas présenter deux hôtes indépendants ni simuler un résultat réel. Voir MONO_VM_VALIDATION.md et SECTION_04.md. Aucun PDF commencé.
+
+Modèle 03 V2 livré le 14/12/2026 ; 26 phases, 96 assertions. Le futur PDF devra reprendre le contexte D révisé, PREP NFS séparée du TP, deux volumes distincts sur même moteur, NFSv4.2 loopback, RO/root_squash et persistance ; ne pas reprendre les IP documentaires ni la topologie deux hôtes de la V1. Attendre conducteur 04 V3 et URL vérifiée. Aucun PDF commencé.
