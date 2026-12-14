@@ -41,3 +41,24 @@ Ces occurrences sont implémentées dans SORIA dev 68018b1f ; CI/Jenkins/staging
 | 04 Stockage | 03 | B · partage volume, RO, retrait et recréation | #apres-volume |
 | 04 Stockage | 03 | C · dossier hôte, Nginx, RO/RW | #apres-bind |
 | 04 Stockage | 03 | D · NFS mono-VM, montage, protections et persistance | #apres-nfs |
+
+## Architecture Docker unifiée — décision du 14/12/2026
+Après lecture du catalogue, des sections 01–06, des sources modèles réseau/Compose et des cours existants, cible prévisionnelle : un modèle Docker central, à l'URL stable du modèle 01, plusieurs vues ciblées. Ce choix n'impose ni nombre de vues ni nombre définitif de modèles. Introduction sans simulation ; installation (Engine/runtime/HTTP) ; images (couches et cycle de vie, build/cache, registry, multi-stage) ; stockage (volume, bind, NFS) ; réseau (drivers, DNS, ports, HAProxy) ; Compose (services, état souhaité, cycle de vie et réutilisation réseau/stockage). Pour l'introduction à l'orchestration, réutiliser les deux modèles Kubernetes existants au besoin, sans les modifier ; comparaison Swarm/Kubernetes/OpenShift dans le cours, simulation supplémentaire seulement si nécessaire. Les vues réseau et Compose ne sont pas encore conçues dans ce lot. Ansible hors périmètre. Toute extension de modèle doit répondre à un besoin pédagogique, réutiliser les vues/composants existants, et ne jamais imposer un modèle par section. Un modèle à plusieurs vues n'est pas un scénario global continu : les états sont indépendants, pas d'exécution réelle.
+Garde : les anciens modèles 02/03 restent sources historiques, retirés du chemin de build et du catalogue après intégration du PR. Leurs anciennes routes de preview ne seront plus servies. Préserver la vue architecture 01 approuvée ; seules les extensions non approuvées sont staging-only, y compris les données JS et les liens. Les modèles 04/05/06 anciens restent preview, non approuvés, jusqu'à décision et refonte. Main gelé, audit final et promotion explicite maintenus.
+
+## Matrice cible du PR #95 (non encore intégrée)
+| Leçon | Vue du modèle Docker unique | Retour |
+|---|---|---|
+| Introduction | aucune | — |
+| Installation | architecture | #apres-simulation |
+| Conteneur | architecture · noyau/runtime | #apres-modele-01 |
+| Conteneur | layers · écritures isolées | #apres-couches |
+| Images | build | #apres-construction |
+| Images | registry | #apres-registre |
+| Images | multi | #apres-multi |
+| Stockage | layers · stop/start/rm | #apres-layer |
+| Stockage | volume | #apres-volume |
+| Stockage | bind | #apres-bind |
+| Stockage | nfs | #apres-nfs |
+| Réseau / Compose | à déterminer dans le modèle central | à concevoir |
+Cette matrice remplace le découpage 01/02/03 dès intégration du PR ; les occurrences précédentes restent l'historique de dev. Le retour et le périmètre oral sont contextualisés.
