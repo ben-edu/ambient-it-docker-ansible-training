@@ -13,7 +13,7 @@
 | Ressource | Phénomènes | Statut |
 |---|---|---|
 | Modèle 01 | Architecture Docker, runtime, Nginx et HTTP | Approuvé visuellement |
-| Modèle 02 | Images/couches, construction/cache, registre, multi-stage | Refonte section 03 |
+| Modèle 02 | Images/couches, construction/cache, registre, multi-stage | Refondu sur dev, recette à confirmer |
 | Modèle 03 | Persistance, volumes, bind, NFS | Ancienne prévisualisation à refondre |
 | Modèle 04 | Réseaux et HAProxy | Ancienne prévisualisation à refondre |
 | Modèle 05 | Compose et orchestration | Ancienne prévisualisation à refondre |
@@ -27,5 +27,7 @@ Cette table est un inventaire de ressources, pas un nombre imposé. Contrats et 
 | 02 Installation | 01 | Demande, image, runtime, HTTP | installation #apres-simulation |
 | 03 Conteneur | 01 | Noyau partagé/runtime uniquement, rappel | conteneur #apres-modele-01 |
 | 03 Conteneur | 02 | Couches et écritures isolées | conteneur #apres-couches |
-| 03 Images | 02 | Construction/cache ; registre ; multi-stage, chacun au point utile | ancres spécifiques de la leçon |
-Ces dernières lignes sont le plan d'intégration, à confirmer sur SHA et staging. Le futur support vocal précise les clics et le périmètre oral à chaque occurrence, pas une lecture intégrale.
+| 03 Images | 02 | B · Construction/cache ; observer FROM, RUN, COPY, CMD et cache, sans reprendre les couches | images #apres-construction |
+| 03 Images | 02 | C · Registry ; tag, blobs, manifeste et pull | images #apres-registre |
+| 03 Images | 02 | D · Multi-stage ; compiler puis sélectionner le binaire, comparaison | images #apres-multi |
+Ces occurrences sont implémentées dans SORIA dev 68018b1f ; CI/Jenkins/staging et relecture à confirmer. Le futur support vocal précise les clics et le périmètre oral à chaque occurrence, pas une lecture intégrale.
