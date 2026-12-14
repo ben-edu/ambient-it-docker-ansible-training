@@ -32,3 +32,5 @@ Dossier VM : ~/soria-ansible-probe-v1/labs/mono-vm-probe (clone du dépôt publi
 
 ## Sources historiques
 Les anciens supports HTML/ZIP privés, repères, versions et résultats Chromium sont inventoriés dans ROADMAP et les fiches par section ; ne pas les republier ni déclarer leurs fichiers exacts accessibles sans vérification. La recette NFS mono-VM est dans MONO_VM_VALIDATION.md ; aucun nouveau test lors de la refonte.
+
+Contrôle complémentaire de 68018b1f : Repository validation 49278930934 success et BTS production publication QA 49278931059 success (build production et preview). Browser QA 49278930960 en cours (Kubernetes et navigation success, Docker regression en cours) ; Jenkins dev #380 pending. Pas de preuve finale de déploiement ni d'approbation visuelle de section 03.
