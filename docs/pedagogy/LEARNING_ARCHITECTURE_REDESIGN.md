@@ -25,3 +25,6 @@ Garde : les anciens modèles 02/03 restent sources historiques, retirés du chem
 
 ## Mise à jour active — modèle unifié et réseaux
 Modèle central Docker 01 approuvé le 14/12/2026 ; 02/03 absorbés, 04 absorbé par extension réseau (drivers, DNS, HAProxy) en section 05, port publishing réutilise la vue architecture. Anciens 02/03/04 : sources historiques uniquement, aucune publication autonome. Extensions nouvelles preview-only jusqu'à promotion autorisée. Anciennes descriptions des modèles séparés dans les paragraphes précédents = historique, pas un plan actif. Modèles 05/06 anciens restent preview. La section Compose réutilisera le même modèle selon besoin, sans quota. Les deux modèles Kubernetes restent inchangés.
+
+## Mise à jour active — fin de conception Docker
+Le modèle central Docker 01 couvre architecture, images, stockage, réseau et Compose (13 vues sur dev 4bb26838). Anciens modèles autonomes 02/03/04/05 : historique uniquement, retirés du build et du catalogue. Seul l'ancien modèle Ansible 06 reste preview séparé ; aucune correspondance automatique entre modèle et section. Réutilisation du modèle Kubernetes existant pour l'introduction orchestration, sans modification. Toutes extensions non promues restent staging-only ; main gelé. Contrôles et relecture avant la conception Ansible, puis recette réelle de l’ensemble et supports vocaux privés.
