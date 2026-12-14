@@ -1,6 +1,6 @@
 # Point d'entrée — Docker & Ansible
 
-1. Lire [HANDOFF.md](HANDOFF.md) pour l'état réel et la prochaine action.
+1. Lire [HANDOFF.md](HANDOFF.md) pour l'état réel et la prochaine action. Depuis le 14/12/2026, lire aussi [le cadrage de refonte pédagogique](docs/pedagogy/LEARNING_ARCHITECTURE_REDESIGN.md) ; conception suspendue jusqu'à validation de la structure.
 2. Lire [ROADMAP.md](ROADMAP.md) pour le tableau des modèles, sections, livraisons, validations et budget.
 3. Lire [PROJECT_RULES.md](PROJECT_RULES.md) pour les règles de collaboration.
 4. Lire uniquement les fiches du bloc concerné dans [docs/pedagogy](docs/pedagogy/) et, pour son périmètre, [CATALOGUE.md](docs/requirements/CATALOGUE.md). Le [SUPPORT_PARTICIPANT.md](docs/pedagogy/SUPPORT_PARTICIPANT.md) définit le futur PDF et les repères des simulateurs.
