@@ -73,3 +73,12 @@ Cette matrice remplace le découpage 01/02/03 depuis l'intégration du PR ; les 
 | 05 Réseaux | dns · bridge commun / isolation | #apres-dns |
 | 05 Réseaux | architecture · étape 6, publication et HTTP seulement | #apres-ports |
 | 05 Réseaux | haproxy · requêtes et checks | #apres-haproxy |
+
+14/12/2026 — le formateur demande la suite après section 05, sans approbation visuelle distincte de celle-ci ; Jenkins dev #383 success sur 79496f09, aucune Action retournée lors du contrôle. Section 06 conçue sur SORIA dev 4bb268382ebdaac49e57491c37e20651c36c241d, 14 fichiers vérifiés, main 8488dd70 identique. Leçon docker/06-compose (~90 min estimées, testedWith vide) : réutilisation ~/docker-model04/a/index.html, b/index.html et haproxy.cfg ; deux YAML complets issus du modèle historique 05 (compose05, services net04-a/net04-b/proxy, réseau lb, port 8083 puis 8084 ; compose05-data, writer et data). Config, lancement des backends, validation HAProxy -c avec compose run --rm --no-deps, up, ps/logs, HTTP, stop/start et comparaison IDs, changement du port et up, down ; volume nommé et lecture après recréation, down -v destructif uniquement en variante. Comparaison Compose/Swarm/Kubernetes/OpenShift sans TP cluster ni promesse de reprise ; lien vers modèle Kubernetes existant, non modifié. Sources exactes : SECTION_06 et content.js/model.js historiques du site ; fichier formateur HTML privé non consulté. Deux vues nouvelles du modèle central (compose 8 phases, compose-data 6), HAProxy réutilisé avec retour contextualisé ; 13 vues au total, ancien modèle 05 retiré du build et catalogue, historique conservé. Ancien modèle Ansible 06 reste preview séparé. Tests état, navigateur, liens et isolation ajoutés ; résultats CI/Jenkins sur le nouveau SHA à relever. Aucun TP réel ni durée mesurée, aucun support vocal nouveau, aucune promotion production. Prochaine action : vérifier CI/Jenkins/staging, relecture finale du bloc Docker, puis conception Ansible conformément au référentiel ; recette réelle de l’ensemble et oral privé restent des phases ultérieures.
+
+| Leçon | Modèle unique 01 / vue | Retour |
+|---|---|---|
+| 06 Compose | haproxy · rappel architecture manuelle | #apres-compose-rappel |
+| 06 Compose | compose · déclaration et cycle de vie | #apres-compose-projet |
+| 06 Compose | compose-data · down, recréation, down -v | #apres-compose-data |
+| 06 Compose | modèle Kubernetes existant · comparaison conceptuelle, facultatif | navigation du modèle existant |
