@@ -70,3 +70,6 @@ Modèle 03 V2 livré le 14/12/2026 ; 26 phases, 96 assertions. Le futur PDF devr
 
 ## Repères NFS définitifs pour la future rédaction — support 04 V3
 Support 04 V3 livré le 14/12/2026, synchronisé avec modèle 03 V2 : 27 écrans, 123 instructions, 24 captures, parcours A/B/C conservé, D1–D7 mono-VM et protections/erreurs. Le futur PDF reprendra les commandes et contrôles CLASS (incluant les deux protections D5, persistance D6/D7 et nettoyage ciblé), sans notes PREP privées ; expliquer que le serveur natif est préparé avant ce TP, Docker et Ansible restent absents au début de la formation. Lien public à vérifier. Aucun PDF commencé.
+
+## Nouvelle orientation en discussion — 14/12/2026
+Le support apprenant web dans Matières devient la priorité : cours complet, TP et contrôles portables selon profil, simulations épurées liées au cours. Le PDF prévu auparavant n'est ni annulé ni confirmé dans la nouvelle architecture ; décision à revoir. Les repères historiques ci-dessus restent des sources de contenu et de traçabilité, pas un plan de rédaction approuvé. Voir [cadrage de refonte](LEARNING_ARCHITECTURE_REDESIGN.md). Aucune rédaction ni migration avant validation explicite.
