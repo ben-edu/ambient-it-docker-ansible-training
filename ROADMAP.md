@@ -18,7 +18,7 @@
 | VM Support | CHECK eef97bf4 exécuté sur les deux VM ; A recette principale, B réserve/support (approuvé) ; CP00 à préparer, autres outils à développer |
 | Revue intermédiaire catalogue | Réalisée ; R01–R09 et T01–T08, critères CP00–CP11 documentés |
 | Recette réelle complète | Ouverte ; preuves partielles conservées |
-| Script oral privé | D01 existant, D02 V1 approuvé et tests réussis rapportés ; D03 V1 livré, recette/temps ouverts |
+| Script oral privé | D01 existant, D02 V1 approuvé et tests réussis rapportés ; D03 V1 rejeté, V2 refondu livré, relecture/recette/temps ouverts |
 | Terraform / intégration | Existant préservé ; refonte ultérieure distincte |
 | Revue globale IaC | Après Terraform et intégration |
 | Promotion SORIA main | Gelée, audit strict et autorisation explicite |
@@ -73,3 +73,7 @@ L'audit initial du 14/12 avait trouvé cinq commits propres à main et divergenc
 
 ## Recette CP01 — D03
 15/12/2026 — le formateur déclare avoir testé toutes les manipulations D02 avec succès et demande D03. Validation fonctionnelle rapportée par le formateur ; sorties détaillées, versions, durées et journal non transmis, aucune mesure inventée. D03 « Le conteneur, par la preuve » : conducteur privé HTML V1 livré dans la conversation, 8 séquences, matrice 26 lignes, budget indicatif 20 min (7 théorie, 11 pratique, 2 marge), journal vierge et export texte testé sur Chromium, contrôle largeur 320/390/820/1024/1440. Source SORIA dev 167ffaca, MDX docker-02-le-conteneur.mdx blob be57b3b4ff57d7cdc642ad71eb665acb98c57f89 ; liens et phases des modèles relus dans les sources, staging actuel non attesté. Aucun TP D03 exécuté ni PASS. Prochaine action : formateur relit V1 et exécute S01–S08 sur VM A, consigne résultats et temps avant D04. B intacte ; aucun changement SORIA ; anomalie browser QA Linux reste ouverte.
+
+
+## D03 — refonte du conducteur privé
+15/12/2026 — le formateur rejette explicitement D03 V1 (structure du conducteur non conforme à ses attentes) et demande une refonte V2, fondée d'abord sur les autorités Git et sur le D02 V1 HTML qu'il a approuvé. Le fichier privé D02 de la Library a été relu (contenu HTML, mise en page, conducteur, matrice et journal) ; la V2 de D03 reprend ce gabarit : en-tête, sommaire latéral, préparation et budget, déroulé oral APP / À DIRE / VM / VÉRIFIER / PASSER / REPORTER / TRANSITION, commandes copiables, matrice exhaustive et journal regroupé en fin de document avec relevés par séquence. 7 séquences, 35 lignes, budget indicatif 20 min (6 théorie/démo, 12 pratique/vérif., 2 marge), explicitement serré et à mesurer. Source dev 167ffaca, blob D03 be57b3b4ff57d7cdc642ad71eb665acb98c57f89 ; liens/retours et phases contrôlés dans les sources, staging non attesté. Contrôle HTML Chromium set_content (largeurs 320/390/820/850/1024/1280/1440, détails ouverts et fermés, navigation interne, copie, totaux partiels, export avec données fictives, remise à vide ; pas d'erreur JS observée). Fichier privé Script_Formateur_Docker_03_Conteneur_V2.html livré dans la conversation, non publié dans Git. V1 écartée, V2 à relire/valider par le formateur avant recette D03 sur A ; aucun test Docker D03 ni changement SORIA. D04 non commencée.
