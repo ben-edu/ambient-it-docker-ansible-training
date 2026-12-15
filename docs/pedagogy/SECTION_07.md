@@ -1,5 +1,7 @@
 # Section 07 — Architecture Ansible, installation et inventaires
 
+> **Archive technique et pédagogique — non prescriptive depuis la refonte du 14–15/12/2026.** Les statuts, anciens découpages, conducteurs, modèles, minutages et points de reprise ci-dessous sont des traces historiques, pas le parcours actif. Conserver les preuves sans réinterpréter un ancien résultat. Pour toute nouvelle conception : [PROJECT_RULES](../../PROJECT_RULES.md), [HANDOFF](../../HANDOFF.md), [ROADMAP](../../ROADMAP.md), [matrice actuelle](SUPPORT_PARTICIPANT.md) et [contrat Script formateur](SCRIPT_FORMATEUR_RULES.md). Le cours web reste complet ; l'oral privé est à reconstruire après recette réelle, avec sélection explicite des sous-sections.
+
 Statut : modèle 06 v1 livré pour relecture le 13/12/2026 ; support formateur HTML livré pour relecture le 13/12/2026, directement avec guidage précis. Aucun TP Ansible réel exécuté.
 
 ## Modèle 06
