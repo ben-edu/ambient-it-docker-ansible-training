@@ -1,6 +1,8 @@
 # Support participant — référentiel actif
 15/12/2026. Le support apprenant est le parcours web Matières de SORIA Académie, autonome pour les TP. Simulations facultatives, réutilisables à travers sections. PDF autonome distinct : non décidé et non produit. Les versions antérieures et le découpage historique sont disponibles dans https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/5b770c98380b528cb5744bdf4a6785131bd0d4a5/docs/pedagogy/SUPPORT_PARTICIPANT.md.
 
+**Décision active du 15/12/2026 — modèle Ansible V2 :** un modèle est une représentation visuelle interactive des mécanismes, non un tutoriel complet. L'architecture et les flux sont généraux, indépendants du catalogue et du lab ; commandes seulement si indispensables pour éclairer un échange. Le détail de l'installation, de l'inventaire, des configurations, des procédures, des erreurs et des TP appartient aux leçons de la Matière. Les trois vues approuvées sont `cycle` (6 phases), `composition` (4) et `connections` (3). Le sélecteur de familles de cibles de `connections` ne configure pas les TP. Pour Architecture et installation, montrer les vues `cycle` et `connections` selon le besoin ; expliquer les profils de lab dans la leçon, pas dans le modèle. Les anciennes vues, le sélecteur Profil de V1 et ses 63 phases ne sont plus actifs. Ne pas ajouter de nouvelles vues sans besoin visuel réel et accord du formateur.
+
 ## Ordre de réalisation et réutilisation transversale — décision du 14/12/2026
 1. Achever le support apprenant sur SORIA Académie (Matières), section par section, avec les modèles/simulations utiles, leurs liens et leurs retours contextuels. Le formateur relit chaque section ; ne pas passer à la suivante sans accord. Les tests de syntaxe, build, navigateur et staging accompagnent chaque lot.
 2. Après l'ensemble du parcours apprenant, le formateur réalise les TP réels sur VM propre et fournit les preuves, versions, incidents et durées ; corriger le cours et ses fichiers si nécessaire. Les preuves existantes de recette partielle sont conservées ; une simulation ou un build web ne constitue pas un TP validé.
@@ -10,6 +12,7 @@
 6. Publication web en staging uniquement pendant la conception ; préserver les routes/lessonId, les sources historiques et les autres cours. Production sur main uniquement après audit strict du delta (anciens modèles exclus/remplacés) et autorisation explicite.
 
 ## Matrice active — 15/12/2026
+Ansible V2 (liens et ancres exactes à définir lors des leçons) : Architecture et installation → cycle / connections ; inventaires/SSH/modules/idempotence/erreurs → cycle ; playbooks/variables/rôles/templates/handlers → composition ; automatisation Docker → connections (famille Docker). N'utiliser que la phase utile ; pas de simulateur obligatoire pour toutes les notions (ex. installation, Vault).
 | Leçon Docker | Vue du modèle central (13 vues) | Retour |
 |---|---|---|
 | 1 Introduction | Aucun, schémas fixes | — |
