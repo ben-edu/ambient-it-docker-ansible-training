@@ -15,7 +15,7 @@
 | Ansible 06 | Templates et rôles, dev 10ec6abb #397, trois Actions success ; suite demandée |
 | Ansible 07 | Vault et gestion des erreurs, dev ed2209d0 #398, trois Actions success ; suite demandée |
 | Ansible 08 | Automatisation Docker (TP final), dev 3f6d5a63 #399, trois Actions success ; relecture distincte non confirmée |
-| VM Support | CHECK eef97bf4 exécuté sur une des deux VM ; CP00 non conforme, seconde à diagnostiquer ; autres outils à développer |
+| VM Support | CHECK eef97bf4 exécuté sur les deux VM ; A recette principale, B réserve/support (approuvé) ; CP00 à préparer, autres outils à développer |
 | Revue intermédiaire catalogue | Réalisée ; R01–R09 et T01–T08, critères CP00–CP11 documentés |
 | Recette réelle complète | Ouverte ; preuves partielles conservées |
 | Script oral privé | Après recette/correctifs, contrat consolidé ; pas encore rédigé dans la nouvelle architecture |
@@ -49,7 +49,7 @@ Structure approuvée : [politique](docs/architecture/VM_SUPPORT.md), [kit](labs/
 ## Jalons à venir, dans l'ordre
 1. Contrôles de 08 confirmés ; huit leçons conçues, relecture distincte non confirmée. Politique VM Support enregistrée.
 2. Revue intermédiaire terminée : [REVUE_INTERMEDIAIRE.md](docs/pedagogy/REVUE_INTERMEDIAIRE.md). Compléter R01–R09 avant checkpoints concernés ; contrôles T01–T08 pendant recette. Pas de conformité finale ni preuve TP à froid.
-3. Diagnostic VM en cours : CHECK eef97bf4 exécuté sur une des deux VM, Docker/images préexistants ; diagnostic de la seconde, comparaison, coordination simple Pascal et préparation CP00 sans purge ni modification des ressources existantes. Voir HANDOFF.
+3. Diagnostic initial des deux VM effectué ; affectation approuvée A recette, B réserve/support. CP00 non conforme sur les deux ; coordination simple Pascal pour une base propre sur A et préparation contrôlée, sans purge ni modification des ressources B. Voir HANDOFF.
 4. Recette réelle à froid par le formateur avec l'assistant : mesures, incidents, correctifs, simplification des commandes et développement/validation progressive des outils VM Support. Ne pas confondre preuves historiques et recette finale.
 5. Valider le kit, sauvegarder preuves, retour CP00, préparer clonage avec Pascal et vérifier un clone.
 6. Sur instruction, traiter le correctif de présentation IaC avant finalisation du conducteur ; puis finaliser sélection par sous-section, budget 1260 min, QCM et scripts privés, section par section. Cible 40/60 sur l'ensemble ; QCM non assimilé à pratique. SUPPORT privé hors enseignement.
