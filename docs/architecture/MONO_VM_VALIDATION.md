@@ -1,5 +1,7 @@
 # Recette d'infrastructure mono-VM — 13/12/2026
 
+> **Journal de preuves techniques.** Les commandes, résultats et points de reprise sont datés et historiques. Ne pas traiter les prochaines étapes mentionnées au fil de ce journal comme des ordres actuels ; consulter [HANDOFF](../../HANDOFF.md) et [PROJECT_RULES](../../PROJECT_RULES.md). La recette finale à froid du parcours web reste une phase distincte. Préserver les preuves originales.
+
 **Statut EXECUTED_PASS — recettes SSH/Ansible/HAProxy et NFS mono-VM. Registre privé et automatisation Docker non validés.** Contrainte formateur : une seule Ubuntu 24.04 GUI par participant. Référence historique 6 vCPU, 16 Go RAM, 96 Go stockage ; à mesurer sur les VM de la session. Ne pas modifier CloudShop. L'environnement d'exécution assistant (Debian 13) ne possède ni Docker Engine, ni SSH, ni accès à la VM Ambient IT. Le préflight y a seulement démontré l'absence des outils ; aucune preuve DaaS.
 
 ## Prototype livré
