@@ -6,7 +6,7 @@ Appliquer [PROJECT_RULES.md](../../PROJECT_RULES.md) pour la conception et [SCRI
 ## Modèle Docker central (13 vues)
 URL : https://staging.soria-academie.fr/simulateurs/docker-installation-architecture/ ; huit leçons approuvées sur dev febf9d09, Jenkins #385. Les extensions restent en preview avant promotion explicite.
 
-Complément transversal autorisé : leçon Linux [Namespaces et cgroups](https://staging.soria-academie.fr/cours/linux-utilisation-avancee/namespaces-cgroups/) (19 bis, preview, dev 167ffaca, CI à confirmer), lien « Approfondir : Namespaces et cgroups (Linux) » dans l'inspecteur lors du clic Noyau Linux, vue architecture. Consultation facultative hors classe ; aucune nouvelle visite ni durée imposée au conducteur D02. Futur lien Kubernetes sur instruction distincte.
+Complément transversal autorisé : leçon Linux [Namespaces et cgroups](https://staging.soria-academie.fr/cours/linux-utilisation-avancee/namespaces-cgroups/) (19 bis, preview, dev 167ffaca, Jenkins #401 success, browser QA en échec ; staging non attesté), lien « Approfondir : Namespaces et cgroups (Linux) » dans l'inspecteur lors du clic Noyau Linux, vue architecture. Consultation facultative hors classe ; aucune nouvelle visite ni durée imposée au conducteur D02. Futur lien Kubernetes sur instruction distincte.
 
 | Leçon Docker | Vue du modèle central (13 vues) | Retour |
 |---|---|---|
@@ -38,3 +38,6 @@ Leçon 07 — Vault et gestion des erreurs : aucune visite de modèle. V2 ne mon
 
 ## Suite
 Introduction IaC V3 approuvée et publiée staging #386 : 8 séquences, 9 schémas, 10 explications dépliables, durée indicative 25 min, sans simulateur. La sélection détaillée des sous-sections pour le catalogue est distincte de cette matrice ; voir [IAC_ROADMAP.md](IAC_ROADMAP.md) et le contrat oral. Les anciennes matrices et conducteurs restent accessibles dans l'historique ci-dessus, pas comme instructions actives.
+
+
+15/12/2026 — conducteur D03 V1 privé : noyau/runtime rappel ciblé (1 min), vue layers optionnelle (1 min sur avance réelle), preuve réelle A/B et cycle de vie prioritaire. Retours et phases contrôlés dans les sources, non revérifiés dans staging. Aucun changement de page ni de modèle.
