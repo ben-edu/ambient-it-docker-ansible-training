@@ -55,6 +55,10 @@ Structure approuvée : [politique](docs/architecture/VM_SUPPORT.md), [kit](labs/
 6. Sur instruction, traiter le correctif de présentation IaC avant finalisation du conducteur ; puis consolider sélection par sous-section, budget 1260 min, QCM et conducteurs privés testés. Cible 40/60 sur l'ensemble ; QCM non assimilé à pratique. SUPPORT privé hors enseignement.
 7. Terraform/intégration et clôture globale IaC sur instruction distincte ; pas un préalable à Ambient IT. Production séparée, audit du delta et accord obligatoire.
 
+## Conducteur privé et recette parallèle
+Décision formateur — 15/12/2026 : produire avant chaque TP la V1 privée HTML de la leçon en cours, avec sélection exhaustive des sous-sections, discours complet, actions APP/VM/VÉRIFIER/PREP/SUPPORT, temps indicatifs, journal de recette vierge ; tester V1 et TP simultanément. Réviser selon les résultats, corriger le web si nécessaire et valider avant la leçon suivante. Consolider le conducteur final, budget 1260 min, ratio 40/60 et QCM après recette. Aucun conducteur privé dans le dépôt public. Voir SCRIPT_FORMATEUR_RULES.md (autorité de conception).
+D02 V1 HTML privée livrée dans le chat, 65 min indicatives, matrice 36 lignes, à tester. D01 existant. D03 non commencée.
+
 ## Budgets et ressources
 - Le planning indicatif J2 après-midi et J3 est dans [IAC_ROADMAP.md](docs/pedagogy/IAC_ROADMAP.md). Les anciennes estimations J1 (325–370 min hors marges, 360–425 avec marges, 365–435 avec variante registre distant) sont des repères historiques, non mesurés ; réestimer selon le web actuel et les tests. Les anciennes estimations de sections et conducteurs sont archivées dans la version antérieure. Ne pas imposer leur somme au planning actuel.
 - Conserver les TP obligatoires et leur temps, sécurités et explications nécessaires. Recalculer théorie/pratique et marges après recette ; si incompatibilité persistante, soumettre arbitrage au formateur sans appauvrir le site.
