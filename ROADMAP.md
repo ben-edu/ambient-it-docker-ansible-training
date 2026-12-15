@@ -57,7 +57,9 @@ Structure approuvée : [politique](docs/architecture/VM_SUPPORT.md), [kit](labs/
 
 ## Conducteur privé et recette parallèle
 Décision formateur — 15/12/2026 : produire avant chaque TP la V1 privée HTML de la leçon en cours, avec sélection exhaustive des sous-sections, discours complet, actions APP/VM/VÉRIFIER/PREP/SUPPORT, temps indicatifs, journal de recette vierge ; tester V1 et TP simultanément. Réviser selon les résultats, corriger le web si nécessaire et valider avant la leçon suivante. Consolider le conducteur final, budget 1260 min, ratio 40/60 et QCM après recette. Aucun conducteur privé dans le dépôt public. Voir SCRIPT_FORMATEUR_RULES.md (autorité de conception).
-D02 V1 HTML privée livrée dans le chat, 65 min indicatives, matrice 36 lignes, à tester. D01 existant. D03 non commencée.
+D02 V1 HTML privée approuvée éditorialement et conservée, 65 min indicatives, matrice 36 lignes ; recette et temps à vérifier. D01 existant. D03 non commencée.
+
+Parenthèse autorisée : complément Linux 19 bis namespaces/cgroups et lien contextuel modèle Docker, dev 167ffaca, Jenkins #401 à confirmer. Hors 21 h Ambient IT, pas de nouveau prérequis. Lien Kubernetes ultérieur sur instruction distincte. Reprise CP01 D02 ; voir HANDOFF.
 
 ## Budgets et ressources
 - Le planning indicatif J2 après-midi et J3 est dans [IAC_ROADMAP.md](docs/pedagogy/IAC_ROADMAP.md). Les anciennes estimations J1 (325–370 min hors marges, 360–425 avec marges, 365–435 avec variante registre distant) sont des repères historiques, non mesurés ; réestimer selon le web actuel et les tests. Les anciennes estimations de sections et conducteurs sont archivées dans la version antérieure. Ne pas imposer leur somme au planning actuel.
