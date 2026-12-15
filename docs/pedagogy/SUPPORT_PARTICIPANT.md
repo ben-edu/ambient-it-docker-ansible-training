@@ -1,5 +1,5 @@
 # Support participant — référentiel actif
-14/12/2026. Le support apprenant est le parcours web Matières de SORIA Académie, autonome pour les TP. Simulations facultatives, réutilisables à travers sections. PDF autonome distinct : non décidé et non produit. Les versions antérieures et le découpage historique sont disponibles dans https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/5b770c98380b528cb5744bdf4a6785131bd0d4a5/docs/pedagogy/SUPPORT_PARTICIPANT.md.
+15/12/2026. Le support apprenant est le parcours web Matières de SORIA Académie, autonome pour les TP. Simulations facultatives, réutilisables à travers sections. PDF autonome distinct : non décidé et non produit. Les versions antérieures et le découpage historique sont disponibles dans https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/5b770c98380b528cb5744bdf4a6785131bd0d4a5/docs/pedagogy/SUPPORT_PARTICIPANT.md.
 
 ## Ordre de réalisation et réutilisation transversale — décision du 14/12/2026
 1. Achever le support apprenant sur SORIA Académie (Matières), section par section, avec les modèles/simulations utiles, leurs liens et leurs retours contextuels. Le formateur relit chaque section ; ne pas passer à la suivante sans accord. Les tests de syntaxe, build, navigateur et staging accompagnent chaque lot.
@@ -9,6 +9,23 @@
 5. Pour le futur conducteur oral, définir pour chaque occurrence l'objectif, la vue et les composants à commenter, les actions à montrer, la durée et les parties à différer vers d'autres sections ; ne pas expliquer tout un modèle à chaque utilisation. Documenter la matrice section → modèle → vue → retour → périmètre oral au fil des travaux. La simulation reste facultative pour l'exécution du TP.
 6. Publication web en staging uniquement pendant la conception ; préserver les routes/lessonId, les sources historiques et les autres cours. Production sur main uniquement après audit strict du delta (anciens modèles exclus/remplacés) et autorisation explicite.
 
+## Matrice active — 15/12/2026
+| Leçon Docker | Vue du modèle central (13 vues) | Retour |
+|---|---|---|
+| 1 Introduction | Aucun, schémas fixes | — |
+| 2 Installation | architecture | #apres-simulation |
+| 3 Conteneur | architecture noyau ; layers | #apres-modele-01 ; #apres-couches |
+| 4 Images | build ; registry ; multi | #apres-construction ; #apres-registre ; #apres-multi |
+| 5 Stockage | layers ; volume ; bind ; nfs | #apres-layer ; #apres-volume ; #apres-bind ; #apres-nfs |
+| 6 Réseaux | drivers ; dns ; architecture HTTP ; haproxy | #apres-drivers ; #apres-dns ; #apres-ports ; #apres-haproxy |
+| 7 Compose | haproxy ; compose ; compose-data | #apres-compose-rappel ; #apres-compose-projet ; #apres-compose-data |
+| 8 Préparation production | Aucun nouveau modèle, réutilisation des acquis | — |
+Les huit leçons sont approuvées en staging (dev febf9d09, #385). Modèle unique à /simulateurs/docker-installation-architecture/ ; extensions preview-only avant promotion. TP réels à effectuer.
+
+## Suite IaC
+Voir [IAC_ROADMAP.md](IAC_ROADMAP.md). Introduction commune HTML autonome (6 unités, 10 schémas fixes, 6 QCM, sans installation) livrée pour relecture ; aucun nouveau modèle. Matrice Ansible à construire après validation et audit du modèle 06 V2. Une matière Ansible/Terraform, source commune avec le Projet DevOps. Sélection catalogue à tracer et minutage à mesurer.
+
+## Historique des livraisons — non prescriptif
 ## Repères de couverture (évolutifs, non bijectifs)
 | Ressource | Phénomènes | Statut |
 |---|---|---|

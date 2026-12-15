@@ -1,5 +1,23 @@
 # Roadmap — Docker & Ansible
 
+## État actif — 15/12/2026
+15/12/2026 — le formateur confirme la relecture positive du Docker complet en staging (SORIA dev febf9d09602520008b19a7013161558fc7205864, Jenkins #385 success). Main SORIA 8488dd703dad1b1055c9ea0fb24c3a8fa00008a9 reste gelé ; branches divergentes (332 commits propres à dev, 5 à main au contrôle), aucune fusion production autorisée. Le formateur autorise seulement la conception de l'introduction IaC sous forme de HTML autonome à relire avant intégration web. Prévisualisation livrée dans la conversation : Introduction_IaC_SORIA.html, version 1.0, SHA256 6f9cec25b9ed3b96db968126d9bbd0c1aac7045e8484551540d9937d46d45092, 38 781 octets. Contenu français, 6 unités, 10 schémas statiques HTML/CSS, exercice conceptuel et 6 QCM à corrections dépliables, ~40 min estimées non mesurées. Tests Chromium avec set_content (file:// bloqué dans l'environnement de test), largeurs 1440/1280/1024/820/390/320 sans débordement global, 6 corrections, ancres internes, aucune requête réseau au chargement, aucune erreur JS. HTML exact fourni en pièce jointe, non commité ici ni publié sur SORIA. Aucune exécution Terraform/Ansible. Attendre la relecture explicite avant adaptation MDX et intégration de la première leçon ; pas de conception du chapitre Ansible suivant avant cette étape.
+
+Plan de référence : [IAC_ROADMAP.md](docs/pedagogy/IAC_ROADMAP.md). Une seule matière IaC, introduction commune, Ansible en premier pour la formation, Terraform conservé puis à revoir plus tard, intégration commune en dernier. Aucune modification du site ni de ses branches dans ce lot. Les historiques ci-dessous ne constituent pas des instructions actives.
+
+| Jalon | État courant |
+|---|---|
+| Docker 1–8 / matière et projet communs | Approuvé par le formateur, staging #385 ; TP réels à faire |
+| Introduction IaC | HTML autonome 1.0 livré, relecture avant site |
+| Ansible | Conception progressive après intégration intro ; catalogue couvert, plan provisoire |
+| Terraform / intégration | Existant préservé ; refonte ultérieure distincte |
+| Recette réelle complète | Après conception apprenant Docker & Ansible |
+| Oral privé | Après recette et correctifs |
+| Promotion main SORIA | Gelée, audit et autorisation explicite |
+
+## Registre historique — états anciens, ne pas les interpréter comme plan actuel
+
+
 État consolidé au 14/12/2026. **Plan actif : parcours apprenant web et modèles utiles section par section → recette réelle complète → supports vocaux privés. Le registre ci-dessous conserve l'historique des anciennes livraisons ; les règles actives sont dans PROJECT_RULES.md.** Référentiel : [catalogue](docs/requirements/CATALOGUE.md), 21 h / 3 jours, 40 % théorie et 60 % pratique à vérifier lors des essais.
 
 ## Registre des livrables et des jalons
