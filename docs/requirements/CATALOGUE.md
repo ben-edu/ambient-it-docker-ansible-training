@@ -17,7 +17,7 @@ Sources : [catalogue public Ambient IT](https://www.ambient-it.net/formation/doc
 
 Annexe originale du 11/11/2026 relue intégralement le 15/12/2026 (6 pages). Les précisions ci-dessus corrigent les omissions de la synthèse initiale, notamment build d'image Ansible, inventaire par défaut et fichiers de mot de passe Vault. L'annexe ne prescrit pas un registre distant TLS/authentifié. La [revue intermédiaire](../pedagogy/REVUE_INTERMEDIAIRE.md) trace chaque exigence, les compléments et critères CP00–CP11.
 
-Ce document décrit les exigences, pas l'état de réalisation. La matrice de couverture et les cas de test se construisent au fil des leçons ; les preuves et limites réelles sont dans [ROADMAP.md](../../ROADMAP.md) et [MONO_VM_VALIDATION.md](../architecture/MONO_VM_VALIDATION.md). La sélection détaillée des sous-sections de classe et le minutage sont régis par [SCRIPT_FORMATEUR_RULES.md](../pedagogy/SCRIPT_FORMATEUR_RULES.md) après recette ; préserver le cours web complet. Les exigences de la fiche ne sont ni réduites ni modifiées.
+Ce document décrit les exigences, pas l'état de réalisation. La matrice de couverture et les cas de test se construisent au fil des leçons ; les preuves et limites réelles sont dans [ROADMAP.md](../../ROADMAP.md) et [MONO_VM_VALIDATION.md](../architecture/MONO_VM_VALIDATION.md). La sélection détaillée des sous-sections de classe et le minutage sont régis par [SCRIPT_FORMATEUR_RULES.md](../pedagogy/SCRIPT_FORMATEUR_RULES.md) par leçon avant recette en V1, puis consolidés après preuves ; préserver le cours web complet. Les exigences de la fiche ne sont ni réduites ni modifiées.
 
 ## Références techniques à consulter au moment du bloc
 - https://docs.docker.com/
