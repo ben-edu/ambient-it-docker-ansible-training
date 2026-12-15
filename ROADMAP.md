@@ -8,12 +8,17 @@ Plan de référence : [IAC_ROADMAP.md](docs/pedagogy/IAC_ROADMAP.md). Une seule 
 | Jalon | État courant |
 |---|---|
 | Docker 1–8 / matière et projet communs | Approuvé par le formateur, staging #385 ; TP réels à faire |
-| Introduction IaC | HTML autonome 1.0 livré, relecture avant site |
-| Ansible | Conception progressive après intégration intro ; catalogue couvert, plan provisoire |
+| Introduction IaC | HTML autonome 2.0 visuel livré, relecture avant site |
+| Modèle central Ansible | Jalon après intégration intro ; audit 06 V2 et couverture complète, avant les nouvelles leçons |
+| Ansible | Conception progressive après validation du modèle central ; couverture catalogue à vérifier, plan provisoire |
 | Terraform / intégration | Existant préservé ; refonte ultérieure distincte |
 | Recette réelle complète | Après conception apprenant Docker & Ansible |
 | Oral privé | Après recette et correctifs |
 | Promotion main SORIA | Gelée, audit et autorisation explicite |
+
+15/12/2026 — le formateur demande une introduction IaC plus courte, complète et essentiellement visuelle pour accompagner son explication orale. Suppression du sommaire « Dans cette leçon », de l'encadré « Le problème de départ », des objectifs affichés « À la fin de cette introduction, tu sauras… » et du Mini-QCM. V2 livrée dans la conversation : Introduction_IaC_SORIA_v2.html, SHA256 9a5ad65ed8a00de2c56e62cb995d9a0caae36fcdf54f9b87d2eca9f2f78f298b, 33 287 octets, huit séquences courtes et neuf figures iconographiques HTML/SVG (schémas statiques, pas de simulation). ~25 min indicatives, non mesurées. Tests Chromium avec set_content : largeurs 1440/1280/1024/820/390/320 sans débordement global, toutes références SVG internes résolues, références dépliables fonctionnelles, aucune erreur JS ni requête réseau au chargement ; captures examinées. V1 remplacée pour la relecture. Aucun TP réel ni support vocal privé créé. Aucun changement de site dans ce lot ; attendre accord sur V2 avant adaptation Astro/MDX.
+
+Décision explicite : concevoir UN modèle de simulation central et complet Ansible, dans la continuité des modèles Docker/Kubernetes, avec plusieurs vues pédagogiques liées contextuellement depuis les futures leçons Ansible et retour à leur ancre d'origine. Le modèle est un jalon dédié immédiatement après validation et intégration de l'introduction, avant la rédaction des nouvelles leçons Ansible. Auditer d'abord les sources réelles du modèle 06 V2 mono-VM et les besoins de tout le parcours ; établir une matrice de couverture, concevoir la structure et les vues utiles, puis faire relire et valider le modèle ; compléter progressivement si des besoins apparaissent. Couverture à prévoir : contrôleur/cibles/SSH/inventaire, ciblage et ad hoc, exécution des modules et facts, playbooks et tâches/idempotence, variables/conditions/boucles/handlers, templates/rôles, Vault et blocs d'erreurs, automatisation Docker (community.docker et réutilisation des acquis Docker). Le nombre de vues et phases reste à déterminer ; pas un modèle par chapitre. Garder la simulation purement pédagogique, sans exécution réelle, accès SSH ni secrets réels, états illustratifs explicites et tests responsive/reduced-motion. Pas de modèle pour l'introduction commune théorique. Réutilisation/extension des sources existantes selon audit, pas de duplication ni de publication production anticipée. QCM de fin de formation maintenu (exigence catalogue), suppression limitée à cette introduction.
 
 ## Registre historique — états anciens, ne pas les interpréter comme plan actuel
 
