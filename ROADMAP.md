@@ -16,7 +16,7 @@
 | Ansible 07 | Vault et gestion des erreurs, dev ed2209d0 #398, trois Actions success ; suite demandée |
 | Ansible 08 | Automatisation Docker (TP final), dev 3f6d5a63 #399, trois Actions success ; relecture distincte non confirmée |
 | VM Support | Structure/politique approuvées, README créé ; scripts et validation à réaliser |
-| Revue intermédiaire catalogue | Après Ansible, avant recette complète |
+| Revue intermédiaire catalogue | Réalisée ; R01–R09 et T01–T08, critères CP00–CP11 documentés |
 | Recette réelle complète | Ouverte ; preuves partielles conservées |
 | Script oral privé | Après recette/correctifs, contrat consolidé ; pas encore rédigé dans la nouvelle architecture |
 | Terraform / intégration | Existant préservé ; refonte ultérieure distincte |
@@ -41,9 +41,12 @@ Le formateur ne veut pas diminuer le contenu pédagogique web pour tenir le prog
 ## Décision VM Support
 Structure approuvée : [politique](docs/architecture/VM_SUPPORT.md), [kit](labs/vm-support/README.md). Outils exclusivement formateur, séparés des TP ; CP00–CP11, CHECK/REPAIR/RESTORE. Aucune implémentation ni intervention à ce stade.
 
+## Revue intermédiaire
+15/12/2026 — revue intermédiaire documentaire terminée sur SORIA dev 3f6d5a63, Jenkins #399 et trois Actions success. Les 16 leçons et IaC V3 ont été rouvertes, l'annexe originale du 11/11/2026 (6 pages) relue intégralement. Architecture et fil rouge cohérents, couverture non encore complète : R01–R09 (autres gestionnaires/avantages-limites Docker, help CLI, création de fichier bind RW, overlay, avantages-limites Ansible, inventaire par défaut, Vault mot de passe fictif administrateur HAProxy + fichier de mot de passe, PREP NFS, création réelle d'image par module Ansible) à intégrer avant les checkpoints concernés. Risques T01–T08 : environnement réel, registre, continuité CLI/Compose, pipx/SSH, handlers, umask Vault→Docker, API et simplicité/navigation. Aucun échec VM nouveau constaté ; aucune modification SORIA ou VM, aucun script créé. Plan CP00–CP11 et critères de preuve dans [REVUE_INTERMEDIAIRE.md](docs/pedagogy/REVUE_INTERMEDIAIRE.md). Prochaine action sur instruction : diagnostic en lecture seule de la VM actuelle, définition CP00 ; R01/R02 avant CP01. Les corrections suivantes s'intègrent à la recette dans l'ordre des checkpoints. QCM et oral privé après recette et validation de la base clonable. Main SORIA gelé.
+
 ## Jalons à venir, dans l'ordre
 1. Contrôles de 08 confirmés ; huit leçons conçues, relecture distincte non confirmée. Politique VM Support enregistrée.
-2. Contrôle intermédiaire de cohérence et de couverture du [catalogue](docs/requirements/CATALOGUE.md), y compris TP Docker, NFS, registre privé, réseau/Compose, introduction orchestration, Ansible/HAProxy, Vault/blocs, images/conteneurs et QCM.
+2. Revue intermédiaire terminée : [REVUE_INTERMEDIAIRE.md](docs/pedagogy/REVUE_INTERMEDIAIRE.md). Compléter R01–R09 avant checkpoints concernés ; contrôles T01–T08 pendant recette. Pas de conformité finale ni preuve TP à froid.
 3. Diagnostic VM, coordination simple Pascal, premier kit CHECK et CP00.
 4. Recette réelle à froid par le formateur avec l'assistant : mesures, incidents, correctifs, simplification des commandes et développement/validation progressive des outils VM Support. Ne pas confondre preuves historiques et recette finale.
 5. Valider le kit, sauvegarder preuves, retour CP00, préparer clonage avec Pascal et vérifier un clone.
