@@ -1,5 +1,7 @@
 # Section 06 — Docker Compose et introduction à l'orchestration
 
+> **Archive technique et pédagogique — non prescriptive depuis la refonte du 14–15/12/2026.** Les statuts, anciens découpages, conducteurs, modèles, minutages et points de reprise ci-dessous sont des traces historiques, pas le parcours actif. Conserver les preuves sans réinterpréter un ancien résultat. Pour toute nouvelle conception : [PROJECT_RULES](../../PROJECT_RULES.md), [HANDOFF](../../HANDOFF.md), [ROADMAP](../../ROADMAP.md), [matrice actuelle](SUPPORT_PARTICIPANT.md) et [contrat Script formateur](SCRIPT_FORMATEUR_RULES.md). Le cours web reste complet ; l'oral privé est à reconstruire après recette réelle, avec sélection explicite des sous-sections.
+
 Statut : modèle 05 v1 livré ; support formateur HTML v2 livré pour relecture le 13/12/2026 ; première version livrée le 12/12/2026. Aucun TP réel exécuté.
 
 ## Modèle 05
