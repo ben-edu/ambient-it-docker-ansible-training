@@ -72,6 +72,8 @@ Après réussite, sauvegarder les preuves et remettre la VM du formateur à CP00
 3. Diagnostic VM, premier kit CHECK et préparation CP00 locale réversible sur A sans attendre Pascal ; coordination simple pour accès/clonage lorsque nécessaire.
 4. Recette réelle par le formateur guidé par l'assistant, corrections et simplification des commandes ; développement/test progressifs des outils.
 5. Validation des outils, sauvegarde preuves, retour CP00, préparation clonage et contrôle d'un clone.
-6. Matrice de sélection, QCM et script oral privé d'après temps/preuves réels. Repères SUPPORT privés, jamais enseignés.
+6. Consolidation de la matrice de sélection, du QCM et du conducteur final d'après temps/preuves réels. V1 privée par leçon testée pendant recette (voir SCRIPT_FORMATEUR_RULES). Repères SUPPORT privés, jamais enseignés.
 
 Aucun changement des objectifs catalogue, du contenu apprenant ou de l'ordre d'écriture du conducteur. Aucun script exécuté, aucune VM clonée, aucune nouvelle preuve de recette.
+
+Décision formateur du 15/12/2026 : le conducteur V1 privé est testé simultanément à la recette de chaque leçon. Les outils SUPPORT restent distincts des manipulations pédagogiques. Voir SCRIPT_FORMATEUR_RULES.md.
