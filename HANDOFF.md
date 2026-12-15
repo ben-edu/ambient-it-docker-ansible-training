@@ -1,7 +1,11 @@
 # HANDOFF — état actif au 15/12/2026
 
 ## Point de reprise immédiat
-**Phase 1 : première leçon Ansible révisée selon le retour formateur, dev 83586aa0 ; confirmer CI/Jenkins/staging et relecture avant inventaires/SSH. Main SORIA gelé.**
+**Phase 1 : correction largeur/Justify Ansible dev 70e5c87c ; CI/Jenkins/staging à confirmer, relecture avant inventaires/SSH. Main SORIA gelé.**
+
+15/12/2026 — correction après capture du formateur : les limites max-width de 60ch (thesis) et 88ch (paragraphes autonomes) réduisaient la largeur malgré la justification du corps. SORIA dev 70e5c87c356ce1662ea14cc894155d3736edd5ac, parent 83586aa0 (Jenkins #390 et trois Actions success). CSS Ansible ciblée : texte sous le titre et paragraphes autonomes justifiés sur toute la largeur de leur colonne, dernière ligne alignée au début, sans césure automatique ; paragraphes internes justifiés dans leur propre colonne. Titres, code, tableaux et CTA préservés. Un seul lien de simulation. Tests Chromium renforcés sur alignement calculé et largeur réelle aux six tailles ; CI/Jenkins/staging du nouveau SHA à confirmer. Main SORIA inchangé. Relecture de la leçon avant poursuite.
+
+Précision ergonomique : le Justify porte aussi sur le descriptif sous le titre et les paragraphes autonomes ; ils occupent toute la largeur disponible de leur colonne (pas de limite 60ch/88ch), dernière ligne alignée au début. Les paragraphes internes restent dans leur carte. Vérifier la largeur calculée et l’alignement dans le navigateur, pas seulement la présence de la propriété CSS.
 
 15/12/2026 — révision ergonomique de la leçon Architecture et installation, sur demande du formateur. SORIA dev 83586aa0ca5ddeb5833cbf29b46534f890375bfe, parent 7332cceb (Jenkins #389 et trois Actions success). Alignement justifié des paragraphes explicatifs des leçons Ansible (règle CSS ciblée), CTA de simulation concis, lien unique après la section 02 ; visite cycle phase 1 puis connections phase 2, retour #apres-connexions. Anciennes ancres et clés de retour conservées. Modèle V2 et contenu technique inchangés. Tests de publication et Chromium adaptés ; confirmation CI/Jenkins/staging du nouveau SHA en cours. Main SORIA inchangé. Attendre la relecture avant la prochaine leçon.
 
