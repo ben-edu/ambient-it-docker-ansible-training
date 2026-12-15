@@ -1,7 +1,7 @@
 # HANDOFF — état actif au 15/12/2026
 
 ## Point de reprise immédiat
-**Consolidation documentaire terminée ; leçon 04 publiée en staging sur 0ad6f957, Jenkins #395 et trois Actions verts. Attendre la prochaine instruction du formateur avant la leçon 05 — Variables, conditions, boucles et handlers. Main SORIA gelé.**
+**Phase 1 : leçon 05 conçue et intégrée sur dev d05b6f46 ; confirmer CI/Jenkins/staging, puis relecture et instruction avant leçon 06 — Templates et rôles. Main SORIA gelé.**
 
 Dernière décision du formateur : conserver tout le contenu pédagogique SORIA, gérer le temps et la sélection exclusivement dans le futur script oral privé, au niveau exact des sous-sections. Les notions retenues doivent être expliquées complètement ; chaque saut/report doit être explicite, justifié et suivi du repère de reprise. Contrat : [SCRIPT_FORMATEUR_RULES.md](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md). Aucune nouvelle leçon ni conducteur oral, aucun TP ou modification SORIA dans cette consolidation.
 
@@ -14,8 +14,9 @@ Dernière décision du formateur : conserver tout le contenu pédagogique SORIA,
 | Ansible 01 | Architecture et installation, approuvée, dev 6b86abb6 #392 |
 | Ansible 02 | Inventaires, SSH et ciblage, dev 7a6dfa59 #393, trois Actions success ; suite demandée |
 | Ansible 03 | Ad hoc, modules et facts, dev 17efe7da #394, trois Actions success ; suite demandée |
-| Ansible 04 | Playbooks, tâches et idempotence, dev 0ad6f957 #395, trois Actions success ; relecture distincte non confirmée |
-| Ansible 05–08 | À concevoir, dans l'ordre et sur instruction |
+| Ansible 04 | Playbooks, tâches et idempotence, dev 0ad6f957 #395, trois Actions success ; suite demandée |
+| Ansible 05 | Variables, conditions, boucles et handlers, dev d05b6f46 ; CI/Jenkins/staging à confirmer |
+| Ansible 06–08 | À concevoir, dans l'ordre et sur instruction |
 | Revue intermédiaire catalogue | Après Ansible, avant recette complète |
 | Recette réelle complète | Ouverte ; preuves partielles conservées |
 | Script oral privé | Après recette/correctifs, contrat consolidé ; pas encore rédigé dans la nouvelle architecture |
@@ -23,10 +24,10 @@ Dernière décision du formateur : conserver tout le contenu pédagogique SORIA,
 | Revue globale IaC | Après Terraform et intégration |
 | Promotion SORIA main | Gelée, audit strict et autorisation explicite |
 
-SORIA dev 0ad6f957f5d33bc0a868e87b0a1e5e2bde24fb6b ; Jenkins #395 success, Actions 49526893872 Repository validation, 49526893157 BTS production publication QA, 49526893296 Browser QA success. Main SORIA 8488dd703dad1b1055c9ea0fb24c3a8fa00008a9 inchangé. Pas de relecture visuelle distincte de 04 confirmée ni de nouveau TP réel. Voir [ROADMAP.md](ROADMAP.md) pour le détail de livraison 04 et [IAC_ROADMAP.md](docs/pedagogy/IAC_ROADMAP.md) pour les parcours et budgets indicatifs.
+15/12/2026 — le formateur autorise la leçon 05. Leçon 04 : dev 0ad6f957, Jenkins #395 et trois Actions success ; suite demandée. Leçon 05 « Variables, conditions, boucles et handlers » intégrée SORIA dev d05b6f46a004672500ea423c841e8847836e7fc5, route /cours/infrastructure-as-code/ansible-variables-conditions-boucles-handlers/, lessonId ansible/05-variables-conditions-boucles-handlers, ordre 701.9, draft:true, hors sitemap et production ; durée web indicative 60 min, budget classe 45 min provisoire inchangé. variables.yml : vars, facts, inventaire, types, priorité -e, when ; relecture register/changed_when/failed_when/when/until de 04 ; boucles.yml file sur deux répertoires dédiés sous /tmp/soria-ansible-demo, register.results et rejeu. TP HAProxy : conserver haproxy.cfg et haproxy-lab.yml, créer haproxy-v2.cfg (header X-Soria-Lab: variables-v2) et haproxy-handlers.yml ; vérifier profil et HTTP, identité PID du démon dédié mono-VM, copy avec validate et backup, notify/listen, flush_handlers avant uri, branche systemd service reloaded ou branche conteneur HAProxy -D -sf PID contrôlé, vérifier header et deux backends, rejeu attendu sans notification ni modification. Ne pas rejouer 04 après évolution ; diagnostic si fichier conforme mais handler échoué, récupération explicite à valider en recette avant classe. Ne pas promettre zéro interruption. Variante indépendante à tester. Autonomie et mini-QCM. Un CTA composition phases 3–4, comparer changed oui/non, retour #apres-handlers ; rôle/template détaillés réservés à 06. Cinq fichiers SORIA modifiés seulement (nouvelle leçon, ajout ciblé wide, retour allowlisté, tests publication/navigateur), 15 blocs code décodés dont 3 playbooks ; CSS versionnée, modèle source et leçon 04 byte-identiques par SHA blob. Aucun TP réel ni syntax-check Ansible exécuté ici, aucun script oral ; CI/Jenkins/staging à confirmer. Prochaine leçon après revue : Templates et rôles. Le contenu web est complet ; le futur conducteur sélectionnera les sous-sections après recette selon SCRIPT_FORMATEUR_RULES.
 
 ## Ordre actif
-Poursuivre les leçons Ansible 05–08 seulement sur instruction, dans le gabarit approuvé, sans changement CSS global ni autre page. Puis revue intermédiaire Docker/Ansible et couverture catalogue ; recette réelle complète sur VM propre et correctifs ; sélection détaillée, QCM et script oral privé. Terraform/intégration et revue globale IaC distincts. Aucune promotion main sans audit et accord explicite. Autorité : [PROJECT_RULES.md](PROJECT_RULES.md) ; [matrice des modèles](docs/pedagogy/SUPPORT_PARTICIPANT.md).
+Poursuivre les leçons Ansible 06–08 seulement sur instruction, dans le gabarit approuvé, sans changement CSS global ni autre page. Puis revue intermédiaire Docker/Ansible et couverture catalogue ; recette réelle complète sur VM propre et correctifs ; sélection détaillée, QCM et script oral privé. Terraform/intégration et revue globale IaC distincts. Aucune promotion main sans audit et accord explicite. Autorité : [PROJECT_RULES.md](PROJECT_RULES.md) ; [matrice des modèles](docs/pedagogy/SUPPORT_PARTICIPANT.md).
 
 ## Contraintes de reprise
 Ne pas rejouer le modèle V1 ni les anciens conducteurs, ni relancer une recette partielle sans instruction. Ne pas cloner la VM de recette. Conserver les sources, cibles et preuves ; aucune purge globale, modification de CloudShop, secret ou intervention infra. Les nouvelles leçons web sont complètes et autonomes ; le script oral n'est pas à écrire avant la recette.
