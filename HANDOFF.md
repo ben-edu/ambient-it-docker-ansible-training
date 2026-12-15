@@ -1,7 +1,7 @@
 # HANDOFF — état actif au 15/12/2026
 
 ## Point de reprise immédiat
-**Phase 1 : huit leçons Ansible conçues, dev 3f6d5a63, Jenkins #399 et trois Actions verts. VM Support approuvé et politique enregistrée. Prochaine action sur instruction : revue intermédiaire Docker/Ansible et couverture catalogue, puis diagnostic VM et CP00. Aucun nouveau script ni recette. Main SORIA gelé.**
+**Revue intermédiaire documentaire terminée ; compléments catalogue R01–R09 et contrôles T01–T08 enregistrés. Prochaine action sur instruction : diagnostic VM en lecture seule et préparation CP00 ; R01/R02 avant CP01. Aucun nouveau script ni recette réelle ; main SORIA gelé.**
 
 Dernière décision du formateur : conserver tout le contenu pédagogique SORIA, gérer le temps et la sélection exclusivement dans le futur script oral privé, au niveau exact des sous-sections. Les notions retenues doivent être expliquées complètement ; chaque saut/report doit être explicite, justifié et suivi du repère de reprise. Contrat : [SCRIPT_FORMATEUR_RULES.md](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md). Ne pas produire de conducteur oral ni exécuter de TP avant la phase prévue.
 
@@ -20,7 +20,7 @@ Dernière décision du formateur : conserver tout le contenu pédagogique SORIA,
 | Ansible 07 | Vault et gestion des erreurs, dev ed2209d0 #398, trois Actions success ; suite demandée |
 | Ansible 08 | Automatisation Docker (TP final), dev 3f6d5a63 #399, trois Actions success ; relecture distincte non confirmée |
 | VM Support | Structure/politique approuvées, README créé ; scripts et validation à réaliser |
-| Revue intermédiaire catalogue | Après Ansible, avant recette complète |
+| Revue intermédiaire catalogue | Audit documentaire réalisé ; compléments identifiés, preuve réelle ouverte |
 | Recette réelle complète | Ouverte ; preuves partielles conservées |
 | Script oral privé | Après recette/correctifs, contrat consolidé ; pas encore rédigé dans la nouvelle architecture |
 | Terraform / intégration | Existant préservé ; refonte ultérieure distincte |
@@ -32,8 +32,11 @@ Dernière décision du formateur : conserver tout le contenu pédagogique SORIA,
 ## Décision VM Support — 15/12/2026
 Le formateur approuve [la politique](docs/architecture/VM_SUPPORT.md) et [le kit](labs/vm-support/README.md) : outils pour son usage exclusif, distincts des TP, présents éventuellement sur chaque VM, jamais utilisés par les participants. CP00–CP11, CHECK/REPAIR/RESTORE ; coordination SSH/clonage simple avec Pascal. La VM actuelle n'a pas été inspectée. Aucun script opérationnel créé ni exécuté. La VM du formateur peut devenir base de clonage après retour CP00 et validation.
 
+## Revue intermédiaire — 15/12/2026
+15/12/2026 — revue intermédiaire documentaire terminée sur SORIA dev 3f6d5a63, Jenkins #399 et trois Actions success. Les 16 leçons et IaC V3 ont été rouvertes, l'annexe originale du 11/11/2026 (6 pages) relue intégralement. Architecture et fil rouge cohérents, couverture non encore complète : R01–R09 (autres gestionnaires/avantages-limites Docker, help CLI, création de fichier bind RW, overlay, avantages-limites Ansible, inventaire par défaut, Vault mot de passe fictif administrateur HAProxy + fichier de mot de passe, PREP NFS, création réelle d'image par module Ansible) à intégrer avant les checkpoints concernés. Risques T01–T08 : environnement réel, registre, continuité CLI/Compose, pipx/SSH, handlers, umask Vault→Docker, API et simplicité/navigation. Aucun échec VM nouveau constaté ; aucune modification SORIA ou VM, aucun script créé. Plan CP00–CP11 et critères de preuve dans [REVUE_INTERMEDIAIRE.md](docs/pedagogy/REVUE_INTERMEDIAIRE.md). Prochaine action sur instruction : diagnostic en lecture seule de la VM actuelle, définition CP00 ; R01/R02 avant CP01. Les corrections suivantes s'intègrent à la recette dans l'ordre des checkpoints. QCM et oral privé après recette et validation de la base clonable. Main SORIA gelé.
+
 ## Ordre actif
-Sur instruction : revue intermédiaire Docker/Ansible et couverture catalogue ; diagnostic VM, coordination Pascal, premier kit CHECK et CP00 ; recette réelle par le formateur avec l'assistant, corrections et outils de support progressifs ; validation kit, retour CP00 et contrôle clone ; sélection détaillée, QCM et script oral privé. Terraform/intégration et revue globale IaC distincts. Aucune promotion main sans audit et accord explicite. Autorité : [PROJECT_RULES.md](PROJECT_RULES.md) ; [matrice des modèles](docs/pedagogy/SUPPORT_PARTICIPANT.md).
+Sur instruction : diagnostic VM, coordination Pascal, premier kit CHECK et CP00 ; recette réelle par le formateur avec l'assistant, corrections et outils de support progressifs ; validation kit, retour CP00 et contrôle clone ; sélection détaillée, QCM et script oral privé. Terraform/intégration et revue globale IaC distincts. Aucune promotion main sans audit et accord explicite. Autorité : [PROJECT_RULES.md](PROJECT_RULES.md) ; [matrice des modèles](docs/pedagogy/SUPPORT_PARTICIPANT.md).
 
 ## Contraintes de reprise
 Ne pas rejouer le modèle V1 ni les anciens conducteurs, ni relancer une recette partielle sans instruction. Ne pas cloner la VM en état de recette ; seule une base revenue à CP00 et validée peut être clonée. Conserver les sources, cibles et preuves ; aucune purge globale, modification de CloudShop, secret ou intervention infra. Les nouvelles leçons web sont complètes et autonomes ; le script oral n'est pas à écrire avant la recette.
