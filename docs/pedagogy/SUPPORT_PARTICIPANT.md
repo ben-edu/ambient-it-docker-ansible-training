@@ -6,6 +6,8 @@ Appliquer [PROJECT_RULES.md](../../PROJECT_RULES.md) pour la conception et [SCRI
 ## Modèle Docker central (13 vues)
 URL : https://staging.soria-academie.fr/simulateurs/docker-installation-architecture/ ; huit leçons approuvées sur dev febf9d09, Jenkins #385. Les extensions restent en preview avant promotion explicite.
 
+Complément transversal autorisé : leçon Linux [Namespaces et cgroups](https://staging.soria-academie.fr/cours/linux-utilisation-avancee/namespaces-cgroups/) (19 bis, preview, dev 167ffaca, CI à confirmer), lien « Approfondir : Namespaces et cgroups (Linux) » dans l'inspecteur lors du clic Noyau Linux, vue architecture. Consultation facultative hors classe ; aucune nouvelle visite ni durée imposée au conducteur D02. Futur lien Kubernetes sur instruction distincte.
+
 | Leçon Docker | Vue du modèle central (13 vues) | Retour |
 |---|---|---|
 | 1 Introduction | Aucun, schémas fixes | — |
