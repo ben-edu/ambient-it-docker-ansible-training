@@ -15,7 +15,7 @@ Sources : [catalogue public Ambient IT](https://www.ambient-it.net/formation/doc
 | J3 matin | Ad hoc, playbooks, tâches, facts | Installer HAProxy par playbook ; relever les facts HAProxy et web |
 | J3 après-midi | Vault, gestion des erreurs par blocs, automatisation Docker | Protéger un mot de passe de démonstration ; gérer images et conteneurs par Ansible |
 
-À transformer en matrice traçable et cas de test uniquement sur demande. Aucun exercice ci-dessus n'est exécuté ou validé. Versions stables, compatibilités et ressources à confirmer.
+Ce document décrit les exigences, pas l'état de réalisation. La matrice de couverture et les cas de test se construisent au fil des leçons ; les preuves et limites réelles sont dans [ROADMAP.md](../../ROADMAP.md) et [MONO_VM_VALIDATION.md](../architecture/MONO_VM_VALIDATION.md). La sélection détaillée des sous-sections de classe et le minutage sont régis par [SCRIPT_FORMATEUR_RULES.md](../pedagogy/SCRIPT_FORMATEUR_RULES.md) après recette ; préserver le cours web complet. Les exigences de la fiche ne sont ni réduites ni modifiées.
 
 ## Références techniques à consulter au moment du bloc
 - https://docs.docker.com/
