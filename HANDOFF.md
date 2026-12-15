@@ -1,9 +1,9 @@
 # HANDOFF — état actif au 15/12/2026
 
 ## Point de reprise immédiat
-**CP00 A : nettoyage Docker constaté, base fonctionnelle admise sous réserve du contrôle initial des binaires/paquets D02 ; R01/R02 intégrés dev b3192e51, CI/staging à confirmer. Prochaine action CP01 : D01 puis D02 installation Docker. B intacte ; main SORIA gelé.**
+**CP01 en cours : CP00 A fonctionnelle, contrôle initial D02 à confirmer ; R01/R02 dev b3192e51 Jenkins et Actions verts. Décision formateur : conducteur privé V1 en parallèle de chaque recette. D01 conducteur existant (à lui), D02 V1 HTML livré dans le chat, à tester/relire ; prochaine action = exécution D02 et retour du journal réel avant D03. B intacte ; main SORIA gelé.**
 
-Dernière décision du formateur : conserver tout le contenu pédagogique SORIA, gérer le temps et la sélection exclusivement dans le futur script oral privé, au niveau exact des sous-sections. Les notions retenues doivent être expliquées complètement ; chaque saut/report doit être explicite, justifié et suivi du repère de reprise. Contrat : [SCRIPT_FORMATEUR_RULES.md](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md). Ne pas produire de conducteur oral ni exécuter de TP avant la phase prévue.
+Dernière décision du formateur : conserver tout le contenu pédagogique SORIA, gérer le temps et la sélection exclusivement dans le futur script oral privé, au niveau exact des sous-sections. Les notions retenues doivent être expliquées complètement ; chaque saut/report doit être explicite, justifié et suivi du repère de reprise. Contrat : [SCRIPT_FORMATEUR_RULES.md](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md). V1 du conducteur de la leçon en cours autorisée en parallèle de la recette ; ne pas anticiper la leçon suivante.
 
 ## État actuel
 | Jalon | État vérifié |
@@ -22,7 +22,7 @@ Dernière décision du formateur : conserver tout le contenu pédagogique SORIA,
 | VM Support | CHECK eef97bf4 exécuté nominalement sur les deux VM ; A recette, B réserve/support, CP00 à préparer ; branches alternatives et autres outils à tester |
 | Revue intermédiaire catalogue | Audit documentaire réalisé ; compléments identifiés, preuve réelle ouverte |
 | Recette réelle complète | Ouverte ; preuves partielles conservées |
-| Script oral privé | Après recette/correctifs, contrat consolidé ; pas encore rédigé dans la nouvelle architecture |
+| Script oral privé | D01 existant chez formateur ; D02 V1 HTML livré, recette/validation à faire ; V1 par leçon en parallèle, consolidation après preuves |
 | Terraform / intégration | Existant préservé ; refonte ultérieure distincte |
 | Revue globale IaC | Après Terraform et intégration |
 | Promotion SORIA main | Gelée, audit strict et autorisation explicite |
@@ -55,11 +55,15 @@ Décision explicite suivante du formateur : les données de A sont dispensables 
 ## CP00 — résultat de préparation et entrée CP01
 15/12/2026 — CP00 A (recette principale) : le formateur rapporte CHECK terminé, HTTPS 200 Docker/PyPI/Galaxy, 301 raw GitHub, 401 registry attendu. Contrôle complémentaire : /var/lib/docker, /var/lib/containerd et /etc/docker absents ; docker et containerd inactive, ssh active. Le retour ne contient pas de chemin de command -v ni le relevé complet des paquets après purge ; absence de données et inactivité des services constatées, absence des binaires/paquets à confirmer au début de D02, sans nouveau cycle de préparation. Base fonctionnelle admise pour commencer CP01 sous cette réserve ; ni OS neuf ni base de clonage validée. Guacamole/terminal utilisable au constat. B réserve/support inchangée. PREP 6d309fe2 : résultat de nettoyage observé, sortie APT complète et branches alternatives non fournies. R01/R02 intégrés SORIA dev b3192e518d775cc739ce9dda3cec9cad5cc244f6 : D01 §05 atouts/limites, usages, Docker/Podman/LXC/containerd ; D02 §03 docker --help et docker run --help, options -d/--name/-p. Deux MDX seulement, relecture exacte et diff vérifiés, CI/Jenkins/staging à confirmer. Prochaine action : D01 lecture et D02 installation officielle Ubuntu, contrôler absence du client/paquets au début, puis relever versions et hello-world ; avancer manipulation par manipulation. R03–R09 restent ouverts ; aucun PASS CP01.
 
+## Conducteur privé et recette parallèle — nouvelle décision
+Décision formateur — 15/12/2026 : produire avant chaque TP la V1 privée HTML de la leçon en cours, avec sélection exhaustive des sous-sections, discours complet, actions APP/VM/VÉRIFIER/PREP/SUPPORT, temps indicatifs, journal de recette vierge ; tester V1 et TP simultanément. Réviser selon les résultats, corriger le web si nécessaire et valider avant la leçon suivante. Consolider le conducteur final, budget 1260 min, ratio 40/60 et QCM après recette. Aucun conducteur privé dans le dépôt public. Voir SCRIPT_FORMATEUR_RULES.md (autorité de conception).
+D02 : V1 HTML autonome « Script_Formateur_Docker_02_Installation_V1.html », livrée au formateur dans la conversation, 9 séquences, budget indicatif 65 min, matrice 36 lignes, journal vierge et export texte prévu. Source b3192e518d775cc739ce9dda3cec9cad5cc244f6, Jenkins success et Actions 49571363043/49571363039 success ; aucune preuve TP D02 à ce stade. D01 conducteur existant conservé, ton oral repris de la référence PDF ; vérifier couverture R01 lors de la relecture. Le HTML reste privé, pas d'ajout au dépôt public. L'installation APT Noble amd64 complète le lien officiel du cours, à valider sur la VM. Prochaine action formateur : tester D02 et V1, transmettre résultats et temps, décider corrections. D03 non commencée.
+
 ## Ordre actif
-Préflight et préparation locale CP00 sur A sans attendre Pascal ; recette réelle par le formateur avec l'assistant, corrections et outils de support progressifs ; validation kit, retour CP00 et contrôle clone ; sélection détaillée, QCM et script oral privé. Terraform/intégration et revue globale IaC distincts. Aucune promotion main sans audit et accord explicite. Autorité : [PROJECT_RULES.md](PROJECT_RULES.md) ; [matrice des modèles](docs/pedagogy/SUPPORT_PARTICIPANT.md).
+CP01 D02 : recette et conducteur V1 en parallèle ; relever preuves, temps et corrections avant D03 ; poursuivre leçon par leçon avec outils de support progressifs ; validation kit, retour CP00 et contrôle clone ; consolidation sélection détaillée, QCM et conducteur privé final. Terraform/intégration et revue globale IaC distincts. Aucune promotion main sans audit et accord explicite. Autorité : [PROJECT_RULES.md](PROJECT_RULES.md) ; [matrice des modèles](docs/pedagogy/SUPPORT_PARTICIPANT.md).
 
 ## Contraintes de reprise
-Ne pas rejouer le modèle V1 ni les anciens conducteurs, ni relancer une recette partielle sans instruction. Ne pas cloner la VM en état de recette ; seule une base revenue à CP00 et validée peut être clonée. Conserver les sources, cibles et preuves ; aucune purge globale, modification de CloudShop, secret ou intervention infra. Les nouvelles leçons web sont complètes et autonomes ; le script oral n'est pas à écrire avant la recette.
+Ne pas rejouer le modèle V1 ni les anciens conducteurs, ni relancer une recette partielle sans instruction. Ne pas cloner la VM en état de recette ; seule une base revenue à CP00 et validée peut être clonée. Conserver les sources, cibles et preuves ; aucune purge globale, modification de CloudShop, secret ou intervention infra. Les nouvelles leçons web sont complètes et autonomes ; la V1 privée de la leçon en cours est à rédiger avant son TP et à tester en parallèle ; la version finale est post-recette.
 
 ## Environnement historique de recette et état à conserver
 Ces mesures sont des preuves antérieures ; la VM Ambient IT actuelle doit être diagnostiquée.
