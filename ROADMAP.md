@@ -18,7 +18,7 @@
 | VM Support | CHECK eef97bf4 exécuté sur les deux VM ; A recette principale, B réserve/support (approuvé) ; CP00 à préparer, autres outils à développer |
 | Revue intermédiaire catalogue | Réalisée ; R01–R09 et T01–T08, critères CP00–CP11 documentés |
 | Recette réelle complète | Ouverte ; preuves partielles conservées |
-| Script oral privé | Après recette/correctifs, contrat consolidé ; pas encore rédigé dans la nouvelle architecture |
+| Script oral privé | D01 existant, D02 V1 approuvé et tests réussis rapportés ; D03 V1 livré, recette/temps ouverts |
 | Terraform / intégration | Existant préservé ; refonte ultérieure distincte |
 | Revue globale IaC | Après Terraform et intégration |
 | Promotion SORIA main | Gelée, audit strict et autorisation explicite |
@@ -69,3 +69,7 @@ Parenthèse autorisée : complément Linux 19 bis namespaces/cgroups et lien con
 
 ## Historique et sécurité de publication
 L'audit initial du 14/12 avait trouvé cinq commits propres à main et divergence des arbres ; les SHA, inventaires exacts, anciennes PR, résultats et chemins de sources sont dans la version intégrale ci-dessus. Relever le delta frais avant toute promotion, ne pas réutiliser ces chiffres comme état actuel. Ne pas modifier SORIA, Jenkins, ni la VM au titre de cette consolidation documentaire. La reprise est dans HANDOFF.
+
+
+## Recette CP01 — D03
+15/12/2026 — le formateur déclare avoir testé toutes les manipulations D02 avec succès et demande D03. Validation fonctionnelle rapportée par le formateur ; sorties détaillées, versions, durées et journal non transmis, aucune mesure inventée. D03 « Le conteneur, par la preuve » : conducteur privé HTML V1 livré dans la conversation, 8 séquences, matrice 26 lignes, budget indicatif 20 min (7 théorie, 11 pratique, 2 marge), journal vierge et export texte testé sur Chromium, contrôle largeur 320/390/820/1024/1440. Source SORIA dev 167ffaca, MDX docker-02-le-conteneur.mdx blob be57b3b4ff57d7cdc642ad71eb665acb98c57f89 ; liens et phases des modèles relus dans les sources, staging actuel non attesté. Aucun TP D03 exécuté ni PASS. Prochaine action : formateur relit V1 et exécute S01–S08 sur VM A, consigne résultats et temps avant D04. B intacte ; aucun changement SORIA ; anomalie browser QA Linux reste ouverte.
