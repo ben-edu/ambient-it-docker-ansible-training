@@ -1,7 +1,13 @@
 # HANDOFF — état actif au 15/12/2026
 
 ## Point de reprise immédiat
-**Phase 1 : Docker approuvé ; introduction IaC HTML V2 visuelle livrée. Attendre accord avant intégration dans la matière commune ; ensuite modèle central Ansible, puis leçons Ansible. Main SORIA gelé.**
+**Phase 1 : Docker approuvé ; introduction IaC HTML V3 livrée, graphisme V2 conservé avec explications repliables. Attendre accord avant intégration commune sur staging ; ensuite modèle central Ansible, puis leçons Ansible. Main SORIA gelé.**
+
+15/12/2026 — le formateur approuve le graphisme V2, mais demande des explications pédagogiques en français sous chaque schéma, adaptées à son discours oral et à la relecture autonome, repliées par défaut. V3 livrée : Introduction_IaC_SORIA_v3.html (44 599 octets, SHA256 976b558752a310699a86afd7e8a1214477319e85fe590f261ce56cec7f967ddb). Les neuf figures et leurs légendes V2 sont conservées à l'identique ; neuf explications sous les figures et une sous le schéma final des deux parcours. Deux paragraphes par explication, balises details/summary natives sans JS, affichage/masquage au clic et clavier, états fermés par défaut. Tests Chromium réussis : ouverture/fermeture des dix panneaux aux six largeurs 1440/1280/1024/820/390/320, aucun débordement horizontal, aucune erreur JS ni requête réseau au chargement ; capture du panneau ouvert examinée. Les quatre suppressions de V2 restent acquises. Durée de projection indicative inchangée (~25 min), lecture des explications à adapter. Ces textes font partie du support apprenant et ne constituent pas le conducteur vocal privé final. V3 remplace V2 pour relecture ; attendre accord avant intégration MDX/staging, puis modèle central Ansible. Aucun changement SORIA dans ce lot.
+
+Plan actif : [IAC_ROADMAP.md](docs/pedagogy/IAC_ROADMAP.md). Prochaine action après accord : intégrer V3 en conservant ID/route et les cours Terraform, contrôler dev/staging ; puis auditer et concevoir le modèle central Ansible.
+
+## Historique antérieur — non prescriptif
 
 15/12/2026 — le formateur demande une introduction IaC plus courte, complète et essentiellement visuelle pour accompagner son explication orale. Suppression du sommaire « Dans cette leçon », de l'encadré « Le problème de départ », des objectifs affichés « À la fin de cette introduction, tu sauras… » et du Mini-QCM. V2 livrée dans la conversation : Introduction_IaC_SORIA_v2.html, SHA256 9a5ad65ed8a00de2c56e62cb995d9a0caae36fcdf54f9b87d2eca9f2f78f298b, 33 287 octets, huit séquences courtes et neuf figures iconographiques HTML/SVG (schémas statiques, pas de simulation). ~25 min indicatives, non mesurées. Tests Chromium avec set_content : largeurs 1440/1280/1024/820/390/320 sans débordement global, toutes références SVG internes résolues, références dépliables fonctionnelles, aucune erreur JS ni requête réseau au chargement ; captures examinées. V1 remplacée pour la relecture. Aucun TP réel ni support vocal privé créé. Aucun changement de site dans ce lot ; attendre accord sur V2 avant adaptation Astro/MDX.
 
@@ -9,7 +15,8 @@ Décision explicite : concevoir UN modèle de simulation central et complet Ansi
 
 Plan actif : [IAC_ROADMAP.md](docs/pedagogy/IAC_ROADMAP.md). Prochaine action après accord : intégrer V2 (préserver ID/route et cours Terraform), contrôler dev/staging ; puis auditer et concevoir le modèle central Ansible. Ancien checkpoint et historique préservés ci-dessous.
 
-## Historique antérieur — non prescriptif
+
+
 
 15/12/2026 — le formateur confirme la relecture positive du Docker complet en staging (SORIA dev febf9d09602520008b19a7013161558fc7205864, Jenkins #385 success). Main SORIA 8488dd703dad1b1055c9ea0fb24c3a8fa00008a9 reste gelé ; branches divergentes (332 commits propres à dev, 5 à main au contrôle), aucune fusion production autorisée. Le formateur autorise seulement la conception de l'introduction IaC sous forme de HTML autonome à relire avant intégration web. Prévisualisation livrée dans la conversation : Introduction_IaC_SORIA.html, version 1.0, SHA256 6f9cec25b9ed3b96db968126d9bbd0c1aac7045e8484551540d9937d46d45092, 38 781 octets. Contenu français, 6 unités, 10 schémas statiques HTML/CSS, exercice conceptuel et 6 QCM à corrections dépliables, ~40 min estimées non mesurées. Tests Chromium avec set_content (file:// bloqué dans l'environnement de test), largeurs 1440/1280/1024/820/390/320 sans débordement global, 6 corrections, ancres internes, aucune requête réseau au chargement, aucune erreur JS. HTML exact fourni en pièce jointe, non commité ici ni publié sur SORIA. Aucune exécution Terraform/Ansible. Attendre la relecture explicite avant adaptation MDX et intégration de la première leçon ; pas de conception du chapitre Ansible suivant avant cette étape.
 
