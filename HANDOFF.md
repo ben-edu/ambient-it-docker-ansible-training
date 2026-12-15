@@ -1,7 +1,7 @@
 # HANDOFF — état actif au 15/12/2026
 
 ## Point de reprise immédiat
-**Revue intermédiaire documentaire terminée ; compléments catalogue R01–R09 et contrôles T01–T08 enregistrés. Prochaine action sur instruction : diagnostic VM en lecture seule et préparation CP00 ; R01/R02 avant CP01. Aucun nouveau script ni recette réelle ; main SORIA gelé.**
+**CP00 engagé : outil CHECK candidat créé, source épinglée eef97bf4 ; attendre le retour d'exécution par le formateur sur la VM actuelle, analyser puis établir le plan CP00. Aucun PASS VM, aucune installation ni suppression. R01/R02 avant CP01 ; correctif présentation IaC différé ; main SORIA gelé.**
 
 Dernière décision du formateur : conserver tout le contenu pédagogique SORIA, gérer le temps et la sélection exclusivement dans le futur script oral privé, au niveau exact des sous-sections. Les notions retenues doivent être expliquées complètement ; chaque saut/report doit être explicite, justifié et suivi du repère de reprise. Contrat : [SCRIPT_FORMATEUR_RULES.md](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md). Ne pas produire de conducteur oral ni exécuter de TP avant la phase prévue.
 
@@ -19,7 +19,7 @@ Dernière décision du formateur : conserver tout le contenu pédagogique SORIA,
 | Ansible 06 | Templates et rôles, dev 10ec6abb #397, trois Actions success ; suite demandée |
 | Ansible 07 | Vault et gestion des erreurs, dev ed2209d0 #398, trois Actions success ; suite demandée |
 | Ansible 08 | Automatisation Docker (TP final), dev 3f6d5a63 #399, trois Actions success ; relecture distincte non confirmée |
-| VM Support | Structure/politique approuvées, README créé ; scripts et validation à réaliser |
+| VM Support | Structure/politique approuvées ; CHECK CP00 candidat eef97bf4, exécution à vérifier ; autres scripts à développer |
 | Revue intermédiaire catalogue | Audit documentaire réalisé ; compléments identifiés, preuve réelle ouverte |
 | Recette réelle complète | Ouverte ; preuves partielles conservées |
 | Script oral privé | Après recette/correctifs, contrat consolidé ; pas encore rédigé dans la nouvelle architecture |
@@ -36,6 +36,9 @@ Le formateur approuve [la politique](docs/architecture/VM_SUPPORT.md) et [le kit
 15/12/2026 — revue intermédiaire documentaire terminée sur SORIA dev 3f6d5a63, Jenkins #399 et trois Actions success. Les 16 leçons et IaC V3 ont été rouvertes, l'annexe originale du 11/11/2026 (6 pages) relue intégralement. Architecture et fil rouge cohérents, couverture non encore complète : R01–R09 (autres gestionnaires/avantages-limites Docker, help CLI, création de fichier bind RW, overlay, avantages-limites Ansible, inventaire par défaut, Vault mot de passe fictif administrateur HAProxy + fichier de mot de passe, PREP NFS, création réelle d'image par module Ansible) à intégrer avant les checkpoints concernés. Risques T01–T08 : environnement réel, registre, continuité CLI/Compose, pipx/SSH, handlers, umask Vault→Docker, API et simplicité/navigation. Aucun échec VM nouveau constaté ; aucune modification SORIA ou VM, aucun script créé. Plan CP00–CP11 et critères de preuve dans [REVUE_INTERMEDIAIRE.md](docs/pedagogy/REVUE_INTERMEDIAIRE.md). Prochaine action sur instruction : diagnostic en lecture seule de la VM actuelle, définition CP00 ; R01/R02 avant CP01. Les corrections suivantes s'intègrent à la recette dans l'ordre des checkpoints. QCM et oral privé après recette et validation de la base clonable. Main SORIA gelé.
 
 **Correctif IaC différé (15/12/2026)** : numérotation Ansible (1/8)–(8/8), regroupement des parcours Ansible/Terraform et numérotation Terraform selon nombre réel, mise à jour des cinq rubriques Objectifs, Projet de validation, Notions abordées, Compétences, Cours. Critères et périmètre dans [IAC_ROADMAP.md](docs/pedagogy/IAC_ROADMAP.md). À traiter sur instruction, avant finalisation du conducteur, sans bloquer CP00 ; aucune modification site maintenant.
+
+## CP00 — premier diagnostic
+15/12/2026 — CP00 engagé : premier outil CHECK formateur [diagnostics/check-cp00.sh](labs/vm-support/diagnostics/check-cp00.sh), source épinglée eef97bf4b1f20daa1aeaac337bcc6b13b9db7092. Rapport OS/ressources, outils/paquets, services/sockets, ports/montages, inventaire du moteur système local seulement s'il est déjà actif, sondes HTTPS publiques bornées sans authentification. Aucune installation, suppression ou activation intentionnelle, pas de requête moteur distant. L'accès Docker privilégié utilise sudo -n si disponible ; les erreurs/absences sont rapportées, pas de verdict PASS automatique. Source relue par Git ; syntaxe/exécution sur VM Ambient IT et résultats réels non vérifiés. Prochaine action immédiate : formateur télécharge le script épinglé, vérifie bash -n, l'exécute en utilisateur normal, transmet les sorties utiles en masquant les informations privées ; assistant analyse et propose préparation CP00 ciblée. Ne pas installer ni désinstaller avant ce constat.
 
 ## Ordre actif
 Sur instruction : diagnostic VM, coordination Pascal, premier kit CHECK et CP00 ; recette réelle par le formateur avec l'assistant, corrections et outils de support progressifs ; validation kit, retour CP00 et contrôle clone ; sélection détaillée, QCM et script oral privé. Terraform/intégration et revue globale IaC distincts. Aucune promotion main sans audit et accord explicite. Autorité : [PROJECT_RULES.md](PROJECT_RULES.md) ; [matrice des modèles](docs/pedagogy/SUPPORT_PARTICIPANT.md).
