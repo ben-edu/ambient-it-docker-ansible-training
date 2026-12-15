@@ -49,7 +49,7 @@ Structure approuvée : [politique](docs/architecture/VM_SUPPORT.md), [kit](labs/
 ## Jalons à venir, dans l'ordre
 1. Contrôles de 08 confirmés ; huit leçons conçues, relecture distincte non confirmée. Politique VM Support enregistrée.
 2. Revue intermédiaire terminée : [REVUE_INTERMEDIAIRE.md](docs/pedagogy/REVUE_INTERMEDIAIRE.md). Compléter R01–R09 avant checkpoints concernés ; contrôles T01–T08 pendant recette. Pas de conformité finale ni preuve TP à froid.
-3. Diagnostic initial des deux VM effectué ; affectation approuvée A recette, B réserve/support. CP00 non conforme sur les deux ; coordination simple Pascal pour une base propre sur A et préparation contrôlée, sans purge ni modification des ressources B. Voir HANDOFF.
+3. Diagnostic initial des deux VM effectué ; A recette, B réserve/support. Décision : préparation locale réversible CP00 sur A sans attendre Pascal, préflight et simulation APT avant retrait ; préserver données et B. Coordination Pascal au moment du clonage. Voir HANDOFF.
 4. Recette réelle à froid par le formateur avec l'assistant : mesures, incidents, correctifs, simplification des commandes et développement/validation progressive des outils VM Support. Ne pas confondre preuves historiques et recette finale.
 5. Valider le kit, sauvegarder preuves, retour CP00, préparer clonage avec Pascal et vérifier un clone.
 6. Sur instruction, traiter le correctif de présentation IaC avant finalisation du conducteur ; puis finaliser sélection par sous-section, budget 1260 min, QCM et scripts privés, section par section. Cible 40/60 sur l'ensemble ; QCM non assimilé à pratique. SUPPORT privé hors enseignement.
