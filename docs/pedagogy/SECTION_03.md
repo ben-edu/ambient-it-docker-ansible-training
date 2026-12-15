@@ -1,5 +1,7 @@
 # Section 03 — Images, Dockerfile, Registry & Multi-stage build
 
+> **Archive technique et pédagogique — non prescriptive depuis la refonte du 14–15/12/2026.** Les statuts, anciens découpages, conducteurs, modèles, minutages et points de reprise ci-dessous sont des traces historiques, pas le parcours actif. Conserver les preuves sans réinterpréter un ancien résultat. Pour toute nouvelle conception : [PROJECT_RULES](../../PROJECT_RULES.md), [HANDOFF](../../HANDOFF.md), [ROADMAP](../../ROADMAP.md), [matrice actuelle](SUPPORT_PARTICIPANT.md) et [contrat Script formateur](SCRIPT_FORMATEUR_RULES.md). Le cours web reste complet ; l'oral privé est à reconstruire après recette réelle, avec sélection explicite des sous-sections.
+
 **Historique des sources (avant refonte apprenant) :** support formateur HTML v2 livré pour relecture le 13/12/2026, sur la base du modèle 02 v1 ; première version livrée le 12/12/2026. Aucun TP Docker réel exécuté. La demande autorise la conception du support, pas la validation technique ni la publication définitive.
 
 ## Progression initiale (v1, remplacée pour le minutage par la v2)
