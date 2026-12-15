@@ -98,5 +98,7 @@ Voir [VM Support](../architecture/VM_SUPPORT.md). Ces critères sont attendus, n
 
 Après CP11 : corriger et retester les écarts, vérifier le kit support (CHECK/REPAIR/RESTORE) séparément, sauvegarder preuves, retour CP00 avec kit validé, contrôle clone selon Pascal. Puis finaliser couverture/temps/QCM et conducteur privé. Les outils VM Support restent exclusifs au formateur ; aucun script opérationnel créé à ce stade.
 
+**Correctif IaC différé (15/12/2026)** : numérotation Ansible (1/8)–(8/8), regroupement des parcours Ansible/Terraform et numérotation Terraform selon nombre réel, mise à jour des cinq rubriques Objectifs, Projet de validation, Notions abordées, Compétences, Cours. Critères et périmètre dans [IAC_ROADMAP.md](IAC_ROADMAP.md). À traiter sur instruction, avant finalisation du conducteur, sans bloquer CP00 ; aucune modification site maintenant.
+
 ## 6. Conclusion et prochaine action
 Architecture pédagogique à conserver. Couverture majoritaire, compléments R01–R09 requis avant étapes concernées ; validation réelle ouverte. Revue documentaire terminée, pas de PASS global ni de conformité finale. Prochaine action sur instruction : diagnostic de la VM actuelle en lecture seule et définition CP00 ; préparer les premières corrections R01/R02 avant CP01. Les corrections suivantes s'intègrent à la recette dans l'ordre des checkpoints. Ne pas toucher SORIA main, Terraform ou VM sans étape autorisée.
