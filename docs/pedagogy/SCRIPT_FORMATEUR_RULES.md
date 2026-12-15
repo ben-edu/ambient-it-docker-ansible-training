@@ -34,6 +34,9 @@ Pour une séquence sautée, écrire par exemple : « PASSER — [titre et repèr
 
 Pour chaque visite de simulateur : lien exact, vue, phase de départ, composants et flux à commenter, clics et actions, point d'arrêt, temps et retour contextuel. Pas de présentation intégrale du modèle ni répétition des phases vues ; regrouper les notions proches en une seule visite. Les autres phases sont explicitement différées ou omises. Le simulateur n'est jamais une preuve d'exécution.
 
+### SUPPORT privé — hors enseignement
+Les outils [VM Support](../architecture/VM_SUPPORT.md) sont réservés au formateur. Prévoir dans le futur conducteur, pour un incident connu, symptôme, checkpoint, commande courte du kit réellement validé, résultat attendu, limite et reprise du TP. Ne pas projeter ces procédures ni demander aux participants de les exécuter. Distinguer récupération technique et acquisition de compétence. Prévoir la marge nécessaire sans sacrifier les obligations catalogue.
+
 ## 4. Gestion du temps et critères de clôture
 
 - 21 h = 1260 min sur trois jours de 420 min de formation. Cible catalogue 40 % théorie (504 min) / 60 % pratique (756 min) sur l'ensemble, pas par leçon. Clarifier le traitement des marges, pauses et QCM dans le planning réel avec le centre ; ne pas les comptabiliser artificiellement comme pratique. Réserver le QCM final et les TP obligatoires.
