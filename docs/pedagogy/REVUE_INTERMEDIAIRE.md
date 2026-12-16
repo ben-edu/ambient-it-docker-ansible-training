@@ -103,12 +103,12 @@ Après CP11 : corriger et retester écarts, vérifier kit support séparément, 
 | Correctifs | État / preuve |
 |---|---|
 | R01, R02 | Intégrés SORIA dev b3192e518d775cc739ce9dda3cec9cad5cc244f6 ; Jenkins et deux Actions success, relecture exacte/diff vérifiés. D02 réussite rapportée, pas de sortie/timing complet. |
-| R03, R08 | Ouverts, avant CP03. |
+| R03, R08 | Ouverts, à intégrer dans la conception D05 (dossier Google AI Studio fourni), puis vérifier PREP séparément et recette CP03 à froid. |
 | R04 | Ouvert, avant CP04. |
 | R05, R06 | Ouverts, avant CP06/CP07 respectivement. |
 | R07, R09 | Ouverts, avant CP10/CP11 respectivement. |
 | T01 | Diagnostic A/B rapporté, préparation A avec réserves de preuve (voir kit). |
-| T02 | CP02 ouvert ; révisions web antérieures non validées pédagogiquement, aperçu V3 non validé, Design Kit Google livré puis refonte directe transitoire. Export Google reçu et fond/forme approuvés par le formateur (PED-010) : nouveau gabarit apprenant, intégration D04 68c1f809 (PR #98, staging #407, contrôles techniques réussis ; conformité du rendu publié au modèle Google confirmée par le formateur). Contrôles techniques et preuve VM distincts ; T02 et recette réelle restent ouverts, conducteur V1 privé non révisé. |
+| T02 | Révisions web antérieures non validées pédagogiquement, aperçu V3 non validé, Design Kit Google livré puis refonte directe transitoire. Export Google reçu et fond/forme approuvés par le formateur (PED-010) : nouveau gabarit apprenant, intégration D04 68c1f809 (PR #98, staging #407, contrôles techniques réussis ; conformité du rendu publié au modèle Google confirmée par le formateur). Le 16/12, formateur confirme réussite des manipulations et commandes D04 ; validation pratique rapportée, détails T02/CP02 (sorties, versions, durée, étapes distinctes) non reçus, aucun PASS intégral documenté. Conducteur V1 privé non révisé ; passage D05 autorisé (PED-011). |
 | T03–T07 | Contrôles à effectuer aux CP concernés, pas de FAIL/PASS anticipé. |
 | T08 | À vérifier en continu, simplification sans affaiblissement des protections ni preuves. |
 

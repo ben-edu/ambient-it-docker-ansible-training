@@ -1,6 +1,6 @@
 # Gabarit de référence — support apprenant SORIA (PED-010)
 
-**Décision du formateur, 16/12/2026 :** l'export Google AI Studio du cours Docker (4/8) Images est approuvé comme référence visuelle **et pédagogique** pour tous les futurs supports apprenants du projet Ambient IT — Docker & Ansible. L'ancien gabarit (réseaux / Compose, paires imposées, Justify) devient historique et n'est plus la norme de conception. Cette décision ne valide pas les preuves TP et ne modifie pas le gabarit privé du conducteur. Les leçons précédemment approuvées sont à refondre ultérieurement, sur instruction, une à une ; aucune migration de masse.
+**Décision du formateur, 16/12/2026 :** l'export Google AI Studio du cours Docker (4/8) Images est approuvé comme référence visuelle **et pédagogique** pour tous les futurs supports apprenants du projet Ambient IT — Docker & Ansible. L'ancien gabarit (réseaux / Compose, paires imposées, Justify) devient historique et n'est plus la norme de conception. Cette décision ne valide pas les preuves TP et ne modifie pas le gabarit privé du conducteur. PED-011 : priorité D05→D08, puis refonte des anciennes leçons D01–D03 conservée au backlog, sur instruction, une à une ; aucune migration de masse.
 
 ## Référence concrète à relire avant conception
 
