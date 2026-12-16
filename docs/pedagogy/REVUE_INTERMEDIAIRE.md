@@ -108,7 +108,7 @@ Après CP11 : corriger et retester écarts, vérifier kit support séparément, 
 | R05, R06 | Ouverts, avant CP06/CP07 respectivement. |
 | R07, R09 | Ouverts, avant CP10/CP11 respectivement. |
 | T01 | Diagnostic A/B rapporté, préparation A avec réserves de preuve (voir kit). |
-| T02 | CP02 ouvert ; aucun test D04 rapporté. |
+| T02 | CP02 ouvert ; D04 web révisé le 16/12 (concepts avant TP, 4 schémas, contrôle des 20 blocs exacts), relecture formateur et test VM à faire. Conducteur V1 privé non révisé à la demande du formateur. |
 | T03–T07 | Contrôles à effectuer aux CP concernés, pas de FAIL/PASS anticipé. |
 | T08 | À vérifier en continu, simplification sans affaiblissement des protections ni preuves. |
 

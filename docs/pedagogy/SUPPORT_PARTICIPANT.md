@@ -6,14 +6,14 @@ Appliquer [PROJECT_RULES.md](../../PROJECT_RULES.md) pour la conception et [SCRI
 ## Modèle Docker central (13 vues)
 URL : https://staging.soria-academie.fr/simulateurs/docker-installation-architecture/ ; huit leçons approuvées sur dev febf9d09, Jenkins #385. Les extensions restent en preview avant promotion explicite.
 
-Complément transversal autorisé : leçon Linux [Namespaces et cgroups](https://staging.soria-academie.fr/cours/linux-utilisation-avancee/namespaces-cgroups/) (19 bis, preview, dev 167ffaca, Jenkins #401 success, browser QA en échec ; staging non attesté), lien « Approfondir : Namespaces et cgroups (Linux) » dans l'inspecteur lors du clic Noyau Linux, vue architecture. Consultation facultative hors classe ; aucune nouvelle visite ni durée imposée au conducteur D02. Futur lien Kubernetes sur instruction distincte.
+Complément transversal autorisé : leçon Linux [Namespaces et cgroups](https://staging.soria-academie.fr/cours/linux-utilisation-avancee/namespaces-cgroups/) (19 bis, preview ; correctif du test de navigation sur dev a3096351, Jenkins #402 et trois Actions success, SHA de staging vérifié), lien « Approfondir : Namespaces et cgroups (Linux) » dans l'inspecteur lors du clic Noyau Linux, vue architecture. Consultation facultative hors classe ; aucune nouvelle visite ni durée imposée au conducteur D02. Futur lien Kubernetes sur instruction distincte.
 
 | Leçon Docker | Vue du modèle central (13 vues) | Retour |
 |---|---|---|
 | 1 Introduction | Aucun, schémas fixes | — |
 | 2 Installation | architecture | #apres-simulation |
 | 3 Conteneur | architecture noyau ; layers | #apres-modele-01 ; #apres-couches |
-| 4 Images | build ; registry ; multi | #apres-construction ; #apres-registre ; #apres-multi |
+| 4 Images | build ; registry ; multi (inchangés) ; 4 schémas de cours ciblés : contexte, cache, distribution et comparaison multi-stage | #apres-construction ; #apres-registre ; #apres-multi |
 | 5 Stockage | layers ; volume ; bind ; nfs | #apres-layer ; #apres-volume ; #apres-bind ; #apres-nfs |
 | 6 Réseaux | drivers ; dns ; architecture HTTP ; haproxy | #apres-drivers ; #apres-dns ; #apres-ports ; #apres-haproxy |
 | 7 Compose | haproxy ; compose ; compose-data | #apres-compose-rappel ; #apres-compose-projet ; #apres-compose-data |
