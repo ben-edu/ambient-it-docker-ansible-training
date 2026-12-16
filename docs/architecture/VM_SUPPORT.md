@@ -1,6 +1,6 @@
 # VM Support — politique active d'assistance formateur
 
-Décision approuvée le 15/12/2026. Autorité : [PROJECT_RULES](../../PROJECT_RULES.md). Reprise : [HANDOFF](../../HANDOFF.md). Aucun script opérationnel ni test nouveau à ce stade.
+Décision approuvée le 15/12/2026. Autorité : [PROJECT_RULES](../../PROJECT_RULES.md). Reprise : [HANDOFF](../../HANDOFF.md). État des outils et preuves actualisés dans le [kit](../../labs/vm-support/README.md).
 
 ## Périmètre
 Outils exclusivement destinés au formateur, pour préparer son environnement et intervenir ponctuellement si un incident perturbe la classe. Les participants ne lancent pas ces scripts ; ils exécutent les TP du cours web. PREP (préparation privée), SUPPORT (assistance ponctuelle), CLASS (manipulations pédagogiques), RECETTE (le formateur exécute les TP comme un apprenant) sont distincts. Un exercice restauré ne prouve pas sa réussite manuelle.
@@ -35,7 +35,7 @@ Le [README](../../labs/vm-support/README.md) matérialise la racine ; les sous-d
 | ID | État attendu |
 |---|---|
 | CP00 | Ubuntu GUI prêt, outils de base et kit support seulement ; Docker/Compose et Ansible non installés, aucune image ni cible de lab préchargée |
-| CP01 | Docker Engine installé et fonctionnel |
+| CP01 | Docker Engine installé et fonctionnel ; [fiche D01–D03](../../labs/vm-support/checkpoints/CP01.md) |
 | CP02 | Images et registre privé |
 | CP03 | Volumes, bind mounts et NFS |
 | CP04 | Réseaux et HAProxy |
@@ -77,3 +77,6 @@ Après réussite, sauvegarder les preuves et remettre la VM du formateur à CP00
 Aucun changement des objectifs catalogue, du contenu apprenant ou de l'ordre d'écriture du conducteur. Aucun script exécuté, aucune VM clonée, aucune nouvelle preuve de recette.
 
 Décision formateur du 15/12/2026 : le conducteur V1 privé est testé simultanément à la recette de chaque leçon. Les outils SUPPORT restent distincts des manipulations pédagogiques. Voir SCRIPT_FORMATEUR_RULES.md.
+
+## CHECK CP01 — 16/12/2026
+Le formateur rapporte D02 et D03 réussis. [check-cp01.sh](../../labs/vm-support/diagnostics/check-cp01.sh) candidat : lecture seule, moteur système local déjà actif, client/API, conteneurs, ports et inspection d'une cible donnée. [Fiche CP01](../../labs/vm-support/checkpoints/CP01.md) ; [tests simulés](../../labs/vm-support/validation/test-check-cp01.py) : syntaxe et 8 cas OK hors VM, pas de test nominal réel Ambient IT. Le script ne déclenche pas de réparation, de réinstallation ou de démarrage ; aucune panne réelle rapportée. Développer REPAIR/RESTORE lorsqu'un incident ou un besoin réel le justifie. Ne pas répéter les TP D03. Les anciennes mentions « aucun script » décrivent les décisions historiques, non l'état actuel.

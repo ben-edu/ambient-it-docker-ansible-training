@@ -1,5 +1,5 @@
 # Roadmap — Docker & Ansible
-15/12/2026. [Version intégrale antérieure (preuves, livraisons, budgets et décisions historiques, non prescriptive)](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/35f5dd9626de3eb9d56d6979d1e99f9e08fcf5b2/ROADMAP.md). Les anciens points de reprise, inventaires de livrables et preuves exactes restent consultables dans cette version et les fiches ; ne pas les réintroduire comme directives. Autorité : [PROJECT_RULES.md](PROJECT_RULES.md).
+16/12/2026. [Version intégrale antérieure (preuves, livraisons, budgets et décisions historiques, non prescriptive)](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/35f5dd9626de3eb9d56d6979d1e99f9e08fcf5b2/ROADMAP.md). Les anciens points de reprise, inventaires de livrables et preuves exactes restent consultables dans cette version et les fiches ; ne pas les réintroduire comme directives. Autorité : [PROJECT_RULES.md](PROJECT_RULES.md).
 
 ## État actif
 | Jalon | État vérifié |
@@ -15,10 +15,10 @@
 | Ansible 06 | Templates et rôles, dev 10ec6abb #397, trois Actions success ; suite demandée |
 | Ansible 07 | Vault et gestion des erreurs, dev ed2209d0 #398, trois Actions success ; suite demandée |
 | Ansible 08 | Automatisation Docker (TP final), dev 3f6d5a63 #399, trois Actions success ; relecture distincte non confirmée |
-| VM Support | CHECK eef97bf4 exécuté sur les deux VM ; A recette principale, B réserve/support (approuvé) ; CP00 à préparer, autres outils à développer |
+| VM Support | CHECK CP00 exécuté sur A/B ; préparation A constatée ; CHECK CP01 candidat testé hors VM, validation VM ouverte ; B réserve/support |
 | Revue intermédiaire catalogue | Réalisée ; R01–R09 et T01–T08, critères CP00–CP11 documentés |
 | Recette réelle complète | Ouverte ; preuves partielles conservées |
-| Script oral privé | D01 existant, D02 V1 approuvé et tests réussis rapportés ; D03 V1 rejeté, V2 refondu livré, relecture/recette/temps ouverts |
+| Script oral privé | D01 existant, D02 V1 et D03 V2 testés OK selon formateur ; preuves détaillées/temps non transmis ; D03 V1 écarté |
 | Terraform / intégration | Existant préservé ; refonte ultérieure distincte |
 | Revue globale IaC | Après Terraform et intégration |
 | Promotion SORIA main | Gelée, audit strict et autorisation explicite |
@@ -77,3 +77,8 @@ L'audit initial du 14/12 avait trouvé cinq commits propres à main et divergenc
 
 ## D03 — refonte du conducteur privé
 15/12/2026 — le formateur rejette explicitement D03 V1 (structure du conducteur non conforme à ses attentes) et demande une refonte V2, fondée d'abord sur les autorités Git et sur le D02 V1 HTML qu'il a approuvé. Le fichier privé D02 de la Library a été relu (contenu HTML, mise en page, conducteur, matrice et journal) ; la V2 de D03 reprend ce gabarit : en-tête, sommaire latéral, préparation et budget, déroulé oral APP / À DIRE / VM / VÉRIFIER / PASSER / REPORTER / TRANSITION, commandes copiables, matrice exhaustive et journal regroupé en fin de document avec relevés par séquence. 7 séquences, 35 lignes, budget indicatif 20 min (6 théorie/démo, 12 pratique/vérif., 2 marge), explicitement serré et à mesurer. Source dev 167ffaca, blob D03 be57b3b4ff57d7cdc642ad71eb665acb98c57f89 ; liens/retours et phases contrôlés dans les sources, staging non attesté. Contrôle HTML Chromium set_content (largeurs 320/390/820/850/1024/1280/1440, détails ouverts et fermés, navigation interne, copie, totaux partiels, export avec données fictives, remise à vide ; pas d'erreur JS observée). Fichier privé Script_Formateur_Docker_03_Conteneur_V2.html livré dans la conversation, non publié dans Git. V1 écartée, V2 à relire/valider par le formateur avant recette D03 sur A ; aucun test Docker D03 ni changement SORIA. D04 non commencée.
+
+## CP01 — clôture fonctionnelle D03 rapportée et VM Support
+16/12/2026 — le formateur déclare avoir testé le cours D03 (Docker 3/8), ses commandes et TP ainsi que le conducteur privé V2 : résultat OK. Validation fonctionnelle rapportée, sans sorties détaillées, versions, timings ni journal transmis. Ne pas demander une répétition des TP D03. Conserver V2 et le modèle actuel. Reprise D04 (CP02, images/registre) sur instruction, sans anticiper son conducteur. Le correctif QA Linux demeure distinct, non traité ici.
+
+16/12/2026 — ajout d'un candidat [CHECK CP01](labs/vm-support/diagnostics/check-cp01.sh), de la [fiche CP01](labs/vm-support/checkpoints/CP01.md) et d'un [test hors VM](labs/vm-support/validation/test-check-cp01.py) : état client/services/socket/API, inventaire conteneurs, ports et inspection ciblée (option). Lecture seule, moteur système local actif seulement, aucune élévation implicite. Syntaxe Bash OK ; branche client absent exécutée dans l'environnement de travail ; 8 cas simulés OK (aide, argument invalide, service inactif, échec API, nominal, conteneur arrêté attendu, cible absente et socket absent). Aucun Docker réel disponible dans cet environnement ni exécution sur A/B ; outil candidat, test nominal sur VM à effectuer séparément à la prochaine occasion, sans rejouer les TP D03. Aucun incident réel signalé, aucune réparation ou restauration automatisée ajoutée ; fiche d'intervention manuelle ciblée. CP00 et B inchangés.
