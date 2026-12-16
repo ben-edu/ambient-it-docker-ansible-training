@@ -4,7 +4,7 @@
 
 ## Référence concrète à relire avant conception
 
-- [Cours Docker 04](https://staging.soria-academie.fr/cours/conteneurs-docker/03-images/) : modèle apprenant publié et contrôlé sur staging (PR #98, Jenkins dev #407).
+- [Cours Docker 04](https://staging.soria-academie.fr/cours/conteneurs-docker/03-images/) : modèle apprenant publié et contrôlé sur staging (PR #98, Jenkins dev #407) ; rendu conforme au modèle Google confirmé par le formateur le 16/12/2026.
 - Source intégrée exacte : [composants et données du D04](https://github.com/ben-edu/soria-academie-web/tree/68c1f80953e893a4a8bb68366cc67dc2fe34a0c0/learning-templates/docker04). L'export reçu (50 entrées ZIP, SHA256 `3df9fb05829dfc04f5fae8b960db4b179bbf9b813f9aa2160f37540d65f79a24`) demeure la référence d'origine ; le code intégré en est la version exploitable dans Astro.
 - Les composants de prévisualisation qui imitent l'en-tête ou le pied de page ne sont pas importés. Le cadre hôte, la navigation et la progression globale SORIA sont conservés.
 - Se reporter à [PROJECT_RULES](../../PROJECT_RULES.md), [architecture](LEARNING_ARCHITECTURE_REDESIGN.md) et [matrice](SUPPORT_PARTICIPANT.md). Les contenus, la sécurité, les IDs, les liens de simulateurs, les preuves réelles, les tests et la publication restent régis par ces autorités.
