@@ -108,7 +108,7 @@ Après CP11 : corriger et retester écarts, vérifier kit support séparément, 
 | R05, R06 | Ouverts, avant CP06/CP07 respectivement. |
 | R07, R09 | Ouverts, avant CP10/CP11 respectivement. |
 | T01 | Diagnostic A/B rapporté, préparation A avec réserves de preuve (voir kit). |
-| T02 | CP02 ouvert ; révisions web antérieures non validées pédagogiquement, aperçu V3 non validé, Design Kit Google livré puis refonte directe transitoire. Export Google reçu et fond/forme approuvés par le formateur (PED-010) : nouveau gabarit apprenant, intégration D04 498a82f2 (PR #98, non déployée). Contrôles techniques et preuve VM distincts ; T02 et recette réelle restent ouverts, conducteur V1 privé non révisé. |
+| T02 | CP02 ouvert ; révisions web antérieures non validées pédagogiquement, aperçu V3 non validé, Design Kit Google livré puis refonte directe transitoire. Export Google reçu et fond/forme approuvés par le formateur (PED-010) : nouveau gabarit apprenant, intégration D04 93daefb6 (PR #98, non déployée). Contrôles techniques et preuve VM distincts ; T02 et recette réelle restent ouverts, conducteur V1 privé non révisé. |
 | T03–T07 | Contrôles à effectuer aux CP concernés, pas de FAIL/PASS anticipé. |
 | T08 | À vérifier en continu, simplification sans affaiblissement des protections ni preuves. |
 
