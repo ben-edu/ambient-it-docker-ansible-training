@@ -4,13 +4,13 @@
 
 ## Point de reprise immédiat
 
-**CP02 / D04 — le formateur relit la page Images révisée sur [staging](https://staging.soria-academie.fr/cours/conteneurs-docker/03-images/) et transmet son retour pédagogique avant toute autre modification.** La révision du conducteur est expressément reportée ; ne pas anticiper D05.
+**CP02 / D04 — le formateur relit la seconde version (atelier guidé) de la page Images sur [staging](https://staging.soria-academie.fr/cours/conteneurs-docker/03-images/) et transmet son retour pédagogique avant toute autre modification.** La révision du conducteur est expressément reportée ; ne pas anticiper D05.
 
 ## État courant
 
 | Élément | État vérifié / limite |
 |---|---|
-| Dernière tâche | Révision web D04 demandée : quatre schémas ciblés, concepts avant manipulations, transitions, résultats, correction JSON/typographie. MDX final `4cb880269e45ea77624fb80094a802cbdfd66648`, blob `490bdb5b4897590b3989555e557e4ccafeeeb812` (révision initiale `c1709a8724d98e7f292b9ee7deaf0addf1710e63`, retouche des littéraux et contrôle navigateur ensuite) ; 20 blocs TP identiques, trois liens modèle/retours préservés. Dernière tête dev `4cb880269e45ea77624fb80094a802cbdfd66648` ; Jenkins #404 success ; Actions 49762691763, 49762691791, 49762691781 success (QA des figures, 6 largeurs, littéraux, 20 blocs et trois retours du simulateur) ; deploy-version.txt observé commit exact branche dev ; page réelle vérifiée (4 figures, JSON {}, syntaxe Dockerfile, 20 blocs, 3 liens, pas de débordement à 1363 px). |
+| Dernière tâche | Première révision D04 rejetée : trop de théorie initiale, exploitation insuffisante de la largeur. Refonte web PED-006 autorisée : atelier guidé, colonnes adjacentes, schémas au moment du geste, détails repliables et largeur ciblée ; 20 blocs TP identiques dans leur ordre, 3 liens et retours intacts. Dev `1f9d30541cf28c265296966bd62106eb03dabbfd`, MDX `1f85191c3a2c1aca4983f87cba7bc1a4329def34`. Jenkins #405 success ; Actions 49814381660, 49814381640, 49814381631 success ; 6 largeurs, régression des colonnes et syntaxe exacte des 20 blocs, 3 retours du modèle ; deploy-version.txt commit exact sur dev ; navigateur réel 1363 px, corps 1292 px, colonnes 434/842 px, 4 figures sans débordement, 13 détails, 20 blocs et 3 liens observés, contrôle visuel des 4 figures. |
 | Cours Docker/Ansible web | Huit leçons de chaque parcours conçues en staging ; A08 relecture distincte non confirmée. Recette réelle complète non réalisée. |
 | CP00 / CP01 | A préparée pour recette (réserve preuve exhaustive, base clonable non validée). D02 V1 / D03 V2 cours, TP et conducteur OK rapportés ; sorties et temps détaillés non reçus. D03 V1 rejeté. |
 | CP02 / D04 | Ouvert, aucune preuve d'exécution réelle ni durée mesurée. Conducteur privé `Script_Formateur_Docker_04_Images_V1.html` (65 min indicatives, 8 séquences, 52 lignes) préparé sur source antérieure `167ffaca`, non aligné sur la correction web nouvelle ; ne pas le modifier avant instruction. |
