@@ -4,13 +4,13 @@
 
 ## Point de reprise immédiat
 
-**CP02 / D04 — le formateur relit la seconde version (atelier guidé) de la page Images sur [staging](https://staging.soria-academie.fr/cours/conteneurs-docker/03-images/) et transmet son retour pédagogique avant toute autre modification.** La révision du conducteur est expressément reportée ; ne pas anticiper D05.
+**CP02 / D04 — le formateur relit l’aperçu HTML privé `Docker_04_Images_Atelier_01-03_V3.html` et transmet son retour avant toute intégration web.** La révision du conducteur est expressément reportée ; ne pas anticiper D05.
 
 ## État courant
 
 | Élément | État vérifié / limite |
 |---|---|
-| Dernière tâche | Première révision D04 rejetée : trop de théorie initiale, exploitation insuffisante de la largeur. Refonte web PED-006 autorisée : atelier guidé, colonnes adjacentes, schémas au moment du geste, détails repliables et largeur ciblée ; 20 blocs TP identiques dans leur ordre, 3 liens et retours intacts. Dev `1f9d30541cf28c265296966bd62106eb03dabbfd`, MDX `1f85191c3a2c1aca4983f87cba7bc1a4329def34`. Jenkins #405 success ; Actions 49814381660, 49814381640, 49814381631 success ; 6 largeurs, régression des colonnes et syntaxe exacte des 20 blocs, 3 retours du modèle ; deploy-version.txt commit exact sur dev ; navigateur réel 1363 px, corps 1292 px, colonnes 434/842 px, 4 figures sans débordement, 13 détails, 20 blocs et 3 liens observés, contrôle visuel des 4 figures. |
+| Dernière tâche | Le formateur apprécie la présentation de l’atelier guidé PED-006 mais juge la progression insuffisante. Aperçu HTML privé §§01–03 livré sur demande : analogie cuisine, création Nano explicite, rôle du script, build/test/cache séparés, .dockerignore reporté, besoin de distribution et cycle vérifié décrit. QA statique : 35 blocs, six figures, six détails, syntaxe JS, deux liens modèle, ordre et littéraux critiques contrôlés ; navigateur local indisponible, TP non rejoué. Validation pédagogique attendue. Staging reste au dev `1f9d30541cf28c265296966bd62106eb03dabbfd` (Jenkins #405 ; preuves au journal). Section 04, conducteur, VM et production inchangés. |
 | Cours Docker/Ansible web | Huit leçons de chaque parcours conçues en staging ; A08 relecture distincte non confirmée. Recette réelle complète non réalisée. |
 | CP00 / CP01 | A préparée pour recette (réserve preuve exhaustive, base clonable non validée). D02 V1 / D03 V2 cours, TP et conducteur OK rapportés ; sorties et temps détaillés non reçus. D03 V1 rejeté. |
 | CP02 / D04 | Ouvert, aucune preuve d'exécution réelle ni durée mesurée. Conducteur privé `Script_Formateur_Docker_04_Images_V1.html` (65 min indicatives, 8 séquences, 52 lignes) préparé sur source antérieure `167ffaca`, non aligné sur la correction web nouvelle ; ne pas le modifier avant instruction. |
