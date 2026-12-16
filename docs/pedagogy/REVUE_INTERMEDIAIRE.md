@@ -1,7 +1,7 @@
 # Revue intermédiaire — Docker & Ansible Ambient IT
-15/12/2026 — audit documentaire et statique, avant recette réelle. Autorité [PROJECT_RULES](../../PROJECT_RULES.md), [VM_SUPPORT](../architecture/VM_SUPPORT.md). Cette revue n'est ni une recette, ni un conducteur oral, ni une promotion SORIA.
+15/12/2026 — audit documentaire et statique du 15/12, avant recette réelle ; sections 1–2 photographie historique. Sections 3–5 critères de travail, suivi actif ci-dessous. Autorité [PROJECT_RULES](../../PROJECT_RULES.md), [VM_SUPPORT](../architecture/VM_SUPPORT.md). Cette revue n'est ni une recette, ni un conducteur oral, ni une promotion SORIA.
 
-## 1. Sources exactes et état
+## 1. Sources exactes et état lors de l'audit (historique)
 - Annexe originale « Formation Docker & Ansible : Container DevOps », mise à jour 11/11/2026, 6 pages, relue intégralement depuis le fichier privé Annexe-1-Fiche-descriptive-docker (5).pdf. Le présent document synthétise sans republier l'annexe. [CATALOGUE](../requirements/CATALOGUE.md) est une synthèse, pas un substitut à l'original. Les thèmes détaillés absents de la synthèse ont été pris en compte.
 - SORIA dev 3f6d5a6389f86389df0edfb6469cd80ec0ef6b17, Jenkins #399 success ; Actions 49553646791/49553646812/49553646864 success. Main SORIA 8488dd703dad1b1055c9ea0fb24c3a8fa00008a9 gelé. Les 16 sources MDX et Introduction IaC V3 ont été rouvertes sur dev ; contrôle des sections, métadonnées, commandes et dépendances, 268 blocs de code encodés JSON décodés (hors autres blocs littéraux), 25 liens vers simulateurs dont lien Kubernetes facultatif. Vérification des neuf sources épinglées du lab SSH au commit 46b4d7f59b5e4f83aaeb162676e48732dbabf48f : les fichiers existent dans le dépôt. Le navigateur/CI a déjà ses preuves au SHA ; pas de nouvelle inspection visuelle directe ni test VM, pas de test de syntaxe Ansible, pas de validation des temps.
 - [Journal mono-VM](../architecture/MONO_VM_VALIDATION.md) et [HANDOFF](../../HANDOFF.md) : preuves antérieures partielles SSH/inventaires/facts/file/HAProxy et NFS ; ne pas assimiler à un parcours intégral à froid. VM actuellement disponible non diagnostiquée.
@@ -28,8 +28,8 @@
 
 Introduction IaC V3 : src/components/iac/introduction-v3.html, 25 min indicatives. Total web estimé 1090 min = 560 Docker + 505 Ansible + 25 introduction. Ce total n'est pas le temps de classe et ne valide pas 40/60.
 
-## 2. Couverture de l'annexe (conception uniquement)
-Statuts : COUVERT = support identifié, non une preuve d'exécution ; À COMPLÉTER = notion ou manipulation à rendre explicite ; À VALIDER = preuve pratique nécessaire. Les propositions de correction ne sont pas encore appliquées au site. La sélection détaillée provisoire par leçon est préparée avant son TP dans la V1 privée, puis révisée et consolidée après preuves.
+## 2. Couverture de l'annexe lors de l'audit (historique)
+Statuts : COUVERT = support identifié, non une preuve d'exécution ; À COMPLÉTER = notion ou manipulation à rendre explicite ; À VALIDER = preuve pratique nécessaire. À la date de l'audit, les propositions n'étaient pas encore appliquées au site : voir suivi actif ci-dessous. La sélection détaillée provisoire par leçon est préparée avant son TP dans la V1 privée, puis révisée et consolidée après preuves.
 
 | Exigence de l'annexe | Source et repère | Couverture / suite |
 |---|---|---|
@@ -51,7 +51,7 @@ Statuts : COUVERT = support identifié, non une preuve d'exécution ; À COMPLÉ
 | QCM final, support numérique, 21 h, 60% pratique/40% théorie | Site, ROADMAP, contrat oral | Support conçu ; QCM final et minutage à finaliser après preuves. Pré-positionnement/compte GitHub/accès réseau à vérifier selon organisation habituelle du centre, pas de nouvelle formalité imposée. |
 
 ## 3. Corrections et points de vigilance à traiter avant le checkpoint concerné
-Les R01–R09 sont issus de la comparaison avec l'annexe et/ou d'une condition indispensable au TP. Les T01–T08 sont des risques ou contrôles de recette, pas des échecs constatés en VM. Ne pas attendre la fin de la recette pour corriger un défaut rencontré ; aucun changement SORIA dans cette revue. Réviser chaque page concernée avant son passage manuel, avec contrôle de publication et non-régression. Maintenir les compléments web.
+Les R01–R09 sont issus de la comparaison avec l'annexe et/ou d'une condition indispensable au TP. Les T01–T08 sont des risques ou contrôles de recette, pas des échecs constatés en VM. Ne pas attendre la fin de la recette pour corriger un défaut rencontré ; aucun changement SORIA pendant l'audit initial. Réviser chaque page concernée avant son passage manuel, avec contrôle de publication et non-régression. Maintenir les compléments web.
 
 | ID / échéance | Constat / action |
 |---|---|
@@ -96,28 +96,22 @@ Voir [VM Support](../architecture/VM_SUPPORT.md). Ces critères sont attendus, n
 | CP10 | A07 | Secret fictif admin proxy chiffré, accès correct/incorrect, fichier mot de passe privé, no_log sans fuite ; recovery.yml deux chemins, rescued=1 puis rescued=0 attendu, aucun service modifié. Préserver secrets locaux hors preuves et ne pas propager umask restrictive à CP11. |
 | CP11 | A08 | Docker API locale, collection/dépendances vérifiées, image créée par module et pull, bridge/3 conteneurs dédiés, HTTP A/B 28084, rejeu IDs/changed, arrêt/reprise et suppression/recréation A avec DNS dynamique, HTTP après récupération, nettoyage 4 objets seuls et images utiles conservées ; préserver cibles SSH/CloudShop/autres TP. |
 
-Après CP11 : corriger et retester les écarts, vérifier le kit support (CHECK/REPAIR/RESTORE) séparément, sauvegarder preuves, retour CP00 avec kit validé, contrôle clone selon Pascal. Puis consolider couverture/temps/QCM et conducteur privé final ; V1 testées pendant recette. Les outils VM Support restent exclusifs au formateur ; aucun script opérationnel créé à ce stade.
+Après CP11 : corriger et retester écarts, vérifier kit support séparément, sauvegarder preuves, retour CP00 avec kit validé, contrôle clone selon Pascal. Consolider couverture/temps/QCM et conducteur privé final ; V1 testées pendant recette.
 
-**Correctif IaC différé (15/12/2026)** : numérotation Ansible (1/8)–(8/8), regroupement des parcours Ansible/Terraform et numérotation Terraform selon nombre réel, mise à jour des cinq rubriques Objectifs, Projet de validation, Notions abordées, Compétences, Cours. Critères et périmètre dans [IAC_ROADMAP.md](IAC_ROADMAP.md). À traiter sur instruction, avant finalisation du conducteur, sans bloquer CP00 ; aucune modification site maintenant.
+## Suivi actif au 16/12/2026
 
-## Suivi des corrections et de la recette
-15/12/2026 — CP00 A (recette principale) : le formateur rapporte CHECK terminé, HTTPS 200 Docker/PyPI/Galaxy, 301 raw GitHub, 401 registry attendu. Contrôle complémentaire : /var/lib/docker, /var/lib/containerd et /etc/docker absents ; docker et containerd inactive, ssh active. Le retour ne contient pas de chemin de command -v ni le relevé complet des paquets après purge ; absence de données et inactivité des services constatées, absence des binaires/paquets à confirmer au début de D02, sans nouveau cycle de préparation. Base fonctionnelle admise pour commencer CP01 sous cette réserve ; ni OS neuf ni base de clonage validée. Guacamole/terminal utilisable au constat. B réserve/support inchangée. PREP 6d309fe2 : résultat de nettoyage observé, sortie APT complète et branches alternatives non fournies. R01/R02 intégrés SORIA dev b3192e518d775cc739ce9dda3cec9cad5cc244f6 : D01 §05 atouts/limites, usages, Docker/Podman/LXC/containerd ; D02 §03 docker --help et docker run --help, options -d/--name/-p. Deux MDX seulement, relecture exacte et diff vérifiés, CI/Jenkins/staging à confirmer. Prochaine action : D01 lecture et D02 installation officielle Ubuntu, contrôler absence du client/paquets au début, puis relever versions et hello-world ; avancer manipulation par manipulation. R03–R09 restent ouverts ; aucun PASS CP01.
+| Correctifs | État / preuve |
+|---|---|
+| R01, R02 | Intégrés SORIA dev b3192e518d775cc739ce9dda3cec9cad5cc244f6 ; Jenkins et deux Actions success, relecture exacte/diff vérifiés. D02 réussite rapportée, pas de sortie/timing complet. |
+| R03, R08 | Ouverts, avant CP03. |
+| R04 | Ouvert, avant CP04. |
+| R05, R06 | Ouverts, avant CP06/CP07 respectivement. |
+| R07, R09 | Ouverts, avant CP10/CP11 respectivement. |
+| T01 | Diagnostic A/B rapporté, préparation A avec réserves de preuve (voir kit). |
+| T02 | CP02 ouvert ; aucun test D04 rapporté. |
+| T03–T07 | Contrôles à effectuer aux CP concernés, pas de FAIL/PASS anticipé. |
+| T08 | À vérifier en continu, simplification sans affaiblissement des protections ni preuves. |
 
-## Décision de conduite en parallèle
-Le 15/12/2026, le formateur autorise la V1 privée HTML de chaque leçon avant et pendant son TP, selon SCRIPT_FORMATEUR_RULES, puis correction après preuves. D02 V1 livrée dans le chat, 65 min indicatives, matrice et journal ; aucun TP ni temps réel revendiqués. CI de R01/R02 sur b3192e51 : Jenkins et les deux Actions associés en succès. Le QCM final et la consolidation globale restent post-recette.
+L'état courant et la prochaine action sont dans [HANDOFF](../../HANDOFF.md). Les observations et preuves datées sont dans le [journal](../governance/RECETTE_LOG.md). Couverture majoritaire, recette réelle et conformité finale ouvertes. Correctif IaC différé selon [IAC_ROADMAP](IAC_ROADMAP.md), sans bloquer la recette et sur instruction. Maintenir main SORIA gelé.
 
-## 6. Conclusion et prochaine action
-Architecture pédagogique à conserver. Couverture majoritaire, compléments R01–R09 requis avant étapes concernées ; validation réelle ouverte. Revue documentaire terminée, pas de PASS global ni de conformité finale. Prochaine action sur instruction : diagnostic de la VM actuelle en lecture seule et définition CP00 ; préparer les premières corrections R01/R02 avant CP01. Les corrections suivantes s'intègrent à la recette dans l'ordre des checkpoints. Ne pas toucher SORIA main, Terraform ou VM sans étape autorisée.
-
-## Retour D02 et entrée D03
-15/12/2026 — le formateur déclare avoir testé toutes les manipulations D02 avec succès et demande D03. Validation fonctionnelle rapportée par le formateur ; sorties détaillées, versions, durées et journal non transmis, aucune mesure inventée. D03 « Le conteneur, par la preuve » : conducteur privé HTML V1 livré dans la conversation, 8 séquences, matrice 26 lignes, budget indicatif 20 min (7 théorie, 11 pratique, 2 marge), journal vierge et export texte testé sur Chromium, contrôle largeur 320/390/820/1024/1440. Source SORIA dev 167ffaca, MDX docker-02-le-conteneur.mdx blob be57b3b4ff57d7cdc642ad71eb665acb98c57f89 ; liens et phases des modèles relus dans les sources, staging actuel non attesté. Aucun TP D03 exécuté ni PASS. Prochaine action : formateur relit V1 et exécute S01–S08 sur VM A, consigne résultats et temps avant D04. B intacte ; aucun changement SORIA ; anomalie browser QA Linux reste ouverte.
-
-
-## D03 — retour sur le conducteur
-15/12/2026 — le formateur rejette explicitement D03 V1 (structure du conducteur non conforme à ses attentes) et demande une refonte V2, fondée d'abord sur les autorités Git et sur le D02 V1 HTML qu'il a approuvé. Le fichier privé D02 de la Library a été relu (contenu HTML, mise en page, conducteur, matrice et journal) ; la V2 de D03 reprend ce gabarit : en-tête, sommaire latéral, préparation et budget, déroulé oral APP / À DIRE / VM / VÉRIFIER / PASSER / REPORTER / TRANSITION, commandes copiables, matrice exhaustive et journal regroupé en fin de document avec relevés par séquence. 7 séquences, 35 lignes, budget indicatif 20 min (6 théorie/démo, 12 pratique/vérif., 2 marge), explicitement serré et à mesurer. Source dev 167ffaca, blob D03 be57b3b4ff57d7cdc642ad71eb665acb98c57f89 ; liens/retours et phases contrôlés dans les sources, staging non attesté. Contrôle HTML Chromium set_content (largeurs 320/390/820/850/1024/1280/1440, détails ouverts et fermés, navigation interne, copie, totaux partiels, export avec données fictives, remise à vide ; pas d'erreur JS observée). Fichier privé Script_Formateur_Docker_03_Conteneur_V2.html livré dans la conversation, non publié dans Git. V1 écartée, V2 à relire/valider par le formateur avant recette D03 sur A ; aucun test Docker D03 ni changement SORIA. D04 non commencée.
-
-## Retour CP01 — 16/12/2026
-Le formateur déclare D03 (Docker 3/8) et son conducteur privé V2 testés OK. Validation fonctionnelle rapportée ; ni sorties détaillées, ni timings, ni journal reçus. Ne pas rejouer D03. CHECK CP01 indépendant du TP, candidat testé hors VM, à valider sur une VM autorisée ; voir [fiche CP01](../../labs/vm-support/checkpoints/CP01.md) et [HANDOFF](../../HANDOFF.md). Prochain lot CP02 D04 sur instruction ; les exigences et critères de preuve restent inchangés.
-
-## CP02 — conducteur D04 V1 livré
-16/12/2026 — le formateur demande D04. Conducteur privé « Script_Formateur_Docker_04_Images_V1.html » livré et conservé dans la Library, hors dépôt public. Gabarit D02 V1 relu et ergonomie D03 V2 conservée ; source SORIA dev 167ffaca50b9633ba08253ab39825cb1f20f79a0, MDX docker-03-images.mdx blob 42621287b66129943c6d35256aeb0505fbf993ff. 8 séquences, 52 lignes de sélection, 13 critères, budget indicatif 65 min (21 théorie/démo, 38 pratique/vérif., 6 attente/marge) ; journal vierge, export texte par séquence, 19/20 blocs MDX reproduits à l'identique, variante registre distant authentifié explicitement sautée ; ajout de contrôles PREP/SUPPORT distingués du MDX. Vues build/registry/multi et retours vérifiés dans la source et les tests existants ; staging actuel non attesté. Structure HTML/ancres/blocs/état vierge vérifiés localement ; syntaxe JS et copie, sommes, export testés avec DOM simulé ; Chromium local indisponible (binaire absent), pas de rendu/QA navigateur actuel. Aucun TP D04 n'a été exécuté, aucun PASS CP02, aucun changement SORIA/modèle/VM. Prochaine action : formateur relit V1 et teste D04 sur A, relève preuves/temps/incidents et corrections ; maintenir B intacte, puis décider D05 après retour. CHECK CP01 reste candidat non validé sur A, distinct du TP.
+[Version complète précédente](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/docs/pedagogy/REVUE_INTERMEDIAIRE.md) : audit et retours historiques, points de reprise périmés non prescriptifs.
