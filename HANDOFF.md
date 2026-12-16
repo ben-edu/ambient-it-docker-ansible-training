@@ -4,13 +4,13 @@
 
 ## Point de reprise immédiat
 
-**CP02 / D04 — le formateur relit l’aperçu HTML privé `Docker_04_Images_Atelier_01-03_V3.html` et transmet son retour avant toute intégration web.** La révision du conducteur est expressément reportée ; ne pas anticiper D05.
+**CP02 / D04 — préparer le dossier de référence ciblé et le prompt de conception Google AI Studio, pour revue formateur avant génération externe.** La révision du conducteur est expressément reportée ; ne pas anticiper D05.
 
 ## État courant
 
 | Élément | État vérifié / limite |
 |---|---|
-| Dernière tâche | Le formateur apprécie la présentation de l’atelier guidé PED-006 mais juge la progression insuffisante. Aperçu HTML privé §§01–03 livré sur demande : analogie cuisine, création Nano explicite, rôle du script, build/test/cache séparés, .dockerignore reporté, besoin de distribution et cycle vérifié décrit. QA statique : 35 blocs, six figures, six détails, syntaxe JS, deux liens modèle, ordre et littéraux critiques contrôlés ; navigateur local indisponible, TP non rejoué. Validation pédagogique attendue. Staging reste au dev `1f9d30541cf28c265296966bd62106eb03dabbfd` (Jenkins #405 ; preuves au journal). Section 04, conducteur, VM et production inchangés. |
+| Dernière tâche | Retour sur V3 : le besoin d’image propre doit précéder la méthode de construction ; analogie limitée au contexte. Formateur souhaite confier la conception à Google AI Studio, transmettre un ZIP pour intégration ultérieure. Documentation officielle analysée : import GitHub, édition/annotation preview, génération d’assets, export ZIP ; proposition d’un atelier isolé avec sources/captures/règles et contrat de sortie portable. Aucun envoi, aucun ZIP externe créé, aucun code web modifié. Staging reste au dev `1f9d30541cf28c265296966bd62106eb03dabbfd` (Jenkins #405 au lot antérieur). V3 non validé, conducteur, VM et production inchangés. |
 | Cours Docker/Ansible web | Huit leçons de chaque parcours conçues en staging ; A08 relecture distincte non confirmée. Recette réelle complète non réalisée. |
 | CP00 / CP01 | A préparée pour recette (réserve preuve exhaustive, base clonable non validée). D02 V1 / D03 V2 cours, TP et conducteur OK rapportés ; sorties et temps détaillés non reçus. D03 V1 rejeté. |
 | CP02 / D04 | Ouvert, aucune preuve d'exécution réelle ni durée mesurée. Conducteur privé `Script_Formateur_Docker_04_Images_V1.html` (65 min indicatives, 8 séquences, 52 lignes) préparé sur source antérieure `167ffaca`, non aligné sur la correction web nouvelle ; ne pas le modifier avant instruction. |

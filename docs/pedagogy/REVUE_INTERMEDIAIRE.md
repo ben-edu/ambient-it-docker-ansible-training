@@ -108,7 +108,7 @@ Après CP11 : corriger et retester écarts, vérifier kit support séparément, 
 | R05, R06 | Ouverts, avant CP06/CP07 respectivement. |
 | R07, R09 | Ouverts, avant CP10/CP11 respectivement. |
 | T01 | Diagnostic A/B rapporté, préparation A avec réserves de preuve (voir kit). |
-| T02 | CP02 ouvert ; première révision D04 rejetée par le formateur (préambules et largeur). Seconde version web : présentation appréciée, progression non validée. Aperçu privé V3 §§01–03 livré, à relire avant intégration ; T02 et test VM restent ouverts. Conducteur V1 privé non révisé à la demande du formateur. |
+| T02 | CP02 ouvert ; première révision D04 rejetée par le formateur (préambules et largeur). Seconde version web : présentation appréciée, progression non validée. Aperçu privé V3 §§01–03 non validé ; le formateur demande une introduction par le besoin d’image propre puis la méthode, et une nouvelle proposition via Google AI Studio (PED-007). T02 et test VM restent ouverts. Conducteur V1 privé non révisé à la demande du formateur. |
 | T03–T07 | Contrôles à effectuer aux CP concernés, pas de FAIL/PASS anticipé. |
 | T08 | À vérifier en continu, simplification sans affaiblissement des protections ni preuves. |
 
