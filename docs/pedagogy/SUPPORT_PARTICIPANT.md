@@ -13,7 +13,7 @@ Complément transversal autorisé : leçon Linux [Namespaces et cgroups](https:/
 | 1 Introduction | Aucun, schémas fixes | — |
 | 2 Installation | architecture | #apres-simulation |
 | 3 Conteneur | architecture noyau ; layers | #apres-modele-01 ; #apres-couches |
-| 4 Images | build ; registry ; multi (inchangés) ; atelier guidé PED-006, 4 schémas ciblés au moment du geste ou de la synthèse : contexte, cache, distribution et comparaison multi-stage ; interprétation latérale et détails repliables | #apres-construction ; #apres-registre ; #apres-multi |
+| 4 Images | build ; registry ; multi (inchangés) ; staging actuel : atelier guidé avec 4 schémas ; nouvelle proposition PED-008 libre de forme, contenu et liens maintenus, Design Kit privé livré, intégration non engagée | #apres-construction ; #apres-registre ; #apres-multi |
 | 5 Stockage | layers ; volume ; bind ; nfs | #apres-layer ; #apres-volume ; #apres-bind ; #apres-nfs |
 | 6 Réseaux | drivers ; dns ; architecture HTTP ; haproxy | #apres-drivers ; #apres-dns ; #apres-ports ; #apres-haproxy |
 | 7 Compose | haproxy ; compose ; compose-data | #apres-compose-rappel ; #apres-compose-projet ; #apres-compose-data |

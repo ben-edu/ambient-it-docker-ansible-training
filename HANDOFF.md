@@ -4,13 +4,13 @@
 
 ## Point de reprise immédiat
 
-**CP02 / D04 — préparer le dossier de référence ciblé et le prompt de conception Google AI Studio, pour revue formateur avant génération externe.** La révision du conducteur est expressément reportée ; ne pas anticiper D05.
+**CP02 / D04 — le formateur utilise le Design Kit privé dans Google AI Studio puis transmet le ZIP de la proposition pour relecture et intégration contrôlée.** La révision du conducteur est expressément reportée ; ne pas anticiper D05.
 
 ## État courant
 
 | Élément | État vérifié / limite |
 |---|---|
-| Dernière tâche | Retour sur V3 : le besoin d’image propre doit précéder la méthode de construction ; analogie limitée au contexte. Formateur souhaite confier la conception à Google AI Studio, transmettre un ZIP pour intégration ultérieure. Documentation officielle analysée : import GitHub, édition/annotation preview, génération d’assets, export ZIP ; proposition d’un atelier isolé avec sources/captures/règles et contrat de sortie portable. Aucun envoi, aucun ZIP externe créé, aucun code web modifié. Staging reste au dev `1f9d30541cf28c265296966bd62106eb03dabbfd` (Jenkins #405 au lot antérieur). V3 non validé, conducteur, VM et production inchangés. |
+| Dernière tâche | PED-008 : liberté créative D04, seules identité SORIA et cohérence cadre hôte requises pour le visuel ; exigences de fond et sécurité maintenues. Kit privé `SORIA_Docker04_Design_Kit.zip` livré : 24 fichiers, 9 sources Git exactes, 5 captures staging contemporaines D04/simulateur, 20 blocs source décodés et vérifiés, prompt et dossier texte consolidé également livrés. ZIP intègre, captures JPEG valides, aucune donnée privée ni conducteur. Pas de compte Google utilisé, aucun import/génération effectué. Dev SORIA `1f9d30541cf28c265296966bd62106eb03dabbfd` inchangé, page et modèle vus ; V3 non validé, CP02 ouvert. |
 | Cours Docker/Ansible web | Huit leçons de chaque parcours conçues en staging ; A08 relecture distincte non confirmée. Recette réelle complète non réalisée. |
 | CP00 / CP01 | A préparée pour recette (réserve preuve exhaustive, base clonable non validée). D02 V1 / D03 V2 cours, TP et conducteur OK rapportés ; sorties et temps détaillés non reçus. D03 V1 rejeté. |
 | CP02 / D04 | Ouvert, aucune preuve d'exécution réelle ni durée mesurée. Conducteur privé `Script_Formateur_Docker_04_Images_V1.html` (65 min indicatives, 8 séquences, 52 lignes) préparé sur source antérieure `167ffaca`, non aligné sur la correction web nouvelle ; ne pas le modifier avant instruction. |
