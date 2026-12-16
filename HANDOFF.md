@@ -4,13 +4,13 @@
 
 ## Point de reprise immédiat
 
-**CP02 / D04 — le formateur utilise le Design Kit privé dans Google AI Studio puis transmet le ZIP de la proposition pour relecture et intégration contrôlée.** La révision du conducteur est expressément reportée ; ne pas anticiper D05.
+**CP02 / D04 — terminer les CI de la PR #98, intégrer sur dev, vérifier le SHA et le D04 sur staging, puis recueillir le retour du formateur avant la recette réelle.** Le modèle apprenant Google est désormais le gabarit de référence ; ne pas anticiper la refonte des anciennes leçons ni le conducteur.
 
 ## État courant
 
 | Élément | État vérifié / limite |
 |---|---|
-| Dernière tâche | PED-008 : liberté créative D04, seules identité SORIA et cohérence cadre hôte requises pour le visuel ; exigences de fond et sécurité maintenues. Kit privé `SORIA_Docker04_Design_Kit.zip` livré : 24 fichiers, 9 sources Git exactes, 5 captures staging contemporaines D04/simulateur, 20 blocs source décodés et vérifiés, prompt et dossier texte consolidé également livrés. ZIP intègre, captures JPEG valides, aucune donnée privée ni conducteur. Pas de compte Google utilisé, aucun import/génération effectué. Dev SORIA `1f9d30541cf28c265296966bd62106eb03dabbfd` inchangé, page et modèle vus ; V3 non validé, CP02 ouvert. |
+| Dernière tâche | PED-010 : export Google AI Studio reçu, fond et forme approuvés ; intégration D04 498a82f2688f0ed2db344e97a46b77e5d02e1274 (sources et littéraux du ZIP, HTML statique/hydratation React isolée, rail, inspecteurs, cache, registre, comparaison saisie, quiz). PR #98 ouverte : contrôle du build et publication statique réussis après adaptation du test QCM ; navigateur a détecté un défaut d’hydratation, correction soumise à nouveau contrôle. Staging reste sur 4ad75de4. [Gabarit apprenant](docs/pedagogy/GABARIT_SUPPORT_APPRENANT.md) adopté pour les futures leçons, ancien modèle réseaux/Compose historique. Refonte des anciennes leçons différée ; CP02 ouvert. |
 | Cours Docker/Ansible web | Huit leçons de chaque parcours conçues en staging ; A08 relecture distincte non confirmée. Recette réelle complète non réalisée. |
 | CP00 / CP01 | A préparée pour recette (réserve preuve exhaustive, base clonable non validée). D02 V1 / D03 V2 cours, TP et conducteur OK rapportés ; sorties et temps détaillés non reçus. D03 V1 rejeté. |
 | CP02 / D04 | Ouvert, aucune preuve d'exécution réelle ni durée mesurée. Conducteur privé `Script_Formateur_Docker_04_Images_V1.html` (65 min indicatives, 8 séquences, 52 lignes) préparé sur source antérieure `167ffaca`, non aligné sur la correction web nouvelle ; ne pas le modifier avant instruction. |

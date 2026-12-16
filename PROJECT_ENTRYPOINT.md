@@ -10,7 +10,7 @@
 
 | Nature de la tâche | Documents spécialisés à ouvrir |
 |---|---|
-| Cours, contenu/TP, couverture catalogue | [CATALOGUE](docs/requirements/CATALOGUE.md), [architecture pédagogique](docs/pedagogy/LEARNING_ARCHITECTURE_REDESIGN.md), [matrice support apprenant](docs/pedagogy/SUPPORT_PARTICIPANT.md), [revue R/T/CP](docs/pedagogy/REVUE_INTERMEDIAIRE.md), source exacte MDX/modèle concerné |
+| Cours, contenu/TP, couverture catalogue | [CATALOGUE](docs/requirements/CATALOGUE.md), [architecture pédagogique](docs/pedagogy/LEARNING_ARCHITECTURE_REDESIGN.md), [gabarit apprenant de référence](docs/pedagogy/GABARIT_SUPPORT_APPRENANT.md), [matrice support apprenant](docs/pedagogy/SUPPORT_PARTICIPANT.md), [revue R/T/CP](docs/pedagogy/REVUE_INTERMEDIAIRE.md), source exacte MDX/modèle concerné |
 | Conducteur privé | Contrat [SCRIPT_FORMATEUR_RULES](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md), gabarit approuvé D02 V1 et source exacte de la leçon, ainsi que catalogue, matrice et revue ; lire le fichier privé lorsque accessible, ne pas prétendre l'avoir lu sinon |
 | Ansible/IaC | [IAC_ROADMAP](docs/pedagogy/IAC_ROADMAP.md), références du lot ci-dessus |
 | VM, recette, aide, clonage | [VM_SUPPORT](docs/architecture/VM_SUPPORT.md), [kit](labs/vm-support/README.md), fiche CP et critères de la [revue](docs/pedagogy/REVUE_INTERMEDIAIRE.md) ; [journal de recette](docs/governance/RECETTE_LOG.md) ; journal [mono-VM](docs/architecture/MONO_VM_VALIDATION.md) seulement si preuve historique pertinente |

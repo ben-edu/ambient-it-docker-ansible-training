@@ -1,7 +1,7 @@
 # Support participant — référentiel actif
 15/12/2026. Support apprenant = parcours web complet des Matières SORIA, autonome pour les TP. Simulateurs facultatifs. Pas de PDF apprenant obligatoire. Le kit [VM Support](../architecture/VM_SUPPORT.md) est distinct et réservé au formateur ; aucun exercice ni lien apprenant vers ses scripts. [Version intégrale antérieure (preuves, livraisons et décisions historiques, non prescriptive)](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/35f5dd9626de3eb9d56d6979d1e99f9e08fcf5b2/docs/pedagogy/SUPPORT_PARTICIPANT.md).
 
-Appliquer [PROJECT_RULES.md](../../PROJECT_RULES.md) pour la conception et [SCRIPT_FORMATEUR_RULES.md](SCRIPT_FORMATEUR_RULES.md) pour la sélection en classe. Aucun contenu web ne doit être retiré pour limiter la durée de la formation. Les durées ci-dessous sont indicatives, incluses dans les leçons, non mesurées. La V1 du script privé est construite avant chaque leçon de recette, testée pendant la manipulation puis révisée après preuves ; il doit préciser, pour chaque sous-section (y compris les détails repliables), ce qui est enseigné, résumé, sauté ou reporté, avec justification et repère de reprise.
+Appliquer [PROJECT_RULES.md](../../PROJECT_RULES.md) et le [gabarit D04 apprenant](GABARIT_SUPPORT_APPRENANT.md) pour la conception ; [SCRIPT_FORMATEUR_RULES.md](SCRIPT_FORMATEUR_RULES.md) pour la sélection en classe. Aucun contenu web ne doit être retiré pour limiter la durée de la formation. Les durées ci-dessous sont indicatives, incluses dans les leçons, non mesurées. La V1 du script privé est construite avant chaque leçon de recette, testée pendant la manipulation puis révisée après preuves ; il doit préciser, pour chaque sous-section (y compris les détails repliables), ce qui est enseigné, résumé, sauté ou reporté, avec justification et repère de reprise.
 
 ## Modèle Docker central (13 vues)
 URL : https://staging.soria-academie.fr/simulateurs/docker-installation-architecture/ ; huit leçons approuvées sur dev febf9d09, Jenkins #385. Les extensions restent en preview avant promotion explicite.
@@ -13,7 +13,7 @@ Complément transversal autorisé : leçon Linux [Namespaces et cgroups](https:/
 | 1 Introduction | Aucun, schémas fixes | — |
 | 2 Installation | architecture | #apres-simulation |
 | 3 Conteneur | architecture noyau ; layers | #apres-modele-01 ; #apres-couches |
-| 4 Images | build ; registry ; multi (inchangés) ; staging actuel : atelier guidé avec 4 schémas ; nouvelle proposition PED-008 libre de forme, contenu et liens maintenus, Design Kit privé livré, intégration non engagée | #apres-construction ; #apres-registre ; #apres-multi |
+| 4 Images | build ; registry ; multi (inchangés) ; export interactif approuvé PED-010 : référence du gabarit, inspecteurs et comparateurs dans la leçon, trois visites du modèle central conservées | #apres-construction ; #apres-registre ; #apres-multi |
 | 5 Stockage | layers ; volume ; bind ; nfs | #apres-layer ; #apres-volume ; #apres-bind ; #apres-nfs |
 | 6 Réseaux | drivers ; dns ; architecture HTTP ; haproxy | #apres-drivers ; #apres-dns ; #apres-ports ; #apres-haproxy |
 | 7 Compose | haproxy ; compose ; compose-data | #apres-compose-rappel ; #apres-compose-projet ; #apres-compose-data |
