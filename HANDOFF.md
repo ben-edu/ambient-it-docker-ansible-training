@@ -4,13 +4,13 @@
 
 ## Point de reprise immédiat
 
-**CP02 / D04 — obtenir la preuve Jenkins exacte de la PR #98 (Actions vertes), intégrer sur dev, vérifier le SHA et le D04 sur staging, puis recueillir le retour du formateur avant la recette réelle.** Le modèle apprenant Google est désormais le gabarit de référence ; ne pas anticiper la refonte des anciennes leçons ni le conducteur.
+**CP02 / D04 — recueillir le retour du formateur sur le D04 publié sur staging avant de reprendre la recette réelle sur instruction.** Le modèle apprenant Google est désormais le gabarit de référence ; ne pas anticiper la refonte des anciennes leçons ni le conducteur.
 
 ## État courant
 
 | Élément | État vérifié / limite |
 |---|---|
-| Dernière tâche | PED-010 : export Google AI Studio reçu, fond et forme approuvés ; intégration D04 93daefb697f5b7da0cebddfa14d71d40da8a7757 (sources et littéraux du ZIP, HTML statique/hydratation React isolée, rail, inspecteurs, cache, registre, comparaison saisie, quiz). PR #98 : test QCM adapté ; hydratation corrigée (React production) ; alertes CSP hôte hors ligne distinguées des erreurs React ; débordement barre mobile corrigé. Les six Actions push/PR du SHA exact sont success, y compris régression navigateur (33 blocs, interactions et copie contrôlées, six largeurs, retours des simulateurs). Jenkins PR-head reste pending sans numéro de build ; connexion Jenkins requise pour diagnostiquer. Staging confirmé sur 4ad75de4 (#406), main inchangé. [Gabarit apprenant](docs/pedagogy/GABARIT_SUPPORT_APPRENANT.md) adopté pour les futures leçons, ancien modèle réseaux/Compose historique. Refonte des anciennes leçons différée ; CP02 ouvert. |
+| Dernière tâche | PED-010 : export Google AI Studio approuvé pour le fond et la forme, PR #98 fusionnée après Jenkins #5 et six Actions réussies au SHA c844c7625c84dc18ae26a4a19f786d930a7c819c. Dev 68c1f80953e893a4a8bb68366cc67dc2fe34a0c0, Jenkins #407 success et trois Actions success ; staging exact vérifié (deploy-version.txt, 6 sections, rail sticky, 33 blocs commande/fichier, 3 simulateurs, hydratation et scénario cache fonctionnels, absence de débordement à 1363 px, rendu visuel observé). [Gabarit apprenant](docs/pedagogy/GABARIT_SUPPORT_APPRENANT.md) adopté pour les futures leçons ; cadre hôte SORIA, autres leçons et main inchangés. Attente du retour sur [D04 staging](https://staging.soria-academie.fr/cours/conteneurs-docker/03-images/) ; CP02 ouvert. |
 | Cours Docker/Ansible web | Huit leçons de chaque parcours conçues en staging ; A08 relecture distincte non confirmée. Recette réelle complète non réalisée. |
 | CP00 / CP01 | A préparée pour recette (réserve preuve exhaustive, base clonable non validée). D02 V1 / D03 V2 cours, TP et conducteur OK rapportés ; sorties et temps détaillés non reçus. D03 V1 rejeté. |
 | CP02 / D04 | Ouvert, aucune preuve d'exécution réelle ni durée mesurée. Conducteur privé `Script_Formateur_Docker_04_Images_V1.html` (65 min indicatives, 8 séquences, 52 lignes) préparé sur source antérieure `167ffaca`, non aligné sur la correction web nouvelle ; ne pas le modifier avant instruction. |
