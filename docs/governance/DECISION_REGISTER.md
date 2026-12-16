@@ -25,7 +25,9 @@ Mise à jour : 16/12/2026. Ce registre n'est pas une autorité de règles parall
 
 | PED-011 | 16/12/2026 | ACTIVE | Retour du formateur : priorité D05, D06, D07, D08 dans l'ordre ; refonte D01–D03 conservée pour après D08 ; confier D05 à Google AI Studio avec référence D04 | Complète PED-010 ; passage D05 autorisé après validation pratique D04 rapportée, sans attendre conducteur D04 (non validé). Aucune validation D05 ni production implicite, préserver R03/R08 et contrôles. | [PROJECT_RULES](../../PROJECT_RULES.md), [ROADMAP](../../ROADMAP.md), [journal](RECETTE_LOG.md) |
 
-| PED-012 | 16/12/2026 | PROPOSÉE | D04 seulement : justifier les paragraphes de prose sur largeur adaptée et clarifier Build Context (point, dossier sélectionné, fichiers hors contexte, Builder, COPY et image finale) | Le formateur demande un aperçu avant tout changement. Ne pas réactiver une justification globale, ne changer ni commandes ni autres leçons. Proposer de déplacer la simulation .dockerignore vers le passage déjà dédié au filtre ; conserver Build vs Runtime séparément au point utile. À valider avant intégration ; PED-010 reste actif. | [gabarit](../pedagogy/GABARIT_SUPPORT_APPRENANT.md), [journal](RECETTE_LOG.md) |
+| PED-012 | 16/12/2026 | REMPLACÉE | Proposition D04 : justifier la prose et remplacer le schéma Build Context, aperçu préalable | Remplacée par PED-013 : schéma initial conservé, Justify seulement au backlog final ; aucune intégration autorisée ni réalisée. | [journal](RECETTE_LOG.md) |
+
+| PED-013 | 16/12/2026 | ACTIVE | Conserver la première conception D04, annuler le changement Build Context et reporter Justify des paragraphes D04 à la toute dernière finition graphique ; reprendre D05 | Remplace PED-012, complète PED-010/PED-011 ; aucun changement D04 maintenant, aucune priorité ni norme de justification globale. Sources D05 annoncées, pas encore reçues. | [PROJECT_RULES](../../PROJECT_RULES.md), [ROADMAP](../../ROADMAP.md), [journal](RECETTE_LOG.md) |
 
 ## Mise à jour
 

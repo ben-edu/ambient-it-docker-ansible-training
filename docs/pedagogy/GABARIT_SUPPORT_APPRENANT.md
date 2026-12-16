@@ -2,6 +2,8 @@
 
 **Décision du formateur, 16/12/2026 :** l'export Google AI Studio du cours Docker (4/8) Images est approuvé comme référence visuelle **et pédagogique** pour tous les futurs supports apprenants du projet Ambient IT — Docker & Ansible. L'ancien gabarit (réseaux / Compose, paires imposées, Justify) devient historique et n'est plus la norme de conception. Cette décision ne valide pas les preuves TP et ne modifie pas le gabarit privé du conducteur. PED-011 : priorité D05→D08, puis refonte des anciennes leçons D01–D03 conservée au backlog, sur instruction, une à une ; aucune migration de masse.
 
+**PED-013 (16/12/2026) :** conserver le schéma Build Context actuel et le gabarit D04 déjà approuvé ; aucune retouche immédiate. Justify des paragraphes D04 seulement au backlog du dernier lot de finition graphique (non prioritaire), pas de nouvelle norme systématique.
+
 ## Référence concrète à relire avant conception
 
 - [Cours Docker 04](https://staging.soria-academie.fr/cours/conteneurs-docker/03-images/) : modèle apprenant publié et contrôlé sur staging (PR #98, Jenkins dev #407) ; rendu conforme au modèle Google confirmé par le formateur le 16/12/2026.
