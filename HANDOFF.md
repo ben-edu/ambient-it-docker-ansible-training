@@ -4,22 +4,22 @@
 
 ## Point de reprise immédiat
 
-**PED-016 — vérifier l'import direct du dépôt SORIA dans Google AI Studio Build depuis une branche non productive, sans push ni changement de contenu.** Contrôler branche source/cible, permissions, aperçu et possibilité de revue du diff ; si ciblage sûr indisponible, utiliser export/patch. Avant le premier push, terminer la suppression du job dédié dans Jenkins (accès direct indisponible ici), conserver le credential et vérifier le CI existant. Puis petit essai de conception autorisé sur branche temporaire, validation et PR dev/staging ; reprise CHECK VM puis D06 sur instruction.
+**PED-016/017 — faire approuver les consignes permanentes proposées et vérifier « More options » du panneau GitHub de l'import SORIA, sans push.** Confirmer branche source/cible non productive, aperçu, diff de compatibilité ; sinon export/patch. Avant le premier push, confirmer suppression du job dédié Jenkins (credential conservé), puis essai ciblé sur branche temporaire, CI et PR dev/staging. En parallèle, poursuivre kit VM Support ; leçon D06 puis D07/D08 sur instruction.
 
 ## État courant
 
 | Élément | État vérifié / limite |
 |---|---|
 | PED-014 / atelier | ZIP privé et bootstrap ; 45 blobs exacts D04/D05 ; build non exécuté (cache npm absent). Remix privé créé, consignes vérifiées ; Loading code, import/export non démontrés. |
-| PED-016 / simplification | PED-015 abandonnée sur décision formateur ; suppression des quatre fichiers candidats du dépôt technique. Job `SORIA-AI/soria-ai-design` rapporté créé, suppression Jenkins non vérifiée ; aucun worker dédié créé selon dernier état rapporté. Conserver `soria-gemini-api-key` et son dossier si nécessaire. Aucun appel API, aucun test réel d'intégration GitHub/Build. Managed Agents retirés du plan actif ; runtime IA au backlog distinct. |
-| Séquence | D05 terminé. D06 → D07 → D08 après atelier (ou repli) et recette kit, une leçon à la fois sur instruction. Conducteur D06 non créé, confirmé formateur. Refonte D01–D03 après D08 ; Justify D04 à la dernière finition, conserver schéma (PED-013). |
+| PED-016 / simplification | PED-015 abandonnée sur décision formateur ; suppression des quatre fichiers candidats du dépôt technique. Job `SORIA-AI/soria-ai-design` rapporté créé, suppression Jenkins non vérifiée ; aucun worker dédié créé selon dernier état rapporté. Conserver `soria-gemini-api-key` et son dossier si nécessaire. Aucun appel API dédié. Import direct affiché ; Gemini rapporte migration de compatibilité terminée, aperçu et diff non contrôlés ; GitHub compte visible, sync non établie, branche inconnue. Managed Agents retirés du plan actif ; runtime IA au backlog distinct. |
+| Séquence | D05 terminé. D06 → D07 → D08 après atelier (ou repli), une leçon à la fois sur instruction ; scénario D06 rapporté, source exacte non reçue. PED-017 : liberté graphique, scénario utile, résultat et objectif en fin de petite séquence ; consignes proposées, non approuvées ni enregistrées. Nouveaux conducteurs différés jusqu'à stabilisation des supports ; D06 conducteur non créé. Refonte D01–D03 après D08 ; Justify D04 à la dernière finition, conserver schéma (PED-013). |
 | D04 | Export approuvé fond/forme (PED-010), dev 68c1f809, Jenkins #407 et trois Actions success ; staging contrôlé. TP réussi rapporté le 16/12, preuves détaillées CP02/T02 et temps absents. Conducteur détenu par formateur, produit avec ChatGPT ; alignement exact non vérifié. |
 | D05 / CP03 | ZIP intégré PR #99, dev d965bf78, Jenkins #408 success, staging SHA/rendu contrôlés. R03 fichier neuf bind RW + contrôle hôte ; R08 précontrôle NFS et PREP distinct. TP et support web déclarés terminés 17/12 ; preuves détaillées CP03/R03/R08/PREP NFS et temps non transmis, pas de rejeu imposé. Conducteur Google AI Studio approuvé selon formateur ; HTML et sources récupérés en privé, alignement exact ouvert. |
 | Parcours Docker/Ansible | Huit leçons de chaque parcours conçues en staging ; A08 relecture distincte non confirmée. CP00 A préparée rapportée, base clonable non validée. D02 V1/D03 V2 cours/TP/conducteur OK rapportés sans preuves détaillées. CHECK CP01 réel ouvert ; R/T aux CP concernés. |
 
 ## Gardes / travaux distincts
 
-- Kit VM Support : candidats CHECK/REPAIR/RESTORE ; CI 17/12, 10 contrôles Bash et 42 simulations OK. PREP NFS plan/procédure manuelle, autres RESTORE manuels. Recette réelle VM et PREP à froid ouvertes ; pas de mutation avant autorisation.
+- Kit VM Support : candidats CHECK/REPAIR/RESTORE ; CI 17/12, 10 contrôles Bash et 42 simulations OK. PREP NFS plan/procédure manuelle, autres RESTORE manuels. Développement, recette réelle VM et PREP à froid à poursuivre en parallèle de la conception apprenant ; pas de mutation avant autorisation.
 - [Gabarit D04](docs/pedagogy/GABARIT_SUPPORT_APPRENANT.md), [contrat oral](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md) et critères catalogue ; préserver routes, IDs, simulateurs, preuves et séparation formateur. Dev/staging ciblés, main site gelé.
 - Préserver VM B, CloudShop, NFS, cibles historiques ; sauvegarde preuves puis retour CP00/clone. Correctif IaC avant finalisation selon [IAC_ROADMAP](docs/pedagogy/IAC_ROADMAP.md) ; Terraform/intégration et promotion distincts.
 

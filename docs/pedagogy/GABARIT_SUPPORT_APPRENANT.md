@@ -4,6 +4,8 @@
 
 **PED-013 (16/12/2026) :** conserver le schéma Build Context actuel et le gabarit D04 déjà approuvé ; aucune retouche immédiate. Justify des paragraphes D04 seulement au backlog du dernier lot de finition graphique (non prioritaire), pas de nouvelle norme systématique.
 
+**PED-017 (17/12/2026) :** D04/D05 sont des références de qualité et non des dispositions imposées. Utiliser l'approche scénarisée du candidat D06 signalé par le formateur lorsqu'elle aide à comprendre un besoin (source exacte à relire avant usage, non validée ici). Introduire les notions au moment utile et expliciter brièvement en fin de chaque petite séquence le résultat et l'objectif atteint, sans imposer de rubrique répétitive. Liberté des compositions, visualisations et interactions dans l'identité SORIA ; conserver les exigences de contenu, sécurité, accessibilité et intégration. Les exemples graphiques ci-dessous ne fixent ni le nombre ni la disposition des composants.
+
 ## Référence concrète à relire avant conception
 
 - [Cours Docker 04](https://staging.soria-academie.fr/cours/conteneurs-docker/03-images/) : modèle apprenant publié et contrôlé sur staging (PR #98, Jenkins dev #407) ; rendu conforme au modèle Google confirmé par le formateur le 16/12/2026.
