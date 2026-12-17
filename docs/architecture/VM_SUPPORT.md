@@ -29,7 +29,7 @@ labs/vm-support/
 | validation | Tests des outils, critères d'acceptation |
 | clone | Checklist CP00, préparation et validation des clones |
 
-Le [README](../../labs/vm-support/README.md) matérialise la racine ; les sous-dossiers sont créés avec leurs premiers fichiers utiles pendant la recette. Premier outil candidat CHECK : [check-cp00.sh](../../labs/vm-support/diagnostics/check-cp00.sh), source épinglée eef97bf4b1f20daa1aeaac337bcc6b13b9db7092, relecture Git effectuée, syntaxe et exécution nominales rapportées sur les deux VM le 15/12/2026 ; branches alternatives à vérifier. Pas de PASS automatique. Ne pas modifier labs/mono-vm-probe.
+Le [README](../../labs/vm-support/README.md) matérialise la racine ; les sous-dossiers sont créés avec leurs premiers fichiers utiles pendant la recette. Premier outil candidat CHECK : [check-cp00.sh](../../labs/vm-support/diagnostics/check-cp00.sh), première source épinglée eef97bf4b1f20daa1aeaac337bcc6b13b9db7092, relecture Git effectuée, syntaxe et exécution nominales rapportées sur les deux VM le 15/12/2026 ; candidat renforcé et tests hors VM du 17/12 détaillés dans le kit. Pas de PASS automatique. Ne pas modifier labs/mono-vm-probe.
 
 ## Checkpoints
 | ID | État attendu |
