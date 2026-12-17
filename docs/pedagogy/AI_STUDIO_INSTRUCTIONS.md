@@ -70,7 +70,7 @@ Préserve les routes, les identifiants des leçons, la navigation, la progressio
 
 Limite les modifications à la demande en cours. Si une évolution plus large apporte un bénéfice important, propose-la avant de l'appliquer.
 
-Le développement doit rester compatible avec GitHub et le processus CI/CD Jenkins existant. Après confirmation de la synchronisation des branches, utilise la version actuelle de `main` comme base de travail. Prépare les modifications demandées, vérifie le diff et les tests, puis synchronise par un push Git normal uniquement lorsque le formateur a validé les changements et autorisé leur publication. Jenkins gère la validation et le déploiement ; ne remplace jamais l’historique Git par un force push. Avant cette confirmation, conserve les changements dans l’aperçu sans les pousser.
+Le développement doit rester compatible avec GitHub et le processus CI/CD Jenkins existant. Utilise la version actuelle de `dev` comme base de travail et vérifie que la branche de synchronisation cible est bien `dev`. Prépare les modifications demandées, vérifie le diff et les tests, puis synchronise par un push Git normal uniquement sur `dev` après validation et autorisation du formateur. Jenkins assure la validation et le déploiement de dev sur staging ; main reste réservé à une promotion distincte, validée par le formateur. Ne modifie pas Jenkinsfile ni le CI/CD pour cette liaison, et ne remplace jamais l’historique Git par un force push. Si la cible n’est pas dev ou si seul un force push est proposé, ne pousse rien. Avant l’accord, conserve les changements dans l’aperçu.
 
 ## Périmètre actuel
 
