@@ -77,19 +77,17 @@ if command -v ss >/dev/null 2>&1; then
 else
     printf 'ss indisponible.\n'
 fi
-if command -v findmnt >/dev/null 2>&1; then
-    printf 'Montages NFS existants (lecture de la table des montages) :\n'
-    findmnt -rn -t nfs,nfs4 -o TARGET,SOURCE,FSTYPE 2>/dev/null || true
-fi
+printf 'Montages NFS existants (lecture de la table du noyau) :\n'
+awk '/ - nfs4? / { print $0 }' /proc/self/mountinfo
 
 section "MOTEUR DOCKER LOCAL — INVENTAIRE SANS MODIFICATION"
 # Ne pas interroger un socket si le daemon systeme n'est pas deja actif :
 # une requete pourrait le demarrer par activation de socket.
-if [ "$docker_active" = yes ] && [ -S /var/run/docker.sock ] && command -v docker >/dev/null 2>&1; then
-    docker_read=(env -u DOCKER_HOST -u DOCKER_CONTEXT docker --host unix:///var/run/docker.sock)
+if [ "$docker_active" = yes ] && [ -S /var/run/docker.sock ] && command -v docker >/dev/null 2>&1 && command -v timeout >/dev/null 2>&1; then
+    docker_read=(timeout -k 2s 10s env -u DOCKER_HOST -u DOCKER_CONTEXT -u DOCKER_TLS -u DOCKER_TLS_VERIFY -u DOCKER_CERT_PATH -u DOCKER_API_VERSION docker --host unix:///var/run/docker.sock)
     if [ ! -r /var/run/docker.sock ] || [ ! -w /var/run/docker.sock ]; then
         if command -v sudo >/dev/null 2>&1 && sudo -n true 2>/dev/null; then
-            docker_read=(sudo -n env -u DOCKER_HOST -u DOCKER_CONTEXT docker --host unix:///var/run/docker.sock)
+            docker_read=(timeout -k 2s 10s sudo -n env -u DOCKER_HOST -u DOCKER_CONTEXT -u DOCKER_TLS -u DOCKER_TLS_VERIFY -u DOCKER_CERT_PATH -u DOCKER_API_VERSION docker --host unix:///var/run/docker.sock)
         else
             docker_read=()
             printf 'Acces au socket non disponible sans sudo interactif : inventaire moteur reporte.\n'

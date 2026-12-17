@@ -6,7 +6,7 @@ Usage exclusif du formateur, hors TP participants. [Politique et checkpoints](..
 
 | Outil | Fonction / preuve et limite |
 |---|---|
-| [check-cp00.sh](diagnostics/check-cp00.sh) | Candidat CHECK, source épinglée eef97bf4b1f20daa1aeaac337bcc6b13b9db7092. Syntaxe et exécution nominales rapportées sur A/B ; non conformité CP00 initiale sur les deux ; branches alternatives à tester. |
+| [check-cp00.sh](diagnostics/check-cp00.sh) | Candidat CHECK, source épinglée eef97bf4b1f20daa1aeaac337bcc6b13b9db7092. Syntaxe et exécution nominales rapportées sur A/B pour la version antérieure ; non conformité CP00 initiale sur les deux. Candidat renforcé (requêtes Docker bornées et contexte local), simulations à valider séparément. |
 | [prepare-cp00.sh](prepare/prepare-cp00.sh) | Candidat PREP, commit 6d309fe2f8729bc67e2d70668e2d6ab9f5cc5b6f. Nettoyage A initial rapporté, sortie APT exhaustive et branches alternatives non fournies. Autorisation ponctuelle terminée, ne pas réexécuter maintenant ni sur B. |
 | [check-cp01.sh](diagnostics/check-cp01.sh) | Candidat CHECK D01–D03, moteur local actif, client/API, conteneurs, ports et inspection facultative. Syntaxe et 8 simulations OK hors VM ; pas de validation sur A/B. |
 | [Fiche CP01](checkpoints/CP01.md) | Symptômes, vérifications et actions manuelles ciblées. |
@@ -29,7 +29,7 @@ CP01 : `bash -n check-cp01.sh`, puis `bash check-cp01.sh` (nom ou ID de conteneu
 
 ## Validation hors VM
 
-Depuis la racine du dépôt : `bash labs/vm-support/validation/check-syntax.sh`, `python3 labs/vm-support/validation/test-check-cp01.py`, `python3 labs/vm-support/validation/test-cp02-cp03.py`, `python3 tools/check_project_docs.py`. Les simulations utilisent une copie de test et un socket Unix inerte. Elles ne valident pas Docker/NFS réel. Ne pas exécuter les scripts mutateurs sur A/B pour satisfaire ces tests.
+Depuis la racine du dépôt : `bash labs/vm-support/validation/check-syntax.sh`, `python3 labs/vm-support/validation/test-check-cp00.py`, `python3 labs/vm-support/validation/test-check-cp01.py`, `python3 labs/vm-support/validation/test-cp02-cp03.py`, `python3 tools/check_project_docs.py`. Les simulations utilisent une copie de test et un socket Unix inerte. Elles ne valident pas Docker/NFS réel. Ne pas exécuter les scripts mutateurs sur A/B pour satisfaire ces tests.
 
 ## Affectation et préparation
 
