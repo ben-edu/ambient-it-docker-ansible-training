@@ -14,7 +14,7 @@ Complément transversal autorisé : leçon Linux [Namespaces et cgroups](https:/
 | 2 Installation | architecture | #apres-simulation |
 | 3 Conteneur | architecture noyau ; layers | #apres-modele-01 ; #apres-couches |
 | 4 Images | build ; registry ; multi (inchangés) ; export interactif approuvé PED-010 : référence du gabarit, inspecteurs et comparateurs dans la leçon, trois visites du modèle central conservées | #apres-construction ; #apres-registre ; #apres-multi |
-| 5 Stockage | layers ; volume ; bind ; nfs | #apres-layer ; #apres-volume ; #apres-bind ; #apres-nfs |
+| 5 Stockage | layers ; volume ; bind ; nfs ; export Google AI Studio intégré sur staging le 17/12 (dev d965bf78, Jenkins #408), ateliers interactifs couche/volume/bind/NFS, comparaison et quiz ; quatre visites du modèle central conservées, PREP formateur repliée | #apres-layer ; #apres-volume ; #apres-bind ; #apres-nfs |
 | 6 Réseaux | drivers ; dns ; architecture HTTP ; haproxy | #apres-drivers ; #apres-dns ; #apres-ports ; #apres-haproxy |
 | 7 Compose | haproxy ; compose ; compose-data | #apres-compose-rappel ; #apres-compose-projet ; #apres-compose-data |
 | 8 Préparation production | Aucun nouveau modèle, réutilisation des acquis | — |

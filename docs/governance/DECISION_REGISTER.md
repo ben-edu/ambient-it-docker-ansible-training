@@ -27,7 +27,7 @@ Mise à jour : 16/12/2026. Ce registre n'est pas une autorité de règles parall
 
 | PED-012 | 16/12/2026 | REMPLACÉE | Proposition D04 : justifier la prose et remplacer le schéma Build Context, aperçu préalable | Remplacée par PED-013 : schéma initial conservé, Justify seulement au backlog final ; aucune intégration autorisée ni réalisée. | [journal](RECETTE_LOG.md) |
 
-| PED-013 | 16/12/2026 | ACTIVE | Conserver la première conception D04, annuler le changement Build Context et reporter Justify des paragraphes D04 à la toute dernière finition graphique ; reprendre D05 | Remplace PED-012, complète PED-010/PED-011 ; aucun changement D04 maintenant, aucune priorité ni norme de justification globale. Sources D05 annoncées, pas encore reçues. | [PROJECT_RULES](../../PROJECT_RULES.md), [ROADMAP](../../ROADMAP.md), [journal](RECETTE_LOG.md) |
+| PED-013 | 16/12/2026 | ACTIVE | Conserver la première conception D04, annuler le changement Build Context et reporter Justify des paragraphes D04 à la toute dernière finition graphique ; reprendre D05 | Remplace PED-012, complète PED-010/PED-011 ; aucun changement D04 maintenant, aucune priorité ni norme de justification globale. D05 transmis le 17/12 ; intégration isolée suivant PED-011. | [PROJECT_RULES](../../PROJECT_RULES.md), [ROADMAP](../../ROADMAP.md), [journal](RECETTE_LOG.md) |
 
 ## Mise à jour
 
