@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**PED-018 — réconciliation SORIA avant reprise de Build.** Production `8488dd70` (11 leçons Docker historiques et doublons), staging `d965bf78` (8 leçons canoniques). Candidat de fusion `2867e49d0f35d76ca7d5dfe9f8f068e265638903` ([PR #100](https://github.com/ben-edu/soria-academie-web/pull/100)), historiques, FSRM, brouillons et vues preview préservés. CI branche candidate (trois Actions) et Jenkins PR #100/1 success ; dev fast-forward effectué, attendre CI et Jenkins dev, vérifier SHA staging et recueillir l’accord exact avant main. Ensuite réimporter/actualiser Build depuis main (branche par défaut inchangée), appliquer les consignes révisées, vérifier diff et sync Git normale ; pas de force push ni ZIP courant. Confirmer suppression job IA Jenkins. Reprendre D06 sur instruction ; kit VM Support en parallèle.
+**PED-018 — réconciliation SORIA avant reprise de Build.** Production `8488dd70` (11 leçons Docker historiques et doublons), staging `d965bf78` (8 leçons canoniques). Candidat de fusion `2867e49d0f35d76ca7d5dfe9f8f068e265638903` ([PR #100](https://github.com/ben-edu/soria-academie-web/pull/100)), historiques, FSRM, brouillons et vues preview préservés. 3 Actions et Jenkins PR #100/1 success ; dev fast-forward, staging SHA exact #409 servi mais Jenkins #409 ERROR. Lire la console (accès non disponible), corriger puis confirmer CI et accord exact avant main. Ensuite réimporter/actualiser Build depuis main (branche par défaut inchangée), appliquer les consignes révisées, vérifier diff et sync Git normale ; pas de force push ni ZIP courant. Confirmer suppression job IA Jenkins. Reprendre D06 sur instruction ; kit VM Support en parallèle.
 
 ## État courant
 

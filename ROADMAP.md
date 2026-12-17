@@ -19,7 +19,7 @@ Mise à jour : 17/12/2026. Autorité [PROJECT_RULES](PROJECT_RULES.md) ; point d
 | Retour CP00, sauvegarde preuves et validation clone | À faire après recette et validation kit ; coordination avec Pascal | [VM Support](docs/architecture/VM_SUPPORT.md) |
 | QCM, budget 1260 min, matrice et conducteur final | À consolider après résultats et preuves ; aucune durée finale démontrée | [contrat oral](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md) |
 | Terraform / intégration / revue globale IaC | Lot distinct, sur instruction, ne bloque pas Ambient IT | [IAC_ROADMAP](docs/pedagogy/IAC_ROADMAP.md) |
-| Promotion SORIA production (PED-018) | Audit des deux arbres effectué, fusion PR #100 validée (3 Actions + Jenkins PR), dev fast-forward ; confirmer CI/staging exacts et accord de promotion, fast-forward main au même SHA, contrôler runtime. | [PROJECT_RULES](PROJECT_RULES.md) |
+| Promotion SORIA production (PED-018) | Audit des deux arbres effectué, fusion PR #100 validée (3 Actions + Jenkins PR), dev fast-forward et SHA staging exact #409 servi ; Actions dev success mais Jenkins dev #409 ERROR. Diagnostiquer console, corriger/valider puis accord exact, fast-forward main, contrôler runtime. | [PROJECT_RULES](PROJECT_RULES.md) |
 
 ## Ordre de réalisation restant
 
