@@ -4,14 +4,14 @@
 
 ## Point de reprise immédiat
 
-**PED-015 — obtenir une clé Gemini SORIA Free Tier et vérifier un appel API minimal isolé.** Le formateur approuve Jenkins et l'essai Managed Agents ; indique ne pas disposer de token AI Studio. Distinguer clé (authentification) et quota (consommation). Le formateur saisit la clé dans le coffre Jenkins du lot dédié, jamais en chat. Sans frais ni mutation du site/VM. Si indisponible, préparer le mode à blanc et conserver le repli ChatGPT/local. [Protocole atelier](docs/pedagogy/AI_STUDIO_WORKSPACE.md#automatisation-standard-via-jenkins--ped-015).
+**PED-015 — préparer le dossier Jenkins isolé et le coffre de clé Gemini.** Le formateur rapporte la création de la clé ; conditions d'usage déclarées autorisées, facturation potentielle, aucun plafond de dépense fixé. Jenkins présente un écran de connexion : authentification formateur requise. Après création du dossier, le formateur saisira la clé directement dans Credentials, jamais en chat. Aucun appel potentiellement facturable avant accord explicite sur le plafond ; commencer à blanc. [Protocole atelier](docs/pedagogy/AI_STUDIO_WORKSPACE.md#automatisation-standard-via-jenkins--ped-015).
 
 ## État courant
 
 | Élément | État vérifié / limite |
 |---|---|
 | PED-014 / atelier | ZIP privé et bootstrap ; 45 blobs exacts D04/D05 ; build non exécuté (cache npm absent). Remix privé créé, consignes vérifiées ; Loading code, import/export non démontrés. |
-| PED-015 / API | Aucun appel API, clé dédiée ou job vérifié/créé. Dernière demande D06 en erreur de quota Build ; cause du blocage remix/ZIP non établie. Managed Agents Preview à évaluer ; runtime IA au backlog. |
+| PED-015 / API | Clé créée selon le formateur, non vérifiée ni stockée dans Jenkins ; aucun appel API ni job créé. Dernière demande D06 en erreur de quota Build ; cause du blocage remix/ZIP non établie. Managed Agents Preview à évaluer ; runtime IA au backlog. |
 | Séquence | D05 terminé. D06 → D07 → D08 après atelier (ou repli) et recette kit, une leçon à la fois sur instruction. Conducteur D06 non créé, confirmé formateur. Refonte D01–D03 après D08 ; Justify D04 à la dernière finition, conserver schéma (PED-013). |
 | D04 | Export approuvé fond/forme (PED-010), dev 68c1f809, Jenkins #407 et trois Actions success ; staging contrôlé. TP réussi rapporté le 16/12, preuves détaillées CP02/T02 et temps absents. Conducteur détenu par formateur, produit avec ChatGPT ; alignement exact non vérifié. |
 | D05 / CP03 | ZIP intégré PR #99, dev d965bf78, Jenkins #408 success, staging SHA/rendu contrôlés. R03 fichier neuf bind RW + contrôle hôte ; R08 précontrôle NFS et PREP distinct. TP et support web déclarés terminés 17/12 ; preuves détaillées CP03/R03/R08/PREP NFS et temps non transmis, pas de rejeu imposé. Conducteur Google AI Studio approuvé selon formateur ; HTML et sources récupérés en privé, alignement exact ouvert. |
