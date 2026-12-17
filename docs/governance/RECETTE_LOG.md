@@ -78,6 +78,8 @@ Mise à jour : 17/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 
 | 17/12 — PED-019, défaut confirmé et script disponible via Git | Le formateur configure dev ; git ls-remote et API GitHub confirment dev au SHA 2867e49d. Les 36 tips correspondent toujours au manifeste audité, aucun changement site/CI. Script daté disponible dans le dépôt technique pour récupération depuis mgmt-automation, sans toucher au clone site ; aucune suppression distante encore confirmée. | [script](../../tools/maintenance/2026-12-17/soria-branch-cleanup.sh) |
 
+| 17/12 — PED-019, nettoyage GitHub vérifié | Exécution rapportée par formateur ; API GitHub confirme uniquement dev/main au SHA 2867e49d, 25 tags d’archive, défaut dev, aucune PR ouverte. Jenkins : scan multibranch et conservation des journaux utiles avant retrait des orphelins à contrôler ; ceci ne bloque pas le réimport depuis dev. Aucune modification du site ni de son CI. | [atelier](../pedagogy/AI_STUDIO_WORKSPACE.md), [branches](https://github.com/ben-edu/soria-academie-web/branches) |
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.

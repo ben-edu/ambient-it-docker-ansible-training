@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**PED-019 — dev par défaut et nettoyage avant Build.** Fusion `2867e49d0f35d76ca7d5dfe9f8f068e265638903` : main/dev alignés, Jenkins #410/#15 success ; huit cours publics vérifiés. Audit 36 branches : 34 obsolètes, archiver 25 tips ; PR #94 ouverte. Script testé sur dépôt fictif [soria-branch-cleanup.sh](tools/maintenance/2026-12-17/soria-branch-cleanup.sh) à exécuter dans clone authentifié (dev complet, backups non suivis ; sans pull/reset/clean). Vérifier tags/refs, PR résiduelle, sauvegarder journaux utiles puis orphaned/scan Jenkins. Défaut GitHub dev confirmé ; nettoyage distant à effectuer. Réimporter depuis dev après nettoyage, vérifier liaison normale sans force push ; D06 ensuite, kit VM en parallèle.
+**PED-019 — réimport Build depuis dev.** Fusion `2867e49d0f35d76ca7d5dfe9f8f068e265638903` : main/dev alignés, Jenkins #410/#15 success ; huit cours publics vérifiés. Nettoyage GitHub exécuté par formateur : API vérifie deux branches, défaut dev, 25 tags archive, aucune PR ouverte. [Script daté](tools/maintenance/2026-12-17/soria-branch-cleanup.sh). En parallèle, scanner le multibranch Jenkins, préserver journaux utiles, vérifier stratégie orphaned et jobs dev/main ; état Jenkins non contrôlé. Réimport Build depuis dev possible, vérifier source/cible, aperçu et diff, liaison normale sans force push ; D06 ensuite, kit VM en parallèle.
 
 ## État courant
 
