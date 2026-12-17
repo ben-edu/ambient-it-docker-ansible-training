@@ -6,25 +6,30 @@ Usage exclusif du formateur, hors TP participants. [Politique et checkpoints](..
 
 | Outil | Fonction / preuve et limite |
 |---|---|
-| [check-cp00.sh](diagnostics/check-cp00.sh) | Candidat CHECK, source épinglée eef97bf4b1f20daa1aeaac337bcc6b13b9db7092. Syntaxe et exécution nominales rapportées sur A/B ; non conformité CP00 initiale sur les deux ; branches alternatives à tester. |
+| [check-cp00.sh](diagnostics/check-cp00.sh) | Candidat CHECK, première source épinglée eef97bf4b1f20daa1aeaac337bcc6b13b9db7092. Syntaxe et exécution nominales rapportées sur A/B pour la version antérieure ; non conformité CP00 initiale sur les deux. Candidat renforcé (requêtes Docker bornées et contexte local), 4 simulations hors VM réussies pour cette version, pas de test réel. |
 | [prepare-cp00.sh](prepare/prepare-cp00.sh) | Candidat PREP, commit 6d309fe2f8729bc67e2d70668e2d6ab9f5cc5b6f. Nettoyage A initial rapporté, sortie APT exhaustive et branches alternatives non fournies. Autorisation ponctuelle terminée, ne pas réexécuter maintenant ni sur B. |
 | [check-cp01.sh](diagnostics/check-cp01.sh) | Candidat CHECK D01–D03, moteur local actif, client/API, conteneurs, ports et inspection facultative. Syntaxe et 8 simulations OK hors VM ; pas de validation sur A/B. |
 | [Fiche CP01](checkpoints/CP01.md) | Symptômes, vérifications et actions manuelles ciblées. |
 | [test-check-cp01.py](validation/test-check-cp01.py) | Tests simulés, pas de recette VM ni de PASS CP01. |
-
-| [CHECK CP02](diagnostics/check-cp02.sh) / [fiche](checkpoints/CP02.md) | Candidat lecture seule images/registre ; non exécuté en VM. |
-| [CHECK CP03](diagnostics/check-cp03.sh) / [fiche](checkpoints/CP03.md) | Candidat lecture seule stockage/NFS ; non exécuté en VM. |
+| [CHECK CP02](diagnostics/check-cp02.sh) / [fiche](checkpoints/CP02.md) | Candidat lecture seule images/registre ; distingue absence et échec d'inspection ; non exécuté en VM ; simulation réussie. |
+| [CHECK CP03](diagnostics/check-cp03.sh) / [fiche](checkpoints/CP03.md) | Candidat lecture seule stockage/NFS ; table noyau sans lecture de chemin monté ; non exécuté en VM ; simulation réussie. |
 | [PREP NFS](prepare/prepare-cp03-nfs.sh) | Préflight et plan uniquement ; aucune installation/configuration automatique. |
-| [REPAIR registre](recovery/repair-registry-cp02.sh) | Candidat démarrage ciblé avec confirmation ; non testé, ne pas appliquer avant validation. |
-| [Contrôle syntaxe](validation/check-syntax.sh) | Bash -n sans exécution des outils ; à lancer. |
+| [REPAIR registre](recovery/repair-registry-cp02.sh) | Candidat démarrage ciblé avec garde configuration/port et confirmation de la VM ; simulations réussite/refus/rejeu OK ; ne pas appliquer avant validation VM. |
+| [RESTORE volume local CP03](recovery/restore-cp03-volume.sh) | Candidat recréation de vol03-a ou vol03-b absent, uniquement sur vol03-data local existant, sans pull ni copie initiale ; simulations réussite/refus/rejeu OK ; ne pas appliquer avant validation VM. |
+| [Tests CP02/CP03](validation/test-cp02-cp03.py) | 30 cas simulés OK, sans Docker réel ; résultats distincts du TP. |
+| [Contrôle syntaxe](validation/check-syntax.sh) | Bash -n : 10 fichiers OK, sans exécution des outils. |
 
 ## Utilisation des CHECK
 
-CP02/CP03 : depuis la racine du dépôt, `bash labs/vm-support/diagnostics/check-cp02.sh` ou `bash labs/vm-support/diagnostics/check-cp03.sh`. Lire les fiches ; absence après nettoyage normale. Rapports privés. PREP NFS ne fait qu'afficher un plan ; RESTORE reste manuel et confirmé.
+CP02/CP03 : depuis la racine du dépôt, `bash labs/vm-support/diagnostics/check-cp02.sh` ou `bash labs/vm-support/diagnostics/check-cp03.sh`. Lire les fiches ; absence après nettoyage normale. Rapports privés. PREP NFS ne fait qu'afficher un plan ; RESTORE de données, bind et NFS reste manuel et confirmé. Pour la seule recréation d'un conteneur A/B manquant, voir le candidat RESTORE volume local et les gardes de la fiche CP03. Ne jamais exécuter PREP CP00 pour valider ces outils.
 
 Depuis une copie versionnée du fichier source, `bash -n check-cp00.sh`, puis `bash check-cp00.sh` en utilisateur normal. Si l'inventaire Docker est reporté faute de droits, une nouvelle exécution après authentification sudo habituelle peut être nécessaire. Ne pas lancer un moteur arrêté pour compléter un diagnostic. Rapport à examiner ; aucun PASS automatique. Sondes HTTPS en lecture seule sans authentification.
 
 CP01 : `bash -n check-cp01.sh`, puis `bash check-cp01.sh` (nom ou ID de conteneur facultatif en argument). Si accès socket insuffisant, relancer explicitement avec sudo après avoir vérifié autorisation et VM ; aucun sudo implicite, moteur distant, démarrage, suppression ou changement de droits. Rapport local pouvant contenir noms/adresses. Test séparé : `python3 labs/vm-support/validation/test-check-cp01.py` depuis racine. Le succès D03 rapporté ne valide pas le CHECK.
+
+## Validation hors VM
+
+Depuis la racine du dépôt : `bash labs/vm-support/validation/check-syntax.sh`, `python3 labs/vm-support/validation/test-check-cp00.py`, `python3 labs/vm-support/validation/test-check-cp01.py`, `python3 labs/vm-support/validation/test-cp02-cp03.py`, `python3 tools/check_project_docs.py`. Résultats du 17/12/2026 : [GitHub Actions](https://github.com/ben-edu/ambient-it-docker-ansible-training/actions/runs/50028307830) à `a868677d44aa89de325099c8952944dd74b4a983` : 10 scripts Bash, 4 cas CP00, 8 CP01 et 30 CP02/CP03 OK ; contrôle structurel 17 documents, 219 liens locaux, 21 décisions. Les simulations utilisent une copie de test et un socket Unix inerte. Elles ne valident pas Docker/NFS réel. Ne pas exécuter les scripts mutateurs sur A/B pour satisfaire ces tests.
 
 ## Affectation et préparation
 
