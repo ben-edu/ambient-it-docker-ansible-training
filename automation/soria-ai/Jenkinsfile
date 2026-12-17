@@ -1,0 +1,60 @@
+pipeline {
+    agent { label 'soria-ai' }
+    options {
+        disableConcurrentBuilds()
+        skipDefaultCheckout()
+        timeout(time: 12, unit: 'MINUTES')
+        buildDiscarder(logRotator(numToKeepStr: '15', artifactNumToKeepStr: '10'))
+    }
+    parameters {
+        choice(name: 'MODE', choices: ['DRY_RUN', 'PILOT', 'GEMINI_DESIGN', 'AGENT_DESIGN'],
+               description: 'DRY_RUN: tests locaux. PILOT: 1 requête Gemini + 1 agent. DESIGN: candidat HTML.')
+        booleanParam(name: 'ALLOW_API', defaultValue: false,
+                     description: 'Cocher uniquement si le coût de cette exécution est autorisé. Aucun appel sinon.')
+        choice(name: 'AUDIENCE', choices: ['APPRENANT', 'FORMATEUR'],
+               description: 'Sortie candidate. Formateur: conserver dans un dossier Jenkins à accès restreint.')
+        string(name: 'SOURCE_REF', defaultValue: '', description: 'Référence exacte du cours : URL, version ou SHA public.')
+        text(name: 'BRIEF', defaultValue: '', description: 'Consigne de conception, sans données personnelles ou secrets.')
+        text(name: 'PUBLIC_SOURCE', defaultValue: '', description: 'Extrait public exact de la leçon (max 30 000 caractères). Obligatoire en DESIGN.')
+    }
+    environment {
+        PYTHONDONTWRITEBYTECODE = '1'
+    }
+    stages {
+        stage('Sources et tests locaux') {
+            steps {
+                deleteDir()
+                checkout scm
+                sh '''set -eu
+                    python3 --version
+                    git --version
+                    python3 -m unittest discover -s automation/soria-ai -p "test_*.py" -v
+                    python3 automation/soria-ai/runner.py prepare
+                '''
+            }
+        }
+        stage('Gemini et/ou Managed Agent') {
+            when {
+                expression { params.MODE != 'DRY_RUN' }
+            }
+            steps {
+                script {
+                    if (!params.ALLOW_API) {
+                        error('Appel API non autorisé : cocher ALLOW_API pour cette exécution.')
+                    }
+                }
+                withCredentials([string(credentialsId: 'soria-gemini-api-key', variable: 'GEMINI_API_KEY')]) {
+                    sh '''set +x
+                        python3 automation/soria-ai/runner.py execute
+                    '''
+                }
+            }
+        }
+    }
+    post {
+        always {
+            archiveArtifacts artifacts: 'soria-ai-output/**/*', allowEmptyArchive: true, fingerprint: true
+            deleteDir()
+        }
+    }
+}
