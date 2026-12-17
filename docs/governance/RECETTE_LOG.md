@@ -76,6 +76,8 @@ Mise à jour : 17/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 
 | 17/12 — PED-019, défaut GitHub dev | Formateur demande dev par défaut et comme branche de travail Build, ancien projet Build supprimé selon son retour. Default observé main, branches main/dev SHA 2867e49d identique ; Jenkinsfile utilise BRANCH_NAME explicite dev/staging, main/production, quatre workflows Actions avec filtres explicites. Clone local complet dev, backups non suivis, aucune nécessité de pull/reset/clean pour le script de nettoyage. Aucun changement de métadonnée GitHub, suppression distante, modification CI ni réimport vérifié à cette étape. Définir dev par interface GitHub ou gh, confirmer, nettoyer les branches et scanner Jenkins puis réimporter, contrôler la cible réelle sans force push. | [PED-019](DECISION_REGISTER.md), [atelier](../pedagogy/AI_STUDIO_WORKSPACE.md) |
 
+| 17/12 — PED-019, défaut confirmé et script disponible via Git | Le formateur configure dev ; git ls-remote et API GitHub confirment dev au SHA 2867e49d. Les 36 tips correspondent toujours au manifeste audité, aucun changement site/CI. Script daté disponible dans le dépôt technique pour récupération depuis mgmt-automation, sans toucher au clone site ; aucune suppression distante encore confirmée. | [script](../../tools/maintenance/2026-12-17/soria-branch-cleanup.sh) |
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
