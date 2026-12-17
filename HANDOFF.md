@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**PED-018 — réconciliation SORIA avant reprise de Build.** Production `8488dd70` (11 leçons Docker historiques et doublons), staging `d965bf78` (8 leçons canoniques). Candidat de fusion `2867e49d0f35d76ca7d5dfe9f8f068e265638903` ([PR #100](https://github.com/ben-edu/soria-academie-web/pull/100)), historiques, FSRM, brouillons et vues preview préservés. 3 Actions et Jenkins PR #100/1 success ; dev fast-forward, staging SHA exact #409 servi mais Jenkins #409 ERROR. Lire la console (accès non disponible), corriger puis confirmer CI et accord exact avant main. Ensuite réimporter/actualiser Build depuis main (branche par défaut inchangée), appliquer les consignes révisées, vérifier diff et sync Git normale ; pas de force push ni ZIP courant. Confirmer suppression job IA Jenkins. Reprendre D06 sur instruction ; kit VM Support en parallèle.
+**PED-018 — finaliser la reprise de Build.** Fusion `2867e49d0f35d76ca7d5dfe9f8f068e265638903` ([PR #100](https://github.com/ben-edu/soria-academie-web/pull/100)), historiques, FSRM, brouillons et prévisualisations préservés. Jenkins dev #409 ERROR après déploiement ; preuve HTTPS Lot 6 rejouée PASS, #410 success. Accord exact du formateur, main fast-forward ; branches identiques. Jenkins main #15 success ; SHA servi exact et huit leçons sans doublon contrôlés. QA navigateur main à confirmer. Prochaine étape AI Studio Settings > GitHub : Pull si liaison normale, sinon nouvel import du même dépôt main, Link repository uniquement sans écrasement ; remplacer les consignes, examiner diff de migration et aperçu. Jamais de Force push/ZIP courant. Confirmer suppression job IA Jenkins. D06 sur instruction ; kit VM en parallèle.
 
 ## État courant
 
@@ -20,7 +20,7 @@
 ## Gardes / travaux distincts
 
 - Kit VM Support : candidats CHECK/REPAIR/RESTORE ; CI 17/12, 10 contrôles Bash et 42 simulations OK. PREP NFS plan/procédure manuelle, autres RESTORE manuels. Développement, recette réelle VM et PREP à froid à poursuivre en parallèle de la conception apprenant ; pas de mutation avant autorisation.
-- [Gabarit D04](docs/pedagogy/GABARIT_SUPPORT_APPRENANT.md), [contrat oral](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md) et critères catalogue ; préserver routes, IDs, simulateurs, preuves et séparation formateur. Réconciliation PED-018 en cours ; conserver les garde-fous de publication.
+- [Gabarit D04](docs/pedagogy/GABARIT_SUPPORT_APPRENANT.md), [contrat oral](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md) et critères catalogue ; préserver routes, IDs, simulateurs, preuves et séparation formateur. Réconciliation PED-018 publiée ; conserver les garde-fous de publication.
 - Préserver VM B, CloudShop, NFS, cibles historiques ; sauvegarde preuves puis retour CP00/clone. Correctif IaC avant finalisation selon [IAC_ROADMAP](docs/pedagogy/IAC_ROADMAP.md) ; Terraform/intégration et promotion distincts.
 
 ## Références de reprise
