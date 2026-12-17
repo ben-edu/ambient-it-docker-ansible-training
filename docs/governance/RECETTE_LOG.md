@@ -41,6 +41,8 @@ Mise à jour : 17/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 
 | 17/12 — livraison candidats VM Support CP02/CP03 | Sources TP exactes D04/D05 relues à d965bf78. Ajout bibliothèque Docker local, CHECK CP02/CP03, plan PREP NFS sans mutation, REPAIR registre existant avec confirmation, fiches de récupération manuelle et contrôle syntaxe. Aucun test exécuté à cette livraison, aucune intervention VM, aucune validation de PREP applicable ou RESTORE automatique. | [kit](../../labs/vm-support/README.md) |
 
+| 17/12 — renforcement candidats VM Support CP02/CP03 | CHECK distingue absence et erreur API, lecture table NFS noyau sans accès montages, REPAIR registre garde objet/configuration/volume local/port et confirmation de VM, RESTORE A/B local existant sans pull ni suppression, simulations ajoutées. PREP NFS plan et procédure contrôlée héritée de la recette historique, sans installation automatique. Test VM et preuve PREP à froid ouverts. Aucun TP, site, VM ou ressource tierce modifié. | [kit](../../labs/vm-support/README.md) |
+
 ## Règle de conservation
 
 À chaque résultat significatif, ajouter une trace datée au lot : source/SHA, environnement, activité et preuve exacte (ou déclaration et limite), temps effectivement reçus, incidents/corrections/rejeu et éventuels artefacts privés par nom seulement. Indiquer clairement les preuves manquantes. Les annexes, logs nominatifs, secrets, contrats ou conducteurs restent privés. Si un journal devient volumineux, créer une fiche CP dédiée et conserver l'index. Les nouveaux retours ne remplacent pas rétroactivement les preuves initiales. Aucun point de reprise ici.

@@ -11,20 +11,25 @@ Usage exclusif du formateur, hors TP participants. [Politique et checkpoints](..
 | [check-cp01.sh](diagnostics/check-cp01.sh) | Candidat CHECK D01–D03, moteur local actif, client/API, conteneurs, ports et inspection facultative. Syntaxe et 8 simulations OK hors VM ; pas de validation sur A/B. |
 | [Fiche CP01](checkpoints/CP01.md) | Symptômes, vérifications et actions manuelles ciblées. |
 | [test-check-cp01.py](validation/test-check-cp01.py) | Tests simulés, pas de recette VM ni de PASS CP01. |
-
-| [CHECK CP02](diagnostics/check-cp02.sh) / [fiche](checkpoints/CP02.md) | Candidat lecture seule images/registre ; non exécuté en VM. |
-| [CHECK CP03](diagnostics/check-cp03.sh) / [fiche](checkpoints/CP03.md) | Candidat lecture seule stockage/NFS ; non exécuté en VM. |
+| [CHECK CP02](diagnostics/check-cp02.sh) / [fiche](checkpoints/CP02.md) | Candidat lecture seule images/registre ; distingue absence et échec d'inspection ; non exécuté en VM. |
+| [CHECK CP03](diagnostics/check-cp03.sh) / [fiche](checkpoints/CP03.md) | Candidat lecture seule stockage/NFS ; table noyau sans lecture de chemin monté ; non exécuté en VM. |
 | [PREP NFS](prepare/prepare-cp03-nfs.sh) | Préflight et plan uniquement ; aucune installation/configuration automatique. |
-| [REPAIR registre](recovery/repair-registry-cp02.sh) | Candidat démarrage ciblé avec confirmation ; non testé, ne pas appliquer avant validation. |
+| [REPAIR registre](recovery/repair-registry-cp02.sh) | Candidat démarrage ciblé avec garde configuration/port et confirmation de la VM ; ne pas appliquer avant validation. |
+| [RESTORE volume local CP03](recovery/restore-cp03-volume.sh) | Candidat recréation de vol03-a ou vol03-b absent, uniquement sur vol03-data local existant, sans pull ni copie initiale ; ne pas appliquer avant validation. |
+| [Tests CP02/CP03](validation/test-cp02-cp03.py) | Tests simulés, sans Docker réel ; résultats distincts du TP. |
 | [Contrôle syntaxe](validation/check-syntax.sh) | Bash -n sans exécution des outils ; à lancer. |
 
 ## Utilisation des CHECK
 
-CP02/CP03 : depuis la racine du dépôt, `bash labs/vm-support/diagnostics/check-cp02.sh` ou `bash labs/vm-support/diagnostics/check-cp03.sh`. Lire les fiches ; absence après nettoyage normale. Rapports privés. PREP NFS ne fait qu'afficher un plan ; RESTORE reste manuel et confirmé.
+CP02/CP03 : depuis la racine du dépôt, `bash labs/vm-support/diagnostics/check-cp02.sh` ou `bash labs/vm-support/diagnostics/check-cp03.sh`. Lire les fiches ; absence après nettoyage normale. Rapports privés. PREP NFS ne fait qu'afficher un plan ; RESTORE de données, bind et NFS reste manuel et confirmé. Pour la seule recréation d'un conteneur A/B manquant, voir le candidat RESTORE volume local et les gardes de la fiche CP03. Ne jamais exécuter PREP CP00 pour valider ces outils.
 
 Depuis une copie versionnée du fichier source, `bash -n check-cp00.sh`, puis `bash check-cp00.sh` en utilisateur normal. Si l'inventaire Docker est reporté faute de droits, une nouvelle exécution après authentification sudo habituelle peut être nécessaire. Ne pas lancer un moteur arrêté pour compléter un diagnostic. Rapport à examiner ; aucun PASS automatique. Sondes HTTPS en lecture seule sans authentification.
 
 CP01 : `bash -n check-cp01.sh`, puis `bash check-cp01.sh` (nom ou ID de conteneur facultatif en argument). Si accès socket insuffisant, relancer explicitement avec sudo après avoir vérifié autorisation et VM ; aucun sudo implicite, moteur distant, démarrage, suppression ou changement de droits. Rapport local pouvant contenir noms/adresses. Test séparé : `python3 labs/vm-support/validation/test-check-cp01.py` depuis racine. Le succès D03 rapporté ne valide pas le CHECK.
+
+## Validation hors VM
+
+Depuis la racine du dépôt : `bash labs/vm-support/validation/check-syntax.sh`, `python3 labs/vm-support/validation/test-check-cp01.py`, `python3 labs/vm-support/validation/test-cp02-cp03.py`, `python3 tools/check_project_docs.py`. Les simulations utilisent une copie de test et un socket Unix inerte. Elles ne valident pas Docker/NFS réel. Ne pas exécuter les scripts mutateurs sur A/B pour satisfaire ces tests.
 
 ## Affectation et préparation
 

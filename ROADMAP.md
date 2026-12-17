@@ -12,7 +12,7 @@ Mise à jour : 17/12/2026. Autorité [PROJECT_RULES](PROJECT_RULES.md) ; point d
 | Revue intermédiaire catalogue | Audit documentaire effectué ; R01–R09 / T01–T08 / CP00–CP11 identifiés, suivi actif dans revue | [revue](docs/pedagogy/REVUE_INTERMEDIAIRE.md) |
 | Diagnostic VM & CP00 | A/B diagnostiquées ; préparation A rapportée, réserve sur preuve exhaustive ; base clonable non validée | [VM Support](docs/architecture/VM_SUPPORT.md) / [kit](labs/vm-support/README.md) |
 | Recette réelle à froid et conducteur V1 par leçon en parallèle | En cours ; état précis et leçon de reprise uniquement dans HANDOFF ; journal daté pour les résultats | [contrat oral](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md) / [journal](docs/governance/RECETTE_LOG.md) |
-| Kit Support | Candidats CHECK CP02/CP03, plan PREP NFS, REPAIR registre et fiches livrés ; tests syntaxe/simulation/VM ouverts, PREP applicable et RESTORE ciblés selon besoins ; CHECK CP01 réel ouvert | [kit](labs/vm-support/README.md) |
+| Kit Support | Candidats CHECK CP02/CP03 renforcés, plan PREP NFS, REPAIR registre et RESTORE A/B local, tests simulés ajoutés ; validation distincte, PREP applicable et tests VM ouverts, CHECK CP01 réel ouvert | [kit](labs/vm-support/README.md) |
 | Retour CP00, sauvegarde preuves et validation clone | À faire après recette et validation kit ; coordination avec Pascal | [VM Support](docs/architecture/VM_SUPPORT.md) |
 | QCM, budget 1260 min, matrice et conducteur final | À consolider après résultats et preuves ; aucune durée finale démontrée | [contrat oral](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md) |
 | Terraform / intégration / revue globale IaC | Lot distinct, sur instruction, ne bloque pas Ambient IT | [IAC_ROADMAP](docs/pedagogy/IAC_ROADMAP.md) |

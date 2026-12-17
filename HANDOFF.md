@@ -17,7 +17,7 @@
 
 ## Gardes / travaux distincts
 
-- Kit VM Support : CHECK CP02/CP03, fiches, plan PREP NFS et REPAIR registre candidat livrés ; RESTORE manuel documenté. Syntaxe, simulations et tests VM à effectuer ; PREP NFS applicable et réparations supplémentaires restent à valider selon besoins. CHECK CP01 simulé, CP00 existant. Voir inventaire du kit.
+- Kit VM Support : CHECK CP02/CP03 renforcés, REPAIR registre avec contrôles et RESTORE A/B local candidats, simulations CP02/CP03 ajoutées ; PREP NFS plan et procédure manuelle, autres RESTORE manuels. Tests et preuves VM séparés ; ne pas appliquer les candidats avant validation. CHECK CP01 simulé, CP00 existant. Voir inventaire du kit.
 
 - Suivre le [gabarit D04](docs/pedagogy/GABARIT_SUPPORT_APPRENANT.md) et le [contrat oral](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md) ; recetter chaque TP, ne pas inventer durées ou preuves. Garder cadre SORIA, IDs, routes et simulateurs ; dev/staging ciblé, main gelé.
 - Préserver VM B, CloudShop, NFS, cibles historiques et modèle approuvé. Pas de purge ni nouvelle remise à zéro ; retour CP00/clone après sauvegarde preuves et validation.

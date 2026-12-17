@@ -10,11 +10,13 @@ cat /etc/os-release
 systemctl is-active nfs-server.service || true
 ss -lntup || true
 if command -v exportfs >/dev/null; then timeout 5s exportfs -v || true; fi
-if command -v findmnt >/dev/null; then findmnt -rn -t nfs,nfs4 -o TARGET,SOURCE,FSTYPE,OPTIONS || true; fi
+awk '/ - nfs4? / { print $0 }' /proc/self/mountinfo
 if [ -r /proc/fs/nfsd/versions ]; then cat /proc/fs/nfsd/versions; fi
 echo "Configuration de reference (ne pas ecraser une configuration existante) :"
 cat <<'PLAN'
 Paquets : nfs-kernel-server, nfs-common. Examiner les services et ports AVANT installation.
+Voir checkpoints/CP03.md et historique mono-VM pour le plan controle (policy-rc.d,
+masques rpcbind.service/socket, serveur inactif avant configuration).
 Export dedie : /srv/soria-nfs-probe, proprietaire 1000:1000, mode 0755.
 Configuration nfsd :
 [nfsd]

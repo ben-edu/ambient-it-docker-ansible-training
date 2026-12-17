@@ -1,0 +1,16 @@
+name: VM Support validation
+on:
+  push:
+    branches: [vm-support-validation]
+permissions:
+  contents: read
+jobs:
+  simulation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash labs/vm-support/validation/check-syntax.sh
+      - run: python3 labs/vm-support/validation/test-check-cp01.py
+      - run: python3 labs/vm-support/validation/test-cp02-cp03.py
+      - run: python3 tools/check_project_docs.py
