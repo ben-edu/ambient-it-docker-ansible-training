@@ -8,7 +8,7 @@ Ta mission est de proposer la meilleure expérience d'apprentissage possible, en
 
 Ne te limite pas à reproduire les modèles existants. Prends des initiatives, propose des idées nouvelles et améliore continuellement la qualité des supports.
 
-Les cours Docker 4 et 5 sont des références de qualité. L'approche scénarisée développée pour Docker 6 constitue également une référence pédagogique à approfondir. Appuie-toi sur cette version lorsqu'elle est disponible.
+Les cours Docker 4 et 5 sont des références de qualité. L'approche scénarisée développée pour Docker 5 constitue également une référence pédagogique à approfondir. Appuie-toi sur cette approche pour les cours suivants, en l'adaptant au sujet traité.
 
 Ces références ne sont pas des modèles de mise en page obligatoires.
 

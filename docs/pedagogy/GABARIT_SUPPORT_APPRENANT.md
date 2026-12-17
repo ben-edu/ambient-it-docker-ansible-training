@@ -4,7 +4,7 @@
 
 **PED-013 (16/12/2026) :** conserver le schéma Build Context actuel et le gabarit D04 déjà approuvé ; aucune retouche immédiate. Justify des paragraphes D04 seulement au backlog du dernier lot de finition graphique (non prioritaire), pas de nouvelle norme systématique.
 
-**PED-017 (17/12/2026) :** D04/D05 sont des références de qualité et non des dispositions imposées. Utiliser l'approche scénarisée du candidat D06 signalé par le formateur lorsqu'elle aide à comprendre un besoin (source exacte à relire avant usage, non validée ici). Introduire les notions au moment utile et expliciter brièvement en fin de chaque petite séquence le résultat et l'objectif atteint, sans imposer de rubrique répétitive. Liberté des compositions, visualisations et interactions dans l'identité SORIA ; conserver les exigences de contenu, sécurité, accessibilité et intégration. Les exemples graphiques ci-dessous ne fixent ni le nombre ni la disposition des composants.
+**PED-017 (17/12/2026) :** D04/D05 sont des références de qualité et non des dispositions imposées. Utiliser l'approche scénarisée du D05 approuvé, selon la rectification du formateur du 17/12, lorsqu'elle aide à comprendre un besoin (source intégrée D05 à relire avant usage). Introduire les notions au moment utile et expliciter brièvement en fin de chaque petite séquence le résultat et l'objectif atteint, sans imposer de rubrique répétitive. Liberté des compositions, visualisations et interactions dans l'identité SORIA ; conserver les exigences de contenu, sécurité, accessibilité et intégration. Les exemples graphiques ci-dessous ne fixent ni le nombre ni la disposition des composants.
 
 ## Référence concrète à relire avant conception
 
