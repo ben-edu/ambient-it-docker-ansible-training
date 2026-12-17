@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**VM Support — faire le point sur les outils manquants jusqu'à CP03 et proposer leur réalisation/validation au formateur avant D06.** D05 est déclaré terminé par le formateur le 17/12 (support apprenant, conducteur et tests). Le formateur annule la retouche Build Context D04 ; conserver le rendu existant. Justify au backlog de finition graphique finale, non prioritaire (PED-013). Conducteur D05 créé avec Google AI Studio et approuvé selon le formateur (confirmation du 17/12). Ne pas commencer D06 ni intervenir sur les VM sans accord.
+**VM Support — valider les candidats CP02/CP03 et le kit existant sur environnement autorisé avant D06 ; commencer par les contrôles sans mutation.** D05 est déclaré terminé par le formateur le 17/12 (support apprenant, conducteur et tests). Le formateur annule la retouche Build Context D04 ; conserver le rendu existant. Justify au backlog de finition graphique finale, non prioritaire (PED-013). Conducteur D05 créé avec Google AI Studio et approuvé selon le formateur (confirmation du 17/12). Ne pas commencer D06 ni intervenir sur les VM sans accord.
 
 ## État courant
 
@@ -17,7 +17,7 @@
 
 ## Gardes / travaux distincts
 
-- Kit VM Support : CHECK CP00 et PREP CP00 existants, CHECK CP01 simulé mais non validé en VM ; CHECK CP02/CP03, PREP NFS et aides REPAIR/RESTORE ciblées à examiner selon les besoins. Aucun de ces outils manquants n'est déclaré réalisé.
+- Kit VM Support : CHECK CP02/CP03, fiches, plan PREP NFS et REPAIR registre candidat livrés ; RESTORE manuel documenté. Syntaxe, simulations et tests VM à effectuer ; PREP NFS applicable et réparations supplémentaires restent à valider selon besoins. CHECK CP01 simulé, CP00 existant. Voir inventaire du kit.
 
 - Suivre le [gabarit D04](docs/pedagogy/GABARIT_SUPPORT_APPRENANT.md) et le [contrat oral](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md) ; recetter chaque TP, ne pas inventer durées ou preuves. Garder cadre SORIA, IDs, routes et simulateurs ; dev/staging ciblé, main gelé.
 - Préserver VM B, CloudShop, NFS, cibles historiques et modèle approuvé. Pas de purge ni nouvelle remise à zéro ; retour CP00/clone après sauvegarde preuves et validation.

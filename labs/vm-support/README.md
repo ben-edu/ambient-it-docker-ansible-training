@@ -2,7 +2,7 @@
 
 Usage exclusif du formateur, hors TP participants. [Politique et checkpoints](../../docs/architecture/VM_SUPPORT.md) · [Règles](../../PROJECT_RULES.md) · [Reprise](../../HANDOFF.md). Copie versionnée possible sur chaque VM, sans exécution automatique. CHECK lecture seule, REPAIR ciblé, RESTORE planifié et confirmé. Base clonable : CP00 validé, pas l'état de recette actif. Ne jamais versionner secrets ou journaux privés.
 
-## Inventaire actif au 16/12/2026
+## Inventaire actif au 17/12/2026
 
 | Outil | Fonction / preuve et limite |
 |---|---|
@@ -12,7 +12,15 @@ Usage exclusif du formateur, hors TP participants. [Politique et checkpoints](..
 | [Fiche CP01](checkpoints/CP01.md) | Symptômes, vérifications et actions manuelles ciblées. |
 | [test-check-cp01.py](validation/test-check-cp01.py) | Tests simulés, pas de recette VM ni de PASS CP01. |
 
+| [CHECK CP02](diagnostics/check-cp02.sh) / [fiche](checkpoints/CP02.md) | Candidat lecture seule images/registre ; non exécuté en VM. |
+| [CHECK CP03](diagnostics/check-cp03.sh) / [fiche](checkpoints/CP03.md) | Candidat lecture seule stockage/NFS ; non exécuté en VM. |
+| [PREP NFS](prepare/prepare-cp03-nfs.sh) | Préflight et plan uniquement ; aucune installation/configuration automatique. |
+| [REPAIR registre](recovery/repair-registry-cp02.sh) | Candidat démarrage ciblé avec confirmation ; non testé, ne pas appliquer avant validation. |
+| [Contrôle syntaxe](validation/check-syntax.sh) | Bash -n sans exécution des outils ; à lancer. |
+
 ## Utilisation des CHECK
+
+CP02/CP03 : depuis la racine du dépôt, `bash labs/vm-support/diagnostics/check-cp02.sh` ou `bash labs/vm-support/diagnostics/check-cp03.sh`. Lire les fiches ; absence après nettoyage normale. Rapports privés. PREP NFS ne fait qu'afficher un plan ; RESTORE reste manuel et confirmé.
 
 Depuis une copie versionnée du fichier source, `bash -n check-cp00.sh`, puis `bash check-cp00.sh` en utilisateur normal. Si l'inventaire Docker est reporté faute de droits, une nouvelle exécution après authentification sudo habituelle peut être nécessaire. Ne pas lancer un moteur arrêté pour compléter un diagnostic. Rapport à examiner ; aucun PASS automatique. Sondes HTTPS en lecture seule sans authentification.
 
