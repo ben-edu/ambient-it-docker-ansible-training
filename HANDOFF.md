@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**PED-014 — mettre en place l'atelier permanent privé SORIA dans Google AI Studio, outil facultatif de conception du projet existant.** Base portable préparée (45 fichiers Git exacts D04/D05 et contrats, D02/D03 privés séparés, bootstrap texte). Atelier Google « SORIA — Atelier de conception permanent » créé par remix D05, consignes enregistrées et relues. Code bloqué sur Loading code : import/export ouverts. Reprendre quand accessible ou via ZIP local. D05 conducteur récupéré, D04 détenu par formateur, D06 signalé non localisé. Ne pas modifier/deployer le site, créer d'API IA, engager de frais ni intervenir sur VM. Après vérification de l'atelier : reprendre CHECK VM réel sans mutation, puis D06 sur instruction. D05 reste déclaré terminé. [Protocole atelier](docs/pedagogy/AI_STUDIO_WORKSPACE.md).
+**PED-014 — mettre en place l'atelier permanent privé SORIA dans Google AI Studio, outil facultatif de conception du projet existant.** Base portable préparée (45 fichiers Git exacts D04/D05 et contrats, D02/D03 privés séparés, bootstrap texte). Atelier Google « SORIA — Atelier de conception permanent » créé par remix D05, consignes enregistrées et relues. Code bloqué sur Loading code : import/export ouverts. Reprendre quand accessible ou via ZIP local. D05 conducteur récupéré, D04 détenu par formateur, conducteur D06 non créé, confirmé par le formateur. Ne pas modifier/deployer le site, créer d'API IA, engager de frais ni intervenir sur VM. Après vérification de l'atelier : reprendre CHECK VM réel sans mutation, puis D06 sur instruction. D05 reste déclaré terminé. [Protocole atelier](docs/pedagogy/AI_STUDIO_WORKSPACE.md).
 
 ## État courant
 

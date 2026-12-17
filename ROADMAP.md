@@ -6,7 +6,7 @@ Mise à jour : 17/12/2026. Autorité [PROJECT_RULES](PROJECT_RULES.md) ; point d
 
 | Jalon | État | Dépendance / référence |
 |---|---|---|
-| Atelier permanent de conception SORIA (PED-014) | Priorité immédiate : base portable, 45 blobs D04/D05 vérifiés ; remix privé D05 créé et instructions persistantes vérifiées, code du remix non chargé ; import exact/export/build ouverts. D05 conducteur récupéré, D04 détenu par le formateur, D06 signalé non localisé. | [atelier](docs/pedagogy/AI_STUDIO_WORKSPACE.md) |
+| Atelier permanent de conception SORIA (PED-014) | Priorité immédiate : base portable, 45 blobs D04/D05 vérifiés ; remix privé D05 créé et instructions persistantes vérifiées, code du remix non chargé ; import exact/export/build ouverts. D05 conducteur récupéré, D04 détenu par le formateur, conducteur D06 à créer (non commencé selon le formateur). | [atelier](docs/pedagogy/AI_STUDIO_WORKSPACE.md) |
 | Intelligence pédagogique SORIA (runtime) | Backlog approuvé pour étude ; MVP assistant par leçon, dépannage TP, évaluation adaptative ; autres capacités conditionnelles, pas de développement ni déploiement | [atelier](docs/pedagogy/AI_STUDIO_WORKSPACE.md#backlog-ia-dans-soria) |
 | Web Docker (8 leçons, modèle central 13 vues) | Conception et approbation staging dev febf9d09, Jenkins #385 ; recette à froid ouverte | [matrice apprenant](docs/pedagogy/SUPPORT_PARTICIPANT.md) |
 | Web introduction IaC + modèle Ansible (3 vues, 13 phases) | Introduction V3 approuvée #386 ; modèle V2 approuvé #388, favicon corrigé #392 | [architecture](docs/pedagogy/LEARNING_ARCHITECTURE_REDESIGN.md) |
