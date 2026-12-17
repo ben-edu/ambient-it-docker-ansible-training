@@ -37,7 +37,7 @@ Statuts : COUVERT = support identifié, non une preuve d'exécution ; À COMPLÉ
 | Installation Docker et Compose, utilisation du Help | D02 §01–03 | Installation couverte ; aide CLI à compléter (R02) ; procédure APT officielle, versions et droits à valider à CP01 |
 | Cycle de vie, run interactif/détaché, exec/inspect/logs, arrêt/redémarrage/suppression ; TP serveur web | D02 §04–05, D03 §01–04 | Couvert, CP01 ; vérifier HTTP et identité du conteneur après stop/start/restart |
 | Image, Dockerfile, Docker Hub, registre privé, multi-stage ; TP Alpine enrichi + publication | D04 §01–04 | Build Alpine curl, push/pull registre local et multi-stage présents. Rappeler Docker Hub dépôt public/privé, tag/push/pull, sans exiger compte Docker Hub supplémentaire ni publication publique. CP02 à valider. L'annexe ne prescrit ni registre distant ni TLS/authentification ; le registre privé de lab loopback permet le TP isolé si validé, variante distante sécurisée reste complément conditionnel, pas un prérequis obligatoire. Ne pas modifier le registre CloudShop. |
-| J1 après-midi : volumes nommés, bind, RO, bonnes pratiques ; créer fichiers via bind et monter NFS | D05 §01–05, variante RW et §04 NFS | Le support D05 refondu comporte la création d'un fichier neuf depuis le conteneur RW et le constat hôte (R03), ainsi qu'un contrôle NFS et une référence PREP séparés (R08). Recette CP03 et PREP complète à froid indispensables. |
+| J1 après-midi : volumes nommés, bind, RO, bonnes pratiques ; créer fichiers via bind et monter NFS | D05 §01–05, variante RW et §04 NFS | Le support D05 refondu comporte la création d'un fichier neuf depuis le conteneur RW et le constat hôte (R03), ainsi qu'un contrôle NFS et une référence PREP séparés (R08). D05 déclaré terminé et testé le 17/12 ; preuves détaillées CP03 et PREP complète à froid non transmises. |
 | Réseaux/drivers dont bridge, host, overlay ; création/raccordement ; TP HAProxy + deux backends | D06 §01–04 | Bridge, host, none, DNS et ports couverts. Overlay absent du texte des leçons : ajout conceptuel (R04), sans imposer cluster. HAProxy HTTP, arrêt/reprise à CP04. |
 | J2 matin : Compose installation, YAML, multi-conteneurs, volumes/réseaux ; reprendre HAProxy | D02 §02–03, D07 §01–03 | Couvert. Compose réutilise ~/docker-model04/a, b, haproxy.cfg ; CP04 doit les conserver et libérer 8083, CP05 doit laisser les fichiers. |
 | Orchestration, outils, avantages ; Swarm/Kubernetes/OpenShift | D07 §04 | Couvert au niveau introduction, pas de TP cluster exigé. |
@@ -57,7 +57,7 @@ Les R01–R09 sont issus de la comparaison avec l'annexe et/ou d'une condition i
 |---|---|
 | R01 / CP01 | D01 : quelques phrases sur cas d'usage, avantages/limites et autres gestionnaires (ex. Podman/LXC, distinction des niveaux). Pas de TP supplémentaire. |
 | R02 / CP01 | D02 : démonstration courte de docker --help et docker run --help ; comprendre syntaxe et option, pas apprendre une liste. |
-| R03 / CP03 | D05 §C : les deux écritures (index.html et note-conteneur.txt neuf) et les contrôles hôte ls -ln, cat, curl sont intégrés le 17/12 ; adapter UID/GID réellement observés, préserver le test RO. Recette réelle encore ouverte. |
+| R03 / CP03 | D05 §C : les deux écritures (index.html et note-conteneur.txt neuf) et les contrôles hôte ls -ln, cat, curl sont intégrés le 17/12 ; adapter UID/GID réellement observés, préserver le test RO. Tests D05 déclarés effectués le 17/12 ; preuve détaillée R03 non transmise. |
 | R04 / CP04 | D06 §01 : expliquer overlay pour réseau multi-hôte, distinguer bridge sur un moteur ; aucune création de Swarm nécessaire. |
 | R05 / CP06 | A01 : faire apparaître explicitement les bénéfices et limites : agentless, réutilisabilité/idempotence selon tâches, accès et dépendances, pas de boucle permanente, erreurs partielles. IaC V3 couvre déclaratif/impératif, pas de répétition longue. |
 | R06 / CP07 | A02 : expliquer inventaire par défaut, configuration locale du lab et option -i ; exemple court d'utilisation sans -i via ansible.cfg du lab. Ne pas éditer /etc/ansible/hosts global. Conserver INI/YAML et contrôle de cible. |
@@ -103,7 +103,7 @@ Après CP11 : corriger et retester écarts, vérifier kit support séparément, 
 | Correctifs | État / preuve |
 |---|---|
 | R01, R02 | Intégrés SORIA dev b3192e518d775cc739ce9dda3cec9cad5cc244f6 ; Jenkins et deux Actions success, relecture exacte/diff vérifiés. D02 réussite rapportée, pas de sortie/timing complet. |
-| R03, R08 | Intégration pédagogique R03/R08 publiée sur staging (PR #99, Jenkins #408, SHA exact contrôlé) ; R03 à recetter, PREP R08 à compléter/vérifier séparément, recette CP03 à froid ouverte. |
+| R03, R08 | Intégration pédagogique R03/R08 publiée sur staging (PR #99, Jenkins #408, SHA exact contrôlé) ; D05 déclaré terminé et testé le 17/12 ; preuves détaillées R03/CP03 non transmises, PREP R08 à compléter/vérifier séparément comme outil formateur. |
 | R04 | Ouvert, avant CP04. |
 | R05, R06 | Ouverts, avant CP06/CP07 respectivement. |
 | R07, R09 | Ouverts, avant CP10/CP11 respectivement. |

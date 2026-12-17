@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**D05 — obtenir la validation visuelle/pédagogique du support Google AI Studio publié sur staging, puis poursuivre la recette CP03 (R03 et PREP R08).** Le formateur annule la retouche Build Context D04 ; conserver le rendu existant. Justify au backlog de finition graphique finale, non prioritaire (PED-013). Conducteur D05 créé avec Google AI Studio et approuvé selon le formateur (confirmation du 17/12). Ne pas anticiper D06.
+**VM Support — faire le point sur les outils manquants jusqu'à CP03 et proposer leur réalisation/validation au formateur avant D06.** D05 est déclaré terminé par le formateur le 17/12 (support apprenant, conducteur et tests). Le formateur annule la retouche Build Context D04 ; conserver le rendu existant. Justify au backlog de finition graphique finale, non prioritaire (PED-013). Conducteur D05 créé avec Google AI Studio et approuvé selon le formateur (confirmation du 17/12). Ne pas commencer D06 ni intervenir sur les VM sans accord.
 
 ## État courant
 
@@ -12,10 +12,12 @@
 |---|---|
 | Priorité PED-011 | Formateur demande D05 → D06 → D07 → D08, une leçon après l'autre ; refonte des anciennes leçons D01–D03 conservée au backlog après D08 ; Justify des paragraphes D04 reporté à la toute dernière finition graphique, aucune modification maintenant (PED-013). |
 | D04 | Export Google validé fond/forme (PED-010), dev 68c1f80953e893a4a8bb68366cc67dc2fe34a0c0, Jenkins #407 et trois Actions success ; staging contrôlé, fidélité confirmée. TP et commandes réussis selon validation pratique formateur du 16/12 ; sorties détaillées, versions, critères CP02/T02 et temps non transmis, pas de PASS intégral documenté. Alignement conducteur V2 privé en attente (prompt remis précédemment), aucune validation de celui-ci ; passage à D05 autorisé. |
-| D05 / CP03 | ZIP reçu et intégré (PR #99, head 8d6ab78c, dev d965bf78). Jenkins dev #408 success, staging SHA exact et rendu hydraté contrôlés. R03 : création fichier neuf bind RW et contrôle hôte ajoutés ; R08 : contrôle préalable NFS et référence PREP formateur explicitement distincts. PREP complète à froid et recette CP03 restent ouvertes. Le 17/12, le formateur confirme que le Script Formateur D05 a été créé avec Google AI Studio et approuvé (première déclaration le 16/12) ; fichier/version exacte, alignement source, tests et temps non communiqués. Aucun contenu privé publié. Validation du rendu web D05 non encore reçue. |
+| D05 / CP03 | ZIP reçu et intégré (PR #99, head 8d6ab78c, dev d965bf78). Jenkins dev #408 success, staging SHA exact et rendu hydraté contrôlés. R03 : création fichier neuf bind RW et contrôle hôte ajoutés ; R08 : contrôle préalable NFS et référence PREP formateur explicitement distincts. D05 déclaré terminé, tests effectués selon le formateur le 17/12 ; sorties détaillées CP03/R03/R08 et preuve spécifique PREP NFS non transmises. Ne pas imposer de rejeu du cours. Le 17/12, le formateur confirme que le Script Formateur D05 a été créé avec Google AI Studio et approuvé (première déclaration le 16/12) ; fichier/version exacte, alignement source, tests et temps non communiqués. Aucun contenu privé publié. Support web D05 accepté comme terminé par le formateur. |
 | Parcours Docker/Ansible | Huit leçons de chaque parcours conçues en staging ; A08 relecture distincte non confirmée. CP00 A préparée rapportée, base clonable non validée. D02 V1 / D03 V2 cours/TP/conducteur OK rapportés sans sorties ni temps détaillés. CHECK CP01 réel ouvert ; R04 et autres R/T aux CP concernés. |
 
 ## Gardes / travaux distincts
+
+- Kit VM Support : CHECK CP00 et PREP CP00 existants, CHECK CP01 simulé mais non validé en VM ; CHECK CP02/CP03, PREP NFS et aides REPAIR/RESTORE ciblées à examiner selon les besoins. Aucun de ces outils manquants n'est déclaré réalisé.
 
 - Suivre le [gabarit D04](docs/pedagogy/GABARIT_SUPPORT_APPRENANT.md) et le [contrat oral](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md) ; recetter chaque TP, ne pas inventer durées ou preuves. Garder cadre SORIA, IDs, routes et simulateurs ; dev/staging ciblé, main gelé.
 - Préserver VM B, CloudShop, NFS, cibles historiques et modèle approuvé. Pas de purge ni nouvelle remise à zéro ; retour CP00/clone après sauvegarde preuves et validation.
