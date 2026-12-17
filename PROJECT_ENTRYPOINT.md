@@ -6,7 +6,7 @@
 1. Ouvrir ce fichier sur la branche principale actuelle du dépôt technique ; relever le SHA de la tête. Lire [PROJECT_RULES.md](PROJECT_RULES.md), autorité normative, puis [HANDOFF.md](HANDOFF.md), seule reprise immédiate.
 2. Lire [ROADMAP.md](ROADMAP.md) pour les jalons et [registre des décisions](docs/governance/DECISION_REGISTER.md) pour les décisions impliquées. Consulter seulement les autorités spécialisées nécessaires à la tâche, selon le tableau ci-dessous. Utiliser une même révision des documents lorsque possible.
 3. Vérifier la dernière demande du formateur, le périmètre autorisé, les dépendances, les décisions récentes et les preuves existantes. En cas d'ambiguïté ou de conflit non résolu, demander un arbitrage **avant** une action contradictoire, destructive ou hors périmètre. Ne pas inventer d'état ou de règle. Si les sources ne peuvent pas être relues, signaler le blocage ; ne pas engager de nouvelle décision, conception, modification ni clôture comme si elles avaient été vérifiées.
-4. Si la tâche implique SORIA, lire les autorités site project-control, contrôler le SHA et les CI de dev, conserver main gelé ; suivre les règles de publication. Les analyses de documents et conducteurs privés ne constituent pas une modification SORIA.
+4. Si la tâche implique SORIA, lire les autorités site project-control, contrôler les SHA de dev et main, les CI et les règles de publication ; appliquer PED-018 pour la réconciliation et l’atelier Build, sans force push ni publication non approuvée. Les analyses de documents et conducteurs privés ne constituent pas une modification SORIA.
 
 | Nature de la tâche | Documents spécialisés à ouvrir |
 |---|---|

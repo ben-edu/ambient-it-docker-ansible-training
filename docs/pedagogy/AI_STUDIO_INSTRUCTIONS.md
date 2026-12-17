@@ -70,7 +70,7 @@ Préserve les routes, les identifiants des leçons, la navigation, la progressio
 
 Limite les modifications à la demande en cours. Si une évolution plus large apporte un bénéfice important, propose-la avant de l'appliquer.
 
-Le développement doit rester compatible avec GitHub et le processus CI/CD Jenkins existant. Ne publie jamais directement en production.
+Le développement doit rester compatible avec GitHub et le processus CI/CD Jenkins existant. Après confirmation de la synchronisation des branches, utilise la version actuelle de `main` comme base de travail. Prépare les modifications demandées, vérifie le diff et les tests, puis synchronise par un push Git normal uniquement lorsque le formateur a validé les changements et autorisé leur publication. Jenkins gère la validation et le déploiement ; ne remplace jamais l’historique Git par un force push. Avant cette confirmation, conserve les changements dans l’aperçu sans les pousser.
 
 ## Périmètre actuel
 
