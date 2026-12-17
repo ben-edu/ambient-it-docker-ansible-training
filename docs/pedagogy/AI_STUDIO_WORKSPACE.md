@@ -4,7 +4,7 @@ Décision formateur du 17/12/2026. Atelier auxiliaire du projet Ambient IT — D
 
 ## Mission et non-dépendance
 
-Réutiliser les références approuvées et réduire la préparation répétitive des dossiers de conception. Google AI Studio Build est une voie proposée, non exclusive : ChatGPT, IDE, scripts et développement direct demeurent équivalents. Le contenu apprenant et les conducteurs restent modifiables sans accès à Gemini. Un quota épuisé ne suspend pas la fabrication de contenu. Aucun paiement, abonnement, clé ou appel IA runtime nécessaire au travail de référence. Les fonctionnalités de l'atelier ne sont pas un nouveau service SORIA public : pas de publication, d'accès participant ni de déploiement.
+Réutiliser les références approuvées et réduire la préparation répétitive des dossiers de conception. Google AI Studio Build est une voie proposée, non exclusive : ChatGPT, IDE, scripts et développement direct demeurent équivalents. Le contenu apprenant et les conducteurs restent modifiables sans accès à Gemini. Un quota épuisé ne suspend pas la fabrication de contenu. Aucun paiement, abonnement, clé ou appel IA runtime nécessaire au travail de référence. PED-015 ajoute une voie de conception via Gemini API et Jenkins, facultative et distincte du runtime. Les fonctionnalités de l'atelier ne sont pas un nouveau service SORIA public : pas de publication, d'accès participant ni de déploiement.
 
 ## Sources et compartiments
 
@@ -46,6 +46,24 @@ Réutiliser les références approuvées et réduire la préparation répétitiv
 - [ ] Formateur confirme le projet privé et son usage ; finaliser l'import manquant, puis reprendre la validation du kit VM.
 
 Documentation officielle produit : [Google AI Studio Build](https://ai.google.dev/gemini-api/docs/aistudio-build-mode). Les capacités précises, quotas et modalités d'import/export sont à vérifier au moment de l'usage.
+
+## Automatisation standard via Jenkins — PED-015
+
+Décision du formateur 17/12/2026 : compléter l'atelier Build par une intégration API normalisée, orchestrée par Jenkins ; ajouter un essai des Managed Agents. Le dernier échange D06 dans Build affiche une erreur de quota, ce qui explique l'arrêt de cette génération, pas nécessairement le blocage Loading code ou les téléchargements ZIP. Le tableau de limites du projet API par défaut indique Free Tier et des plafonds selon modèle ; aucun appel API réel n'a vérifié la disponibilité. Une limite Build ne démontre ni l'absence ni la disponibilité d'un quota API. Le formateur indique ne pas disposer de token AI Studio : distinguer la clé d'authentification des tokens de consommation.
+
+Architecture cible : brief formateur/ChatGPT → Jenkins dédié → adaptateurs Gemini Developer API / Managed Agents → artefacts candidats et contrôles → revue humaine → intégration normale GitHub/CI SORIA. Google AI Studio Build (interface, export ou Git isolé) reste complémentaire ; pas d'API publique de pilotage de ses projets Build identifiée. Aucun couplage runtime ou production.
+
+| Étape | Travail restant / critère de sortie |
+|---|---|
+| 1 — connexion | Créer une clé d'autorisation Gemini dédiée à un projet SORIA Free Tier (sans activer la facturation). Le formateur saisit la clé directement dans Jenkins Credentials, Secret text `soria-gemini-api-key` à portée du dossier isolé. Tester une requête synthétique minimale sur un modèle réellement disponible, sans contexte métier privé ; archiver statut, modèle, consommation et heure sans secret. Distinguer authentification 401/403, quota 429, indisponibilité transitoire et réussite. Si pas de clé ou quota : arrêter les appels, poursuivre hors API. |
+| 2 — pipeline | Créer `soria-ai-design` séparé du CI/CD SORIA existant, agent isolé sans secrets de déploiement ; interface de tâches paramétrée, adaptateur fournisseur, mock/dry-run sans clé, timeout, limites d'appels et de sortie, logs expurgés, archivage restreint. Pas de commande arbitraire issue du modèle ni de déclenchement production. Accès Jenkins API/GitHub limités au lot, pas de jeton admin. |
+| 3 — Managed Agents | Évaluer Antigravity Managed Agents (Preview) et Interactions API : workspace sandbox, instructions/skills propres à SORIA, lecture/écriture de fichiers et outils autorisés, récupération des artefacts. Comparer à l'API simple et aux références Build D04/D05 sur une petite tâche synthétique ; mesurer qualité, format, limites, coût potentiel, disponibilité Free Tier et confidentialité. Pas de service payant ni d'agent autonome sur infra réelle. |
+| 4 — contexte | Brief versionné par lot, SHA de référence, règles/gabarit apprenant, sources exactes, critères ; compartiment formateur séparé, transmission externe conditionnée aux règles de confidentialité et conditions Google. GitHub reste la source de vérité. Contrôle de modification des seuls fichiers autorisés, dépendances et chemins, validation sur environnement sans secrets. |
+| 5 — cycle complet | Générer/relire support apprenant et conducteur privé, lint/build/tests, accessibilité et rendu visuel, contrôle pédagogique et technique, diagnostic borné des échecs, rapport et ZIP/patch portable + manifeste SHA. Les tests de TP réels restent distincts et exigent autorisation. Revue humaine avant merge dans dev/staging ; aucune publication automatique sur main. Vérifier également l'export/reprise Build et le repli ChatGPT/local. |
+
+Documenter les limites RPM/TPM/RPD par projet et modèle ; une nouvelle clé du même projet ne rétablit pas les quotas. Ne pas chercher à les contourner, ne pas multiplier les retries 429. Aucun engagement de dépense : si une fonction impose la facturation, suspendre et demander décision. Documentation officielle : [clés Gemini](https://aistudio.google.com/docs/api-key), [quotas](https://aistudio.google.com/docs/rate-limits), [Managed Agents / démarrage](https://aistudio.google.com/docs/get-started), [Jenkins Credentials](https://www.jenkins.io/doc/book/security/credentials/), [Jenkins Remote API](https://www.jenkins.io/doc/book/using/remote-access-api/).
+
+Les étapes sont approuvées comme programme de travail, non comme résultats acquis. Au 17/12 aucune clé SORIA créée ni pipeline ni test API/agent effectué ; priorité au test minimal. Ne pas attendre indéfiniment le quota pour reprendre le contenu.
 
 ## Backlog IA dans SORIA
 
