@@ -1,6 +1,6 @@
 # Registre des décisions — index de traçabilité
 
-Mise à jour : 16/12/2026. Ce registre n'est pas une autorité de règles parallèle : les textes normatifs figurent dans [PROJECT_RULES](../../PROJECT_RULES.md) et les documents spécialisés. [HANDOFF](../../HANDOFF.md) seul porte la reprise. Reconstitution des choix déjà documentés à partir de la [révision complète précédente](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/PROJECT_RULES.md) et de son [HANDOFF](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md). Les identifiants ci-dessous servent à la traçabilité ; ils n'ajoutent pas de nouvelles autorisations.
+Mise à jour : 17/12/2026. Ce registre n'est pas une autorité de règles parallèle : les textes normatifs figurent dans [PROJECT_RULES](../../PROJECT_RULES.md) et les documents spécialisés. [HANDOFF](../../HANDOFF.md) seul porte la reprise. Reconstitution des choix déjà documentés à partir de la [révision complète précédente](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/PROJECT_RULES.md) et de son [HANDOFF](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md). Les identifiants ci-dessous servent à la traçabilité ; ils n'ajoutent pas de nouvelles autorisations.
 
 | ID | Date | Statut | Décision / portée | Remplacement ou limite | Autorité / trace |
 |---|---|---|---|---|---|
@@ -28,6 +28,8 @@ Mise à jour : 16/12/2026. Ce registre n'est pas une autorité de règles parall
 | PED-012 | 16/12/2026 | REMPLACÉE | Proposition D04 : justifier la prose et remplacer le schéma Build Context, aperçu préalable | Remplacée par PED-013 : schéma initial conservé, Justify seulement au backlog final ; aucune intégration autorisée ni réalisée. | [journal](RECETTE_LOG.md) |
 
 | PED-013 | 16/12/2026 | ACTIVE | Conserver la première conception D04, annuler le changement Build Context et reporter Justify des paragraphes D04 à la toute dernière finition graphique ; reprendre D05 | Remplace PED-012, complète PED-010/PED-011 ; aucun changement D04 maintenant, aucune priorité ni norme de justification globale. D05 transmis le 17/12 ; intégration isolée suivant PED-011. | [PROJECT_RULES](../../PROJECT_RULES.md), [ROADMAP](../../ROADMAP.md), [journal](RECETTE_LOG.md) |
+
+| PED-014 | 17/12/2026 | ACTIVE | Priorité immédiate : atelier permanent privé SORIA via Google AI Studio pour aider la conception des supports du projet existant, réunir D04/D05 et les conducteurs disponibles ; conserver une voie directe ChatGPT/local, sans dépendance exclusive. Orientations IA pédagogique futures approuvées au backlog. | Complète PED-010/011/013 ; suspend temporairement reprise VM puis D06, ne change pas la couverture ni la succession D06–D08 puis D01–D03. Aucun runtime IA, frais, publication ou restructuration site autorisés maintenant. | [protocole atelier](../pedagogy/AI_STUDIO_WORKSPACE.md), [PROJECT_RULES](../../PROJECT_RULES.md), [ROADMAP](../../ROADMAP.md) |
 
 ## Mise à jour
 
