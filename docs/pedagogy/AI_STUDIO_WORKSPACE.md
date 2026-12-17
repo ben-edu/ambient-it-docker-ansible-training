@@ -27,6 +27,12 @@ Réutiliser les références approuvées et réduire la préparation répétitiv
 5. Intégration par le workflow SORIA existant : revue humaine, contrôles exacts, CI et staging, approbation formateur, mise à jour des preuves et des autorités. Aucune publication production automatique. GitHub, Jenkins, Astro et l'architecture API existante ne sont pas remplacés.
 6. Repli immédiat : reprendre le dernier export versionné et le même manifeste/contrat de tâche dans ChatGPT ou localement ; livrer la même forme de code et preuves. Ne pas recommencer ni changer de gabarit parce que le quota est épuisé.
 
+## Base portable livrée le 17/12/2026
+
+- `SORIA_Atelier_Conception_Permanent.zip` : archive privée sauvegardée dans les fichiers du projet, 79 entrées ; sources intégrées D04/D05 complètes, SHA Git vérifiés 45/45, contrats, manifeste, brief réutilisable, prévisualisation Vite autonome candidate, D02 V1 et D03 V2 privés séparés. D04/D05 finaux manquants. Vérification ZIP et séparation des dossiers OK ; build/lint/test non exécutés faute de dépendances npm locales (cache indisponible). Les sources intégrées restent celles du dev `d965bf78fa827502f12d0a32c12ec43ed32ef8e3` déjà validé CI/staging ; cela ne valide pas le nouveau wrapper.
+- `SORIA_AI_Studio_Bootstrap.txt` : dossier texte de démarrage (références apprenant, règles et fichiers source, sans conducteurs privés). Préférer import exact ; si reconstitution via texte, vérifier l'export contre les sources. Ce n'est pas un import effectué.
+- Google AI Studio : écran de connexion observé ; projet privé non encore créé/importé. Demander connexion formateur, puis vérifier présence des références et export, ne pas lier dev/main ni partager. Les scripts finaux D04/D05 sont attendus. Aucun développement d'une leçon nouvelle ni modification de la VM/site.
+
 ## Acceptation de la mise en place
 
 - [ ] Références D04 et D05 réellement importées dans l'atelier privé et comparables aux versions approuvées.

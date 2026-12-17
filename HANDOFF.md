@@ -4,13 +4,13 @@
 
 ## Point de reprise immédiat
 
-**PED-014 — mettre en place l'atelier permanent privé SORIA dans Google AI Studio, outil facultatif de conception du projet existant.** Réunir les références D04/D05 exactes, règles actives, conducteurs privés réellement disponibles ; rendre export et reprise par ChatGPT/local reproductibles. Ne pas modifier/deployer le site, créer d'API IA, engager de frais ni intervenir sur VM. Après vérification de l'atelier : reprendre CHECK VM réel sans mutation, puis D06 sur instruction. D05 reste déclaré terminé. [Protocole atelier](docs/pedagogy/AI_STUDIO_WORKSPACE.md).
+**PED-014 — mettre en place l'atelier permanent privé SORIA dans Google AI Studio, outil facultatif de conception du projet existant.** Base portable préparée (45 fichiers Git exacts D04/D05 et contrats, D02/D03 privés séparés, bootstrap texte). Prochain geste : connexion au compte AI Studio puis import privé et vérification. Versions finales des conducteurs D04/D05 à récupérer. Ne pas modifier/deployer le site, créer d'API IA, engager de frais ni intervenir sur VM. Après vérification de l'atelier : reprendre CHECK VM réel sans mutation, puis D06 sur instruction. D05 reste déclaré terminé. [Protocole atelier](docs/pedagogy/AI_STUDIO_WORKSPACE.md).
 
 ## État courant
 
 | Élément | État vérifié / limite |
 |---|---|
-| PED-014 / atelier | Décision approuvée le 17/12 ; préparation et import privé à vérifier, pas de nouveau projet autonome. IA runtime future au backlog, aucun changement site. |
+| PED-014 / atelier | Décision 17/12 ; ZIP privé et bootstrap enregistrés, 45 blobs vérifiés ; build non exécuté (cache npm absent). Connexion Google requise ; import non réalisé, pas de projet autonome. IA runtime future au backlog, aucun changement site. |
 | Priorité PED-011 | D05 terminé ; D06 → D07 → D08 après l'atelier et la validation kit, une leçon après l'autre ; refonte des anciennes leçons D01–D03 conservée au backlog après D08 ; Justify des paragraphes D04 reporté à la toute dernière finition graphique, aucune modification maintenant (PED-013). |
 | D04 | Export Google validé fond/forme (PED-010), dev 68c1f80953e893a4a8bb68366cc67dc2fe34a0c0, Jenkins #407 et trois Actions success ; staging contrôlé, fidélité confirmée. TP et commandes réussis selon validation pratique formateur du 16/12 ; sorties détaillées, versions, critères CP02/T02 et temps non transmis, pas de PASS intégral documenté. Alignement conducteur V2 privé en attente (prompt remis précédemment), aucune validation de celui-ci ; passage à D05 autorisé. |
 | D05 / CP03 | ZIP reçu et intégré (PR #99, head 8d6ab78c, dev d965bf78). Jenkins dev #408 success, staging SHA exact et rendu hydraté contrôlés. R03 : création fichier neuf bind RW et contrôle hôte ajoutés ; R08 : contrôle préalable NFS et référence PREP formateur explicitement distincts. D05 déclaré terminé, tests effectués selon le formateur le 17/12 ; sorties détaillées CP03/R03/R08 et preuve spécifique PREP NFS non transmises. Ne pas imposer de rejeu du cours. Le 17/12, le formateur confirme que le Script Formateur D05 a été créé avec Google AI Studio et approuvé (première déclaration le 16/12) ; fichier/version exacte, alignement source, tests et temps non communiqués. Aucun contenu privé publié. Support web D05 accepté comme terminé par le formateur. |
@@ -18,7 +18,7 @@
 
 ## Gardes / travaux distincts
 
-- Kit VM Support : CHECK CP00/CP02/CP03 renforcés, REPAIR registre avec contrôles, RESTORE A/B local candidats. CI 17/12 : syntaxe 10 fichiers et 42 simulations CP00–CP03 réussies, contrôle documentaire OK (voir inventaire). PREP NFS plan et procédure manuelle, autres RESTORE manuels. Validation réelle VM et PREP à froid ouvertes, temporairement reportées pendant l'atelier ; pas d'action mutatrice avant validation. Voir inventaire du kit.
+- Kit VM Support : CHECK/REPAIR/RESTORE candidats ; CI 17/12 : 10 vérifications Bash, 42 simulations OK. PREP NFS plan et procédure manuelle, autres RESTORE manuels. Validation réelle VM et PREP à froid ouvertes, temporairement reportées pendant l'atelier ; pas d'action mutatrice avant validation. Voir inventaire du kit.
 
 - Suivre le [gabarit D04](docs/pedagogy/GABARIT_SUPPORT_APPRENANT.md) et le [contrat oral](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md) ; recetter chaque TP, ne pas inventer durées ou preuves. Garder cadre SORIA, IDs, routes et simulateurs ; dev/staging ciblé, main gelé.
 - Préserver VM B, CloudShop, NFS, cibles historiques et modèle approuvé. Pas de purge ni nouvelle remise à zéro ; retour CP00/clone après sauvegarde preuves et validation.
