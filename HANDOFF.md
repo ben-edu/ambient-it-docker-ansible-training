@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**PED-018 — finaliser la reprise de Build.** Fusion `2867e49d0f35d76ca7d5dfe9f8f068e265638903` ([PR #100](https://github.com/ben-edu/soria-academie-web/pull/100)), historiques, FSRM, brouillons et prévisualisations préservés. Jenkins dev #409 ERROR après déploiement ; preuve HTTPS Lot 6 rejouée PASS, #410 success. Accord exact du formateur, main fast-forward ; branches identiques. Jenkins main #15 success ; SHA servi exact et huit leçons sans doublon contrôlés. QA navigateur main à confirmer. Prochaine étape AI Studio Settings > GitHub : Pull si liaison normale, sinon nouvel import du même dépôt main, Link repository uniquement sans écrasement ; remplacer les consignes, examiner diff de migration et aperçu. Jamais de Force push/ZIP courant. Confirmer suppression job IA Jenkins. D06 sur instruction ; kit VM en parallèle.
+**PED-018 — nettoyage SORIA avant reprise de Build.** Fusion `2867e49d0f35d76ca7d5dfe9f8f068e265638903` : main/dev alignés, Jenkins dev #410/main #15 et trois Actions main success ; 8 cours publics vérifiés. Audit 36 branches : 34 à supprimer, 25 tips non ancêtres à archiver en tags `archive/branches-2026-12-17/*`, PR #94 ouverte (Ansible V2). Script exact `soria-branch-cleanup.sh` préparé/testé sur dépôt fictif ; exécuter dans clone authentifié, vérifier tags et refs, clôturer PR résiduelle. Puis archive journaux utiles et stratégie orphaned/scan Jenkins, préserver main/dev et credentials. Aucune suppression encore effectuée. Build : après nettoyage, réimporter même dépôt main (Pull absent selon formateur), liaison normale sans force push, consignes révisées ; D06 ensuite, kit VM en parallèle.
 
 ## État courant
 
