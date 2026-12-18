@@ -1,6 +1,6 @@
 # Journal de recette et des livraisons
 
-Mise à jour : 17/12/2026. Registre factuel daté **non prescriptif** ; pas de commandes de reprise. [HANDOFF](../../HANDOFF.md) seul porte la prochaine action. Les résultats rapportés, preuves observées, tests simulés et sorties non reçues restent distincts. Aucune durée inventée, aucun contenu privé du conducteur. Les anciens journaux intégraux restent accessibles aux SHA épinglés ci-dessous.
+Mise à jour : 18/12/2026. Registre factuel daté **non prescriptif** ; pas de commandes de reprise. [HANDOFF](../../HANDOFF.md) seul porte la prochaine action. Les résultats rapportés, preuves observées, tests simulés et sorties non reçues restent distincts. Aucune durée inventée, aucun contenu privé du conducteur. Les anciens journaux intégraux restent accessibles aux SHA épinglés ci-dessous.
 
 ## Index des preuves et livraisons
 
@@ -79,6 +79,8 @@ Mise à jour : 17/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 | 17/12 — PED-019, défaut confirmé et script disponible via Git | Le formateur configure dev ; git ls-remote et API GitHub confirment dev au SHA 2867e49d. Les 36 tips correspondent toujours au manifeste audité, aucun changement site/CI. Script daté disponible dans le dépôt technique pour récupération depuis mgmt-automation, sans toucher au clone site ; aucune suppression distante encore confirmée. | [script](../../tools/maintenance/2026-12-17/soria-branch-cleanup.sh) |
 
 | 17/12 — PED-019, nettoyage GitHub vérifié | Exécution rapportée par formateur ; API GitHub confirme uniquement dev/main au SHA 2867e49d, 25 tags d’archive, défaut dev, aucune PR ouverte. Jenkins : scan multibranch et conservation des journaux utiles avant retrait des orphelins à contrôler ; ceci ne bloque pas le réimport depuis dev. Aucune modification du site ni de son CI. | [atelier](../pedagogy/AI_STUDIO_WORKSPACE.md), [branches](https://github.com/ben-edu/soria-academie-web/branches) |
+
+| 18/12 — Build Docker D01–D08 et page matière, PED-020 | D06 push dev 2231ccac, parent 2867e49d ; trois Actions success. Lot D07/D08/D01–03 et matière consolidé dev 1f0dd6e0fcc1623b2c2e1d5983cbc9b8407c9b32, parent 2231ccac, Repository validation et BTS publication QA success. Les deux synchronisations manuelles du formateur via Build ont conservé l’ascendance, malgré le libellé Force push ; main 2867e49d inchangé. Huit sources canoniques observées ; formateur rapporte publication staging et approuve les contenus Docker. Aucun nouveau test VM ou preuve de durée déduit de cette approbation ; conducteur et kit ouverts, promotion séparée. Parcours TP D02–D08, D01 théorie. Demande suivante : refonte intro IaC commune non numérotée, tous les visuels conservés et teintes SORIA, page matière séparant Ansible/Terraform ; A01–A08 ensuite, Terraform différé. | [dev](https://github.com/ben-edu/soria-academie-web/commit/1f0dd6e0fcc1623b2c2e1d5983cbc9b8407c9b32), [IAC_ROADMAP](../pedagogy/IAC_ROADMAP.md) |
 
 ## Archives immuables antérieures
 
