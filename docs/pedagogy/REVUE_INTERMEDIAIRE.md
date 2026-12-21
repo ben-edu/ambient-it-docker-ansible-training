@@ -102,7 +102,7 @@ Après CP11 : corriger et retester écarts, vérifier kit support séparément, 
 
 **PED-026 :** budget 630 min par parcours ; les repères A01–A08 et CP/R/T servent au contrôle de couverture, pas à imposer huit pages. Recalculer après recentrage, préserver toutes les exigences et preuves, y compris inventaire par défaut, Vault/fichier de mot de passe, blocs d'erreurs et build d'image. Les temps ci-dessus sont historiques et non mesurés.
 
-**PED-022 :** le formateur confirme la validation de la nouvelle version Docker sur staging et des TP Docker ; ces deux jalons sont achevés, sans rejeu imposé. Les lignes R/T/CP conservent leurs limites de pièces, durées et preuves détaillées ; ne pas inventer PASS ou temps, ne pas confondre avec recette du kit/PREP/clonage. Revue et recette Ansible A01–A08 désormais prioritaires ; conducteurs et reste du kit après validation des deux parcours ; exception CP07 manuelle puis outils selon PED-027.
+**PED-022 :** le formateur confirme la validation de la nouvelle version Docker sur staging et des TP Docker ; ces deux jalons sont achevés, sans rejeu imposé. Les lignes R/T/CP conservent leurs limites de pièces, durées et preuves détaillées ; ne pas inventer PASS ou temps, ne pas confondre avec recette du kit/PREP/clonage. Revue et recette Ansible A01–A08 désormais prioritaires ; conducteurs et reste du kit après validation des deux parcours ; exception CP07 manuelle achevée selon PED-027 ; outils au backlog sur instruction séparée, revue prioritaire (PED-028).
 
 | Correctifs | État / preuve |
 |---|---|
