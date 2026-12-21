@@ -1,6 +1,6 @@
 # Registre des décisions — index de traçabilité
 
-Mise à jour : 17/12/2026. Ce registre n'est pas une autorité de règles parallèle : les textes normatifs figurent dans [PROJECT_RULES](../../PROJECT_RULES.md) et les documents spécialisés. [HANDOFF](../../HANDOFF.md) seul porte la reprise. Reconstitution des choix déjà documentés à partir de la [révision complète précédente](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/PROJECT_RULES.md) et de son [HANDOFF](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md). Les identifiants ci-dessous servent à la traçabilité ; ils n'ajoutent pas de nouvelles autorisations.
+Mise à jour : 21/12/2026. Ce registre n'est pas une autorité de règles parallèle : les textes normatifs figurent dans [PROJECT_RULES](../../PROJECT_RULES.md) et les documents spécialisés. [HANDOFF](../../HANDOFF.md) seul porte la reprise. Reconstitution des choix déjà documentés à partir de la [révision complète précédente](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/PROJECT_RULES.md) et de son [HANDOFF](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md). Les identifiants ci-dessous servent à la traçabilité ; ils n'ajoutent pas de nouvelles autorisations.
 
 | ID | Date | Statut | Décision / portée | Remplacement ou limite | Autorité / trace |
 |---|---|---|---|---|---|
@@ -40,6 +40,8 @@ Mise à jour : 17/12/2026. Ce registre n'est pas une autorité de règles parall
 | PED-019 | 17/12/2026 | ACTIVE | Dev branche par défaut et source/cible de Google AI Studio ; main réservé à la production. | Réimport après nettoyage et confirmation du défaut dev ; liaison normale après revue, aucune modification CI/Jenkinsfile, pas de force push ; promotion main distincte après accord exact. Défaut dev et nettoyage GitHub confirmés ; scan/orphelins Jenkins et liaison Build encore à vérifier. | [PROJECT_RULES](../../PROJECT_RULES.md), [atelier](../pedagogy/AI_STUDIO_WORKSPACE.md), [consignes](../pedagogy/AI_STUDIO_INSTRUCTIONS.md) |
 
 | PED-020 | 18/12/2026 | ACTIVE | Supports Docker approuvés ; conserver travaux de recette, conducteurs, finition et promotion ; prioriser IaC/Ansible. | Introduction commune non numérotée, visuels V3 préservés et couleurs SORIA ; page matière avec parcours séparés, accès direct en haut. Ansible 1–8 ensuite sur instruction ; Terraform/intégration différés, routes et publication préservées. | [PROJECT_RULES](../../PROJECT_RULES.md), [IAC_ROADMAP](../pedagogy/IAC_ROADMAP.md), [ROADMAP](../../ROADMAP.md) |
+
+| PED-021 | 21/12/2026 | ACTIVE | Synchroniser les révisions D05–D08 et les compléments inter-matières déjà intégrés ; progression affinée, commandes distinctes, détails repliables, visuels et références canoniques. | Complète PED-010/017/020 ; développement direct pour ce lot, AI Studio reste optionnel selon PED-014/016/019. Ne pas recréer les cours, ni publier, ni commencer les conducteurs ; recette et revue de la nouvelle version distinctes. | [PROJECT_RULES](../../PROJECT_RULES.md), [gabarit](../pedagogy/GABARIT_SUPPORT_APPRENANT.md), [matrice](../pedagogy/SUPPORT_PARTICIPANT.md) |
 
 ## Mise à jour
 

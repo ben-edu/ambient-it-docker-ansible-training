@@ -98,19 +98,19 @@ Voir [VM Support](../architecture/VM_SUPPORT.md). Ces critères sont attendus, n
 
 Après CP11 : corriger et retester écarts, vérifier kit support séparément, sauvegarder preuves, retour CP00 avec kit validé, contrôle clone selon Pascal. Consolider couverture/temps/QCM et conducteur privé final ; V1 testées pendant recette.
 
-## Suivi actif au 16/12/2026
+## Suivi actif au 21/12/2026
 
 | Correctifs | État / preuve |
 |---|---|
 | R01, R02 | Intégrés SORIA dev b3192e518d775cc739ce9dda3cec9cad5cc244f6 ; Jenkins et deux Actions success, relecture exacte/diff vérifiés. D02 réussite rapportée, pas de sortie/timing complet. |
-| R03, R08 | Intégration pédagogique R03/R08 publiée sur staging (PR #99, Jenkins #408, SHA exact contrôlé) ; D05 déclaré terminé et testé le 17/12 ; preuves détaillées R03/CP03 non transmises, PREP R08 à compléter/vérifier séparément comme outil formateur. |
+| R03, R08 | Intégration pédagogique R03/R08 publiée sur staging (PR #99, Jenkins #408, SHA exact contrôlé) ; D05 déclaré terminé et testé le 17/12 pour l'ancienne version ; nouvelle révision au 21/12 : extraits d'observations R03 (fichier neuf RW et preuve hôte) et R08 (partage NFS, RO/root_squash, persistance) dans les sources. Preuves intégrales CP03 à froid et PREP R08 toujours ouvertes. |
 | R04 | Ouvert, avant CP04. |
 | R05, R06 | Ouverts, avant CP06/CP07 respectivement. |
 | R07, R09 | Ouverts, avant CP10/CP11 respectivement. |
 | T01 | Diagnostic A/B rapporté, préparation A avec réserves de preuve (voir kit). |
 | T02 | Révisions web antérieures non validées pédagogiquement, aperçu V3 non validé, Design Kit Google livré puis refonte directe transitoire. Export Google reçu et fond/forme approuvés par le formateur (PED-010) : nouveau gabarit apprenant, intégration D04 68c1f809 (PR #98, staging #407, contrôles techniques réussis ; conformité du rendu publié au modèle Google confirmée par le formateur). Le 16/12, formateur confirme réussite des manipulations et commandes D04 ; validation pratique rapportée, détails T02/CP02 (sorties, versions, durée, étapes distinctes) non reçus, aucun PASS intégral documenté. Conducteur V1 privé non révisé ; passage D05 autorisé (PED-011). |
-| T03–T07 | Contrôles à effectuer aux CP concernés, pas de FAIL/PASS anticipé. |
-| T08 | À vérifier en continu, simplification sans affaiblissement des protections ni preuves. |
+| T03–T07 | D06–D08 révisés au 21/12 ; D06 fichiers conservés pour Compose (8083→8084), D07 restart vs up puis volume persistant, D08 port 8085 et données PostgreSQL préservées. Extraits observés dans les sources, pas de PASS intégral ni durée ; contrôler T03 et T04–T07 aux CP concernés. |
+| T08 | PED-021 : nouvelles révisions segmentent actions, preuves et détails repliables, sans affaiblir les protections ; vérifier à la recette. Voir [matrice actualisée](SUPPORT_PARTICIPANT.md#références-canoniques-et-continuité-inter-matières--2112) et journal du 21/12. |
 
 L'état courant et la prochaine action sont dans [HANDOFF](../../HANDOFF.md). Les observations et preuves datées sont dans le [journal](../governance/RECETTE_LOG.md). Couverture majoritaire, recette réelle et conformité finale ouvertes. Correctif IaC différé selon [IAC_ROADMAP](IAC_ROADMAP.md), sans bloquer la recette et sur instruction. Maintenir main SORIA gelé.
 
