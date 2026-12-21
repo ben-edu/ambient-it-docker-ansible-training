@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**PED-025 — Ansible (1/8), prochaine micro-séquence : définir et valider le scénario fil rouge.** Ping local réussi (SUCCESS, pong, changed:false, /usr/bin/python3.12). Le formateur approuve l'introduction des modules essentiels au fil d'un scénario complet expliqué et illustré, sans TP manuel redondant ; autres modules dans un repère final besoin→module. Proposition de continuité SORIA Boutique, HAProxy + deux Nginx déjà étudiés D06/D07, puis cibles SSH et automatisation Docker distincte A08. Présenter l'objectif, les schémas de flux HTTP/administration et la progression sans anticiper les TP aval, fixer avec le formateur la première action locale via file. Attendre validation du scénario détaillé avant manipulation ; pas de changement web. [Dossier évolutif](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) et [plan IaC](docs/pedagogy/IAC_ROADMAP.md).
+**PED-026 — Ansible, première action locale : module file.** Ping local réussi ; méthode fil rouge approuvée PED-025, progression autorisée par le formateur. Nouveau cadre : 1,5 jour Docker / 1,5 jour Ansible (630 min chacun), socle essentiel et catalogue, aucun nombre de pages imposé ; avancé éventuel différé. SORIA Boutique : HAProxy/deux Nginx puis automatisation Docker distincte. Préparer répertoire privé destiné aux futurs inventaires/configurations : vérifier absence d'objet `~/ansible-soria-lab` (si existe s'arrêter), puis `ansible -i localhost, localhost -c local -m ansible.builtin.file -a "path='$HOME/ansible-soria-lab' state=directory mode=0700"`. **Attendre la sortie du formateur et l'interpréter** (aucune exécution nouvelle attestée). Adapter ensuite A02 à ce dossier vide sans collision lors de sa revue ; aucun changement web autorisé. [Dossier](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) · [plan IaC](docs/pedagogy/IAC_ROADMAP.md).
 
 ## État courant
 
@@ -21,7 +21,7 @@
 
 - Préserver VM B, CloudShop, NFS, cibles historiques ; interventions VM ciblées et autorisées uniquement. Sauvegarder preuves avant retour CP00/clone. Distinguer preuves, validation formateur et tests.
 - PED-024 : futur cours bibliothèques/dépendances au backlog non prioritaire, matière Programming envisagée à arbitrer ultérieurement ; aucune création ni modification du site autorisée.
-- Gabarit, commandes simples, résultats interprétés et liens canoniques ; contenu web complet ; Terraform/intégration, promotion et finitions séparés. Pas de nouveau conducteur ou script de support pendant la revue, sauf protection indispensable autorisée.
+- Gabarit, commandes simples, résultats interprétés et liens canoniques ; contenu suffisant pour catalogue/TP ; granularité Ansible libre selon PED-026 ; Terraform/intégration, promotion et finitions séparés. Pas de nouveau conducteur ou script de support pendant la revue, sauf protection indispensable autorisée.
 
 ## Références de reprise
 

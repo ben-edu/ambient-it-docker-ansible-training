@@ -26,7 +26,7 @@ Mise à jour : 21/12/2026. Autorité [PROJECT_RULES](PROJECT_RULES.md) ; point d
 
 **Priorité formateur (PED-022, 21/12) :** Docker staging et TP terminés selon confirmation ; commencer Ansible, A01 puis A02–A08, par apprentissage guidé du formateur, micro-séquence par micro-séquence, revue et recette ; le [dossier de refonte Ansible](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) rassemble les retours avant refonte en fin de leçon si utile (PED-023). ChatGPT et AI Studio selon lots ; pull AI Studio par le formateur. Voir [HANDOFF](HANDOFF.md) pour l'unique reprise.
 
-1. Revue/recette Ansible 01–08 et validation formateur, préserver introduction commune, structure matière, routes, IDs, profils, catalogue et modèle central. Corriger les écarts réellement constatés. Aucun Terraform.
+1. Revue/recette Ansible (repères 01–08 existants, regroupement possible PED-026) et validation formateur, préserver introduction commune, structure matière, routes, IDs, profils, catalogue et modèle central. Corriger les écarts réellement constatés. Aucun Terraform.
 2. Après validation des deux parcours : achever, tester, valider le kit VM Support, PREP et outils CHECK/REPAIR/RESTORE, conserver preuves, préparer CP00 et contrôle du clone avec Pascal selon les gardes. Les protections indispensables au TP peuvent être traitées avant avec autorisation.
 3. Après validation Docker ET Ansible, sur instruction : reconstruire les conducteurs privés, préférence AI Studio depuis zéro (à confirmer), alignement aux sources exactes, français oral simple, choix/sauts et temps. Récupération du vrai HTML D04 si utile, garder D05 ancien et toutes références privées ; pas de production de nouveaux scripts maintenant.
 4. Consolider temps 1260 min, ratio 40/60, QCM final, preuves et couverture catalogue ; finitions graphiques séparées.
@@ -37,7 +37,9 @@ Mise à jour : 21/12/2026. Autorité [PROJECT_RULES](PROJECT_RULES.md) ; point d
 
 **Backlog pédagogique non prioritaire (PED-024, 21/12/2026) :** concevoir ultérieurement un cours transversal « Bibliothèques et dépendances logicielles » (bibliothèques, dépendances, versions, conflits, gestionnaires de paquets, isolation des environnements), à partir du besoin apparu dans A01. Le formateur envisage une matière SORIA « Programming » à créer et enrichir progressivement ; son nom, sa structure et son intégration restent à arbitrer après inventaire des cours existants. Aucun travail de conception, de création de matière/cours ou de publication autorisé maintenant ; aucun ajout au catalogue Ambient IT 21 h ni blocage de la revue Ansible. Reprise uniquement sur instruction distincte. [Dossier A01](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md).
 
-**Fil rouge Ansible (PED-025, 21/12) :** scénario expliqué et illustré en continuité avec SORIA Boutique Docker D06/D07 ; modules essentiels introduits au besoin, autres usages orientés en synthèse, pas de rejeu manuel redondant. Distinction administration des cibles Linux et automatisation Docker A08 ; scénario détaillé à valider selon HANDOFF. [Plan IaC](docs/pedagogy/IAC_ROADMAP.md).
+**Fil rouge Ansible (PED-025, 21/12) :** scénario expliqué et illustré en continuité avec SORIA Boutique Docker D06/D07 ; modules essentiels introduits au besoin, autres usages orientés en synthèse, pas de rejeu manuel redondant. Distinction administration des cibles Linux et automatisation Docker A08 ; scénario progressivement éprouvé selon HANDOFF. [Plan IaC](docs/pedagogy/IAC_ROADMAP.md).
+
+**PED-026 :** 630 min Docker et 630 min Ansible, QCM final compris ; Ansible essentiel, aucune obligation de huit pages ; regroupement possible après revue et accord de livraison, avancé éventuel au backlog. Exigences catalogue intactes, pas de nouveau chantier web maintenant.
 
 ## Contraintes et budget
 
