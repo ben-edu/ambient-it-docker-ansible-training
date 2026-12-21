@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**PED-023 — Ansible (1/8), prochaine micro-séquence : installer Ansible Core.** Contrôleur Ubuntu 24.04.5 LTS, Python 3.12.3 ; pipx opérationnel, version 1.4.3 transmise par le formateur. Expliquer les deux paquets Core/Ansible et la raison du choix minimal ; installer Core 2.21.7 de référence en utilisateur avec pipx, puis recueillir `pipx list` et `ansible --version`. [Dossier évolutif](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) actualisé ; suivre méthode officielle adaptée à l'environnement et attendre le résultat avant le test local. Refonte web à la fin de la leçon. Aucun changement de site.
+**PED-023 — Ansible (1/8), prochaine micro-séquence : diagnostiquer la commande ansible introuvable.** Pipx 1.4.3 et Core 2.21.7 via Python 3.12.3 constatés dans les sorties transmises ; `ansible --version` non trouvé par le shell. Expliquer concrètement bibliothèque/dépendance/conflit de versions, pip vs pipx et PATH, puis demander `ls -l ~/.local/bin/ansible`, `~/.local/bin/ansible --version` et `echo "$PATH"`. Attendre les résultats pour corriger sans installer par APT une seconde version ; ensuite contrôler version et test local. [Dossier évolutif](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) actualisé avec incompréhension et incident observés. Refonte web à la fin de la leçon, aucun changement site.
 
 ## État courant
 

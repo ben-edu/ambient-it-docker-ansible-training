@@ -115,6 +115,11 @@ Mise à jour : 21/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 
 - Sortie terminal transmise par le formateur : message de préparation pipx, `pipx --version` → `1.4.3`. Donc pipx accessible dans le shell du contrôleur ; aucune preuve d'installation de Core à ce stade. Prochaine manipulation guidée : installer Core 2.21.7 via pipx utilisateur, puis contrôler `pipx list` et `ansible --version`. [Guide officiel Ansible](https://docs.ansible.com/projects/ansible/latest/installation_guide/intro_installation.html) relu pour le choix Core vs paquet complet. Notes A01 et HANDOFF actualisés, pas de modification web, ni validation complète du TP.
 
+## 21/12/2026 — A01, installation Core et incident de résolution de commande
+
+- Sortie réelle `pipx list` transmise : package ansible-core 2.21.7, Python 3.12.3, venvs sous `~/.local/share/pipx/venvs`, applications censées être exposées sous `~/.local/bin` ; liste des dix commandes affichée. `ansible --version` retourne « commande non trouvée » avec proposition sudo apt install ansible-core. Le package est déclaré installé par pipx ; la capacité du shell à le lancer et la cause de l'incident ne sont pas prouvées. Diagnostic lecture/exécution directe proposé avant correction ; ne pas créer une installation concurrente via APT.
+- Le formateur indique que la justification de pipx présuppose des connaissances Python, bibliothèques, dépendances et conflits qu'il ne possède pas. Le [dossier évolutif](../pedagogy/ANSIBLE_REDESIGN_LOG.md) consigne ce besoin de refonte et l'incident réel ; [documentation pipx](https://pipx.pypa.io/stable/explanation/how-pipx-works.html) relue. Explication au moment du choix puis observation venv/liens/PATH. Aucun changement de site, aucun PASS final A01.
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
