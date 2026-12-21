@@ -205,6 +205,11 @@ Mise à jour : 21/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Sortie du formateur : `ansible-inventory -i inventory.ini --graph` affiche `all`, `ungrouped` vide, `lab` avec `proxies` → `proxy` et `web` → `web1`, `web2`. Avertissement de dépréciation DSA non bloquant. Preuve de parsing des groupes et hôtes INI, pas des variables résolues, de connexion ou d'exécution distante. Aucune nouvelle preuve Compose requise.
 - Retour pédagogique : schéma autonome distinguant la VM de formation unique avec conteneurs des autres topologies possibles (VM indépendantes ou hôtes physiques/cloud) ; Docker est ici un choix pédagogique, pas un prérequis Ansible classique. Schéma inventaire proposé approuvé dans son principe, labels en français. Représentations consignées dans le dossier, aucune modification du site. Contrôle de ciblage web puis lab via `--list-hosts` proposé, résultat à recevoir.
 
+## 21/12/2026 — A02 : ciblage INI vérifié
+
+- Retour du formateur des deux commandes `ansible -i inventory.ini web --list-hosts` et `ansible -i inventory.ini lab --list-hosts` : 2 hôtes web1/web2 puis 3 hôtes proxy/web1/web2 ; avertissement DSA dans les deux sorties, non bloquant. Correspond aux groupes attendus, pas de connexion ni modification des cibles par ce contrôle. La sortie ne prouve pas l'authentification ni l'exécution d'un module distant.
+- Séquence suivante proposée : expliquer l'identité des serveurs vérifiée via `.state/known_hosts` et l'identité du client via clé privée locale (clé publique autorisée sur cibles), utiliser la configuration SSH préparée sans répéter la construction ou les tests manuels Docker/SSH ; `ANSIBLE_HOST_KEY_CHECKING=True ansible -i inventory.ini lab -m ansible.builtin.ping` (source A02 d2e492b, documentation officielle Core 2.21 ping). Vérifier que les trois cibles répondent et que Python est utilisable ; aucun ping distant ou résultat de module attesté à ce stade. YAML, inventaire par défaut et autres contrôles restent ouverts. Pas de modification site ni script Support.
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
