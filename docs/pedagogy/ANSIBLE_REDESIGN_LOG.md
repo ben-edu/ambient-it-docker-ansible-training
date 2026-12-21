@@ -70,6 +70,8 @@
 
 **A02-06 — PREP manuel : accès SSH vérifié (21/12).** Trois empreintes hôtes Ed25519 distinctes relevées par le formateur, authentification SSH stricte fonctionnelle aux trois ports, hostnames proxy/web1/web2, Python 3.12.3 et sudo non interactif OK sur chaque cible. Identités et accès de préparation validés pour cet état, pas d'inventaire Ansible ni de ping distant exécuté. Vérifier en lecture seule que les applications restent absentes et qu'aucun inventaire/ansible.cfg n'est prérempli ; si conforme, terminer PREP manuel avant création des outils dédiés. Conserver explication des identités hôtes, inventaire et tests SSH au moment de la classe, ne pas refaire Docker. Aucun changement web ni déploiement participants.
 
+**A02-07 — PREP manuel terminé (21/12).** Retour formateur : trois `BASELINE: OK` et `LAB PREPARATION: OK` pour le contrôle en lecture seule de l'absence Nginx/HAProxy et des inventaires/ansible.cfg ; écho du bloc partiellement brouillé mais marqueurs présents, pas d'erreur rapportée. Avec les preuves A02-03 à A02-06, environnement initial prêt dans la VM de recette. Aucun ping Ansible distant, service HTTP, script Support ni recette de classe validés. Le formateur questionne la priorité des scripts ; proposer reprise pédagogique A02 (identification des cibles, inventaire et SSH), ne pas engager de développement Support avant arbitrage. Le manuel peut être automatisé plus tard sans bloquer la préparation de contenu. Pas de modification web.
+
 ### Suivi de livraison (à compléter à la fin de la revue)
 
 - Source finale relue : non encore déterminée.

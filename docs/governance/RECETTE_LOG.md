@@ -190,6 +190,11 @@ Mise à jour : 21/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Sortie du formateur : trois empreintes hôtes Ed25519 de 256 bits distinctes (proxy/web1/web2), puis trois sessions successives via configuration locale stricte et clé de lab : hostname respectivement proxy, web1, web2 ; Python 3.12.3 sur chacune ; `sudo: OK` pour chaque `sudo -n true`. Les empreintes exactes et clés restent locales ; aucune donnée d'accès publiée. Les trois cibles répondent par SSH, aucune preuve Ansible distant, de service HTTP ou de recette de classe.
 - Dernier contrôle manuel proposé : état initial des trois cibles (absence de paquets/binaire Nginx et HAProxy), absence des inventaires INI/YAML et ansible.cfg dans le dossier dédié. Ne pas installer les applications ni préremplir ces fichiers. Attendre la sortie avant clôture PREP manuel et conception des outils ; CP07 classe et validation outils distinctes, aucun changement web ni déploiement participants.
 
+## 21/12/2026 — CP07 manuel : préparation initiale réussie
+
+- Retour du formateur : `BASELINE: OK` pour proxy, web1 et web2 et `LAB PREPARATION: OK`. Le contrôle prévu teste l'absence de paquets/binaire Nginx et HAProxy et des fichiers inventory.ini, inventory.yml et ansible.cfg. Les marques de succès sont présentes malgré un écho partiellement brouillé du bloc de commandes ; aucune erreur signalée. Combiné aux preuves build, démarrage, identités, SSH, Python et sudo, ceci clôt la préparation manuelle du lab dans son état testé. Ni recette pédagogique CP07 ni validation des futurs outils ni clonage attestés.
+- Le formateur demande pourquoi les outils Support auraient la priorité sur la suite du cours. PED-027 prévoit les outils après le manuel mais ils ne sont pas nécessaires pour reprendre A02. Proposition : reprendre l'apprentissage avec les cibles prêtes, programmer les outils séparément ; attendre arbitrage, pas de nouveau script, pas de changement web. Décision PED-027 non modifiée par cette seule question.
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
