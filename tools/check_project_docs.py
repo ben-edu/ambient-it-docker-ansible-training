@@ -11,6 +11,7 @@ ACTIVE = (
     "ROADMAP.md", "docs/governance/DECISION_REGISTER.md",
     "docs/governance/RECETTE_LOG.md", "docs/architecture/VM_SUPPORT.md",
     "docs/pedagogy/REVUE_INTERMEDIAIRE.md", "docs/pedagogy/IAC_ROADMAP.md",
+    "docs/pedagogy/ANSIBLE_REDESIGN_LOG.md",
     "docs/pedagogy/SCRIPT_FORMATEUR_RULES.md", "docs/pedagogy/SUPPORT_PARTICIPANT.md",
     "docs/pedagogy/LEARNING_ARCHITECTURE_REDESIGN.md", "docs/pedagogy/GABARIT_SUPPORT_APPRENANT.md",
     "docs/requirements/CATALOGUE.md", "labs/vm-support/README.md",

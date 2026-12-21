@@ -101,6 +101,11 @@ Mise à jour : 21/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Le formateur signale une refonte Linux par AI Studio et déploiement staging. GitHub vérifié : dev [d2e492b](https://github.com/ben-edu/soria-academie-web/commit/d2e492b8e3b95a447fd4b1e41494bd6ad1fa6f24) est un descendant direct de fdd83f3 ; quatre fichiers Unix Socket modifiés/ajoutés, aucun Ansible/Docker. MDX appelle le nouvel atelier Astro avec logique et test ; mêmes ID, route, order et durée, lab socat. Repository validation #724 et BTS production publication QA #193 success ; staging rapporté, exécution intégrale socat non confirmée. Main 2867e49d inchangé.
 - Priorité revue-apprentissage Ansible avant scripts VM Support et conducteurs. Préférence non définitive : refonte intégrale des conducteurs par AI Studio après les deux parcours. ChatGPT et AI Studio contribuent selon lots, GitHub dev canonique, pull AI Studio par le formateur. Aucun changement du site dans cette intervention, aucun nouveau script.
 
+## 21/12/2026 — première séquence A01, PED-023
+
+- Le formateur approuve l'ouverture proposée par le besoin concret (HAProxy et deux serveurs web, limites de l'administration manuelle, puis contrôleur/cibles et Push). Il demande un dossier évolutif de refonte Ansible, mis à jour à chaque retour puis utilisé à la fin de chaque leçon ; le [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md) est créé avec le socle, les statuts et les premières notes A01. Le gabarit intègre l'annonce concise d'une notion à approfondir ultérieurement au moment utile.
+- Suggestion du formateur : apprendre module, inventaire et playbook dans les manipulations plutôt qu'enchaîner les définitions ; prochaine micro-séquence retenue = inspection du contrôleur. Source web A01 relue au dev d2e492b inchangé. Aucun changement de site, aucun résultat VM ni validation de TP A01. La revue se poursuit.
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.

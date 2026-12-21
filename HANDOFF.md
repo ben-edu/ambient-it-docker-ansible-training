@@ -4,14 +4,14 @@
 
 ## Point de reprise immédiat
 
-**PED-022 — Ansible (1/8), revue-apprentissage de l'architecture et installation, première petite séquence : besoin et modèle Push.** Lire la [leçon A01](https://staging.soria-academie.fr/cours/infrastructure-as-code/ansible-architecture-installation/) et sa [source intégrée au dev d2e492b](https://github.com/ben-edu/soria-academie-web/blob/d2e492b8e3b95a447fd4b1e41494bd6ad1fa6f24/src/components/AnsibleInstallWorkshop.astro). Enseigner en persan au formateur, du scénario vers la pratique ; attendre son retour avant la suite. Identifier les éventuels défauts et corriger/refondre sur dev uniquement si nécessaire, selon les décisions prises ensemble. Ne pas anticiper A02 ni les conducteurs. Docker web et TP confirmés terminés par le formateur.
+**PED-023 — Ansible (1/8), prochaine micro-séquence : choisir et inspecter le contrôleur avant installation.** Ouverture besoin/scénario et modèle Push acceptée par le formateur ; les remarques et décisions sont dans le [dossier évolutif Ansible](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md). Enseigner en persan les vérifications OS, Python et présence des outils sur le contrôleur ; recueillir ses observations avant toute installation, puis compléter le dossier. Concepts avancés introduits au moment utile, renvois explicites. La refonte éventuelle se fera à la fin de la leçon, après revue de l'ensemble, pas à chaque remarque. [Source A01 au dev d2e492b](https://github.com/ben-edu/soria-academie-web/blob/d2e492b8e3b95a447fd4b1e41494bd6ad1fa6f24/src/components/AnsibleInstallWorkshop.astro). Aucun changement web ni TP exécuté ici.
 
 ## État courant
 
 | Élément | État vérifié / limite |
 |---|---|
 | Docker D01–D08 | Nouvelle version staging et validation pratique confirmées par le formateur le 21/12 : jalons clos, aucun rejeu imposé. Preuves détaillées et temps non exhaustifs ; ancien browser QA #115 non démontré résolu, suivi technique avant promotion seulement. D04/D05–D08 références adaptables ; Justify D04 à la dernière finition, garder le schéma (PED-013). |
-| IaC / Ansible | Intro/matière, A01–A08 refondus et livrés staging selon formateur ; drafts vérifiés. Revue pédagogique et pratique une leçon à la fois, A01 en cours. Les modifications de dev depuis 6591bdc9 ne touchent pas Ansible. |
+| IaC / Ansible | Intro/matière, A01–A08 refondus et livrés staging selon formateur ; drafts vérifiés. Revue pédagogique et pratique une leçon à la fois, A01 en cours ; ouverture validée (PED-023), refonte à la fin de la revue. Les modifications de dev depuis 6591bdc9 ne touchent pas Ansible. |
 | Linux/Réseaux | Six compléments recensés ; Unix Socket refondu via AI Studio et déployé selon formateur. Commit [d2e492b](https://github.com/ben-edu/soria-academie-web/commit/d2e492b8e3b95a447fd4b1e41494bd6ad1fa6f24), MDX + atelier Astro + logique/test vérifiés ; Actions #724/#193 success, TP socat non confirmé. |
 | Collaboration | ChatGPT et AI Studio selon lots ; GitHub dev canonique, pull AI Studio effectué régulièrement par le formateur. Main 2867e49d inchangé ; contrôles PED-019 avant push, pas d'écrasement. Pilote dédié abandonné, credential Gemini conservé. |
 | Conducteurs | D04 approuvé détenu par formateur, export reçu invalide (Cookie check) ; D05 privé approuvé et conservé, alignement ancien. D06 non créé ; tous à refondre après validation Docker ET Ansible, préférence AI Studio depuis zéro non définitive. |
@@ -24,4 +24,4 @@
 
 ## Références de reprise
 
-[IAC_ROADMAP](docs/pedagogy/IAC_ROADMAP.md) · [Gabarit](docs/pedagogy/GABARIT_SUPPORT_APPRENANT.md) · [Matrice](docs/pedagogy/SUPPORT_PARTICIPANT.md) · [Critères R/T/CP](docs/pedagogy/REVUE_INTERMEDIAIRE.md) · [Contrat oral](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md).
+[Dossier de refonte Ansible](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) · [IAC_ROADMAP](docs/pedagogy/IAC_ROADMAP.md) · [Gabarit](docs/pedagogy/GABARIT_SUPPORT_APPRENANT.md) · [Matrice](docs/pedagogy/SUPPORT_PARTICIPANT.md) · [Critères R/T/CP](docs/pedagogy/REVUE_INTERMEDIAIRE.md) · [Contrat oral](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md).

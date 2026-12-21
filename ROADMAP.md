@@ -24,7 +24,7 @@ Mise à jour : 21/12/2026. Autorité [PROJECT_RULES](PROJECT_RULES.md) ; point d
 
 ## Ordre de réalisation restant
 
-**Priorité formateur (PED-022, 21/12) :** Docker staging et TP terminés selon confirmation ; commencer Ansible, A01 puis A02–A08, par apprentissage guidé du formateur, micro-séquence par micro-séquence, revue et recette, refonte seulement si utile. ChatGPT et AI Studio selon lots ; pull AI Studio par le formateur. Voir [HANDOFF](HANDOFF.md) pour l'unique reprise.
+**Priorité formateur (PED-022, 21/12) :** Docker staging et TP terminés selon confirmation ; commencer Ansible, A01 puis A02–A08, par apprentissage guidé du formateur, micro-séquence par micro-séquence, revue et recette ; le [dossier de refonte Ansible](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) rassemble les retours avant refonte en fin de leçon si utile (PED-023). ChatGPT et AI Studio selon lots ; pull AI Studio par le formateur. Voir [HANDOFF](HANDOFF.md) pour l'unique reprise.
 
 1. Revue/recette Ansible 01–08 et validation formateur, préserver introduction commune, structure matière, routes, IDs, profils, catalogue et modèle central. Corriger les écarts réellement constatés. Aucun Terraform.
 2. Après validation des deux parcours : achever, tester, valider le kit VM Support, PREP et outils CHECK/REPAIR/RESTORE, conserver preuves, préparer CP00 et contrôle du clone avec Pascal selon les gardes. Les protections indispensables au TP peuvent être traitées avant avec autorisation.
