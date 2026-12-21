@@ -47,6 +47,8 @@ Mise à jour : 21/12/2026. Ce registre n'est pas une autorité de règles parall
 
 | PED-023 | 21/12/2026 | ACTIVE | Dossier évolutif de refonte Ansible par leçon ; collecter les décisions/observations au fil de l'apprentissage puis refondre en fin de leçon si nécessaire. Annoncer et respecter l'approfondissement ultérieur des notions. | Complète PED-021/022 ; ouverture A01 besoin concret acceptée ; approche pratique des notions à éprouver. Pas de modification web à chaque remarque, sauf correction bloquante/sécurité autorisée. | [PROJECT_RULES](../../PROJECT_RULES.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md), [gabarit](../pedagogy/GABARIT_SUPPORT_APPRENANT.md) |
 
+| PED-024 | 21/12/2026 | ACTIVE | Inscrire au backlog non prioritaire un futur cours bibliothèques/dépendances ; matière Programming envisagée, à développer progressivement si approuvée. | Décision limitée à la mise en backlog ; création de la matière et du cours non autorisée maintenant, structure à arbitrer ; PED-022/023 et catalogue inchangés. | [ROADMAP](../../ROADMAP.md), [dossier A01](../pedagogy/ANSIBLE_REDESIGN_LOG.md) |
+
 ## Mise à jour
 
 Ajouter une ligne unique pour une décision nouvelle (ID, date, portée, statut, autorité, décision remplacée/dépendance). Statuts : PROPOSÉE, ACTIVE, REMPLACÉE, CLOSE (autorisation ponctuelle terminée). Si remplacée, indiquer son successeur ; modifier la règle active et les documents concernés au même changement. Une proposition n'autorise aucune action. Une simple observation/test va dans le journal de recette, pas ici. En cas de conflit non résolu, demander arbitrage avant d'agir. Appliquer [le contrôle de clôture](../../PROJECT_ENTRYPOINT.md#3-à-la-clôture--transmettre-et-contrôler). Aucune donnée privée.

@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**PED-023 — Ansible (1/8), prochaine micro-séquence : diagnostiquer la commande ansible introuvable.** Pipx 1.4.3 et Core 2.21.7 via Python 3.12.3 constatés dans les sorties transmises ; `ansible --version` non trouvé par le shell. Expliquer concrètement bibliothèque/dépendance/conflit de versions, pip vs pipx et PATH, puis demander `ls -l ~/.local/bin/ansible`, `~/.local/bin/ansible --version` et `echo "$PATH"`. Attendre les résultats pour corriger sans installer par APT une seconde version ; ensuite contrôler version et test local. [Dossier évolutif](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) actualisé avec incompréhension et incident observés. Refonte web à la fin de la leçon, aucun changement site.
+**PED-023 — Ansible (1/8), prochaine micro-séquence : corriger le PATH du shell courant.** Sorties formateur : lien `~/.local/bin/ansible` valide vers le venv pipx, exécution directe Core 2.21.7 / Python 3.12.3 réussie ; `~/.local/bin` absent du PATH. Diagnostic confirmé, avertissement DSA non bloquant. Demander `export PATH="$HOME/.local/bin:$PATH"`, puis `command -v ansible` et `ansible --version` ; attendre les sorties avant le contrôle de persistance (nouveau shell) et le test local. Ne pas réinstaller Core par APT. [Dossier évolutif](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) actualisé ; refonte web à la fin de la leçon.
 
 ## État courant
 
@@ -20,6 +20,7 @@
 ## Gardes / travaux distincts
 
 - Préserver VM B, CloudShop, NFS, cibles historiques ; interventions VM ciblées et autorisées uniquement. Sauvegarder preuves avant retour CP00/clone. Distinguer preuves, validation formateur et tests.
+- PED-024 : futur cours bibliothèques/dépendances au backlog non prioritaire, matière Programming envisagée à arbitrer ultérieurement ; aucune création ni modification du site autorisée.
 - Gabarit, commandes simples, résultats interprétés et liens canoniques ; contenu web complet ; Terraform/intégration, promotion et finitions séparés. Pas de nouveau conducteur ou script de support pendant la revue, sauf protection indispensable autorisée.
 
 ## Références de reprise
