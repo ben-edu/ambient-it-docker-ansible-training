@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**PED-023 — Ansible (1/8), prochaine micro-séquence : vérifier la persistance du PATH.** Après correction du PATH courant, les sorties formateur confirment `command -v ansible` → `~/.local/bin/ansible` et `ansible --version` → Core 2.21.7 / Python 3.12.3 ; avertissement DSA non bloquant. Ouvrir un terminal neuf depuis le bureau (ou une nouvelle connexion indépendante), sans hériter de l'export manuel ; vérifier `command -v ansible` et `ansible --version`. Attendre les résultats avant éventuelle correction persistante et test local. Ne pas réinstaller Core par APT. Le formateur réaffirme A01-05 : sélection guidée selon OS/hôte et documentation officielle, Ubuntu profil TP et non obligation. [Dossier évolutif](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) actualisé ; aucun changement web avant fin de revue.
+**PED-023 — Ansible (1/8), prochaine micro-séquence : contrôler les CLI et la documentation du premier module.** Suite à la demande de terminal neuf sans export manuel, le formateur transmet `command -v ansible` → `~/.local/bin/ansible` et version Core 2.21.7 / Python 3.12.3 ; résolution dans ce nouveau contexte présumée selon la consigne (pas de preuve de redémarrage). Avertissement DSA non bloquant. Contrôler `ansible-playbook --version` et `ansible-doc ansible.builtin.ping` (quitter avec q si lecteur), expliquer brièvement module et différence ping/ICMP ; attendre les sorties avant le test local A01 étape 06B. [Dossier évolutif](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) actualisé ; aucun changement web avant fin de revue.
 
 ## État courant
 
