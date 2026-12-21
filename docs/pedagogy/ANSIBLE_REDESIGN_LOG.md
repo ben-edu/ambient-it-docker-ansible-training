@@ -122,6 +122,18 @@ Groupes implicites `all` et `ungrouped` expliqués dans l'interprétation de la 
 
 **A02-11 — premier test distant réussi et simplicité (21/12).** Retour formateur : les trois cibles SUCCESS/pong/changed:false ; preuve de connectivité SSH et exécution d'un module Python via Ansible, pas d'installation ni d'exécution sudo. Le formateur rappelle expressément le principe de commandes courtes, arguments strictement utiles (règle GABARIT/T08 déjà en vigueur). Ne pas multiplier les tests identiques ; centraliser les options communes dans un fichier de configuration local, ne jamais retirer les contrôles de confiance. Introduire l'inventaire par défaut au moment où `-i inventory.ini` et la vérification d'identité répétée deviennent gênants. Créer `ansible.cfg` local avec `[defaults]` : `inventory = inventory.ini`, `host_key_checking = True`, `local_tmp = .state/ansible-local-tmp` et `[ssh_connection]` : `ssh_args = -o ControlMaster=no` (conserver isolation et éviter réutilisation de session, contexte lab). Ne pas modifier `/etc/ansible/hosts`; `retry_files_enabled = False` du modèle est facultatif pour la démonstration actuelle. Tester `ansible --version` puis `ansible lab --list-hosts` ; commandes ultérieures courtes avec groupes explicites. Préserver intelligibilité des FQCN et expliquer nom court équivalent des modules intégrés quand approprié ; ne pas masquer les arguments utiles. YAML et diagnostic restent à traiter. [Référence officielle](https://docs.ansible.com/projects/ansible-core/2.21/reference_appendices/config.html). Pas de sortie de cette nouvelle étape ni modification web.
 
+**A02-12 — inventaire par défaut : résultat technique positif, explication à corriger (21/12).** Retour formateur : liste proxy/web1/web2 (3), puis trois SUCCESS/pong/changed:false en réponse aux commandes sans -i. Extrait version tronqué, chemin du fichier config non visible ; preuve fonctionnelle rapportée, pas de contrôle direct de tous les réglages. Le formateur ne comprend pas en quoi l'inventaire par défaut diffère du précédent : expliquer le besoin, avant création de cfg et non seulement son contenu. L'inventaire `inventory.ini` reste strictement le même (cibles, groupes, paramètres), `ansible.cfg` n'est pas un inventaire : il déclare la source à utiliser par défaut avec `[defaults] inventory = inventory.ini`. Sans -i ni autre surcharge le défaut natif est `/etc/ansible/hosts`, ne pas éditer globalement dans le lab. Une option -i permet de choisir explicitement une autre source. Comparer les deux commandes déjà testées (`ansible -i inventory.ini lab -m ping` et `ansible lab -m ping` après configuration) : même cible et même module, différence de sélection de la source. Schéma français de sélection et lecture des deux fichiers :
+
+```mermaid
+flowchart TB
+  A["Avec -i : choix explicite"] --> I["Même inventaire : inventory.ini"]
+  B["Sans -i : choix par défaut"] --> C["Configuration locale : ansible.cfg"]
+  C -->|"inventory = inventory.ini"| I
+  I --> L["Groupe lab : proxy, web1, web2"]
+```
+
+Distinguer source par défaut configurable et format INI/YAML ; aucun besoin de copier/reécrire les hôtes. Interpréter le résultat et attendre retour sur compréhension, pas de répétition de ping. La suite YAML reste à traiter ; correction web R06 non réalisée. [Référence officielle](https://docs.ansible.com/projects/ansible-core/2.21/reference_appendices/config.html#default-host-list).
+
 ### Suivi de livraison (à compléter à la fin de la revue)
 
 - Source finale relue : non encore déterminée.
