@@ -175,6 +175,11 @@ Mise à jour : 21/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Sorties du formateur : six fichiers téléchargés et tailles exactes au pin (735/481/345/599/42/21 octets), dossier 0700 ; aucune vérification hash VM. Compose v5.8.1, projet historique soriaansibleprobe exited(3), trois cibles arrêtées, réseau soriaansibleprobe_lab (a827363165ce) et image soria-ansible-probe:local (f7be5be542db, en usage), autres conteneurs historiques/registry conservés. Le filtre ss n'affiche aucun écouteur pour 22211/22212/22213/28083. Démon local répond, mais aucune preuve de nouveau lab, de build ou clé.
 - Proposition technique (A02-03) : nom distinct soriaansibleclass, image soria-ansible-class:local et réseau dérivé soriaansibleclass_lab via adaptation de la seule copie locale compose.yaml ; ports loopback inchangés, pas de coexistence simultanée avec ancien projet partageant les ports, aucun retrait ni modification de l'ancien lab. Gardes nouvelles ressources puis clé unique et build soumis, résultats attendus avant up. Aucun nouveau script, changement site ou intervention VM par assistant.
 
+## 21/12/2026 — CP07 manuel : build image de classe réussi
+
+- Extrait de sortie du formateur : image nommée `docker.io/library/soria-ansible-class:local`, unpack terminé, `image ls` affiche `soria-ansible-class:local` ID `6b053221b171`, 196 MB d'espace disque, 48,4 MB de contenu. Build de la nouvelle image attesté ; l'extrait ne montre pas les gardes précédentes, la création de clé ni la configuration Compose. Aucun up ni SSH attestés.
+- Démarrage proposé après contrôles de configuration, présence de clé publique, absence de ressources nouvelles en collision et de réoccupation des quatre ports loopback ; `compose up -d --no-build` puis `compose ps -a` dans le dossier dédié. Ne pas modifier/démarrer l'ancien projet, ni les autres ressources Docker. Attendre la sortie ; PREP manuel et CP07 non validés, pas de nouveau script ni modification site/VM participants.
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
