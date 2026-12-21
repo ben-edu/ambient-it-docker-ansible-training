@@ -4,24 +4,24 @@
 
 ## Point de reprise immédiat
 
-**PED-021 — contrôler le lot actuel sur staging.** Synchronisation documentaire de D05–D08 et des six compléments Linux/Réseaux achevée, sources au [dev fdd83f3](https://github.com/ben-edu/soria-academie-web/commit/fdd83f36ed76595c1fb73897698faefd26d49cc3) ; Repository validation #723 et BTS production QA #192 success. Vérifier Jenkins/SHA servi, catalogue huit Docker, retours de simulateurs, rendu et approbation formateur des révisions ainsi que du lot IaC/Ansible PED-020 déjà livré selon retour. Le précédent [browser QA #115](https://github.com/ben-edu/soria-academie-web/actions/runs/50543906323) (0/8 leçons Docker) n'est pas démontré résolu. Aucun changement de site ni promotion réalisé lors de la synchronisation.
+**PED-022 — Ansible (1/8), revue-apprentissage de l'architecture et installation, première petite séquence : besoin et modèle Push.** Lire la [leçon A01](https://staging.soria-academie.fr/cours/infrastructure-as-code/ansible-architecture-installation/) et sa [source intégrée au dev d2e492b](https://github.com/ben-edu/soria-academie-web/blob/d2e492b8e3b95a447fd4b1e41494bd6ad1fa6f24/src/components/AnsibleInstallWorkshop.astro). Enseigner en persan au formateur, du scénario vers la pratique ; attendre son retour avant la suite. Identifier les éventuels défauts et corriger/refondre sur dev uniquement si nécessaire, selon les décisions prises ensemble. Ne pas anticiper A02 ni les conducteurs. Docker web et TP confirmés terminés par le formateur.
 
 ## État courant
 
 | Élément | État vérifié / limite |
 |---|---|
-| PED-014/016/019 | Build → dev → Jenkins/staging ; main production. Pilote dédié abandonné, credential Gemini conservé sans usage. Nettoyage job Jenkins à confirmer. Développement direct pour le dernier lot (PED-021), AI Studio optionnel ; contrôler diff/ascendance, aucun force push destructif. |
-| Docker D01–D08 | Approbation web 18/12 pour anciennes versions ; D05–D08 révisés ensuite, code vérifié, validation nouvelle version ouverte. D01 théorique sans Parcours TP ; D02–D08 pratiques. D04/D05–D08 références adaptables ; [matrice des sources, liens et compléments](docs/pedagogy/SUPPORT_PARTICIPANT.md). Justify D04 à la dernière finition, garder le schéma (PED-013). |
-| D04 / CP02 | Export web approuvé PED-010, dev 68c1f809, Jenkins #407 et trois Actions success ; staging contrôlé. TP réussi rapporté le 16/12, preuves détaillées T02/CP02 et temps absents. Conducteur approuvé détenu par formateur ; fichier reçu le 20/12 invalide (Cookie check), vrai HTML à récupérer. |
-| D05 / CP03, D06–D08 | D05 testé et déclaré terminé 17/12, conducteur Google AI Studio approuvé, export du 20/12 identique à référence privée. Alignement avec révision 21/12 non acquis ; extraits VM R03/R08 et D06–D08 dans les sources, recette complète à froid et durées non démontrées. Conducteur D06 non créé ; nouveaux conducteurs différés jusqu'à instruction. |
-| IaC / Ansible | Intro/matière, A01–A08 refondus, rapportés livrés, titres et draft:true constatés à 6591bdc9 ; aucune modification Ansible dans le delta vers fdd83f3. Revue finale/recette ouvertes. Main immobile 2867e49d. |
-| VM | CP00 A préparée rapportée, base clonable non validée. D02 V1/D03 V2 cours/TP/conducteur OK rapportés sans preuves détaillées ; CHECK CP01 réel ouvert ; R/T aux CP concernés. |
+| Docker D01–D08 | Nouvelle version staging et validation pratique confirmées par le formateur le 21/12 : jalons clos, aucun rejeu imposé. Preuves détaillées et temps non exhaustifs ; ancien browser QA #115 non démontré résolu, suivi technique avant promotion seulement. D04/D05–D08 références adaptables ; Justify D04 à la dernière finition, garder le schéma (PED-013). |
+| IaC / Ansible | Intro/matière, A01–A08 refondus et livrés staging selon formateur ; drafts vérifiés. Revue pédagogique et pratique une leçon à la fois, A01 en cours. Les modifications de dev depuis 6591bdc9 ne touchent pas Ansible. |
+| Linux/Réseaux | Six compléments recensés ; Unix Socket refondu via AI Studio et déployé selon formateur. Commit [d2e492b](https://github.com/ben-edu/soria-academie-web/commit/d2e492b8e3b95a447fd4b1e41494bd6ad1fa6f24), MDX + atelier Astro + logique/test vérifiés ; Actions #724/#193 success, TP socat non confirmé. |
+| Collaboration | ChatGPT et AI Studio selon lots ; GitHub dev canonique, pull AI Studio effectué régulièrement par le formateur. Main 2867e49d inchangé ; contrôles PED-019 avant push, pas d'écrasement. Pilote dédié abandonné, credential Gemini conservé. |
+| Conducteurs | D04 approuvé détenu par formateur, export reçu invalide (Cookie check) ; D05 privé approuvé et conservé, alignement ancien. D06 non créé ; tous à refondre après validation Docker ET Ansible, préférence AI Studio depuis zéro non définitive. |
+| VM | CP00 A préparée rapportée, base clonable non validée. Kit CHECK/REPAIR/RESTORE : 10 contrôles Bash et 42 simulations OK le 17/12 ; développement, PREP NFS et recette du kit différés après revue Ansible. |
 
 ## Gardes / travaux distincts
 
-- Kit VM Support : candidats CHECK/REPAIR/RESTORE ; CI 17/12, 10 contrôles Bash et 42 simulations OK. PREP NFS plan/manuelle, recette à froid et développement en parallèle ; pas de mutation avant autorisation. Préserver VM B, CloudShop, NFS et cibles historiques ; sauvegarde preuves puis retour CP00/clone.
-- [Gabarit](docs/pedagogy/GABARIT_SUPPORT_APPRENANT.md), [contrat oral](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md), catalogue : conserver routes/IDs, sécurité, preuves, séparation formateur et publication. Nouveaux conducteurs suspendus ; Terraform/intégration et promotion distincts.
+- Préserver VM B, CloudShop, NFS, cibles historiques ; interventions VM ciblées et autorisées uniquement. Sauvegarder preuves avant retour CP00/clone. Distinguer preuves, validation formateur et tests.
+- Gabarit, commandes simples, résultats interprétés et liens canoniques ; contenu web complet ; Terraform/intégration, promotion et finitions séparés. Pas de nouveau conducteur ou script de support pendant la revue, sauf protection indispensable autorisée.
 
 ## Références de reprise
 
-[Critères R/T/CP](docs/pedagogy/REVUE_INTERMEDIAIRE.md) · [VM Support](docs/architecture/VM_SUPPORT.md) · [Matrice et continuité](docs/pedagogy/SUPPORT_PARTICIPANT.md) · [IAC_ROADMAP](docs/pedagogy/IAC_ROADMAP.md). Détails en journal, pas d'ancienne reprise concurrente.
+[IAC_ROADMAP](docs/pedagogy/IAC_ROADMAP.md) · [Gabarit](docs/pedagogy/GABARIT_SUPPORT_APPRENANT.md) · [Matrice](docs/pedagogy/SUPPORT_PARTICIPANT.md) · [Critères R/T/CP](docs/pedagogy/REVUE_INTERMEDIAIRE.md) · [Contrat oral](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md).

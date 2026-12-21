@@ -96,9 +96,11 @@ Voir [VM Support](../architecture/VM_SUPPORT.md). Ces critères sont attendus, n
 | CP10 | A07 | Secret fictif admin proxy chiffré, accès correct/incorrect, fichier mot de passe privé, no_log sans fuite ; recovery.yml deux chemins, rescued=1 puis rescued=0 attendu, aucun service modifié. Préserver secrets locaux hors preuves et ne pas propager umask restrictive à CP11. |
 | CP11 | A08 | Docker API locale, collection/dépendances vérifiées, image créée par module et pull, bridge/3 conteneurs dédiés, HTTP A/B 28084, rejeu IDs/changed, arrêt/reprise et suppression/recréation A avec DNS dynamique, HTTP après récupération, nettoyage 4 objets seuls et images utiles conservées ; préserver cibles SSH/CloudShop/autres TP. |
 
-Après CP11 : corriger et retester écarts, vérifier kit support séparément, sauvegarder preuves, retour CP00 avec kit validé, contrôle clone selon Pascal. Consolider couverture/temps/QCM et conducteur privé final ; V1 testées pendant recette.
+Après CP11 : corriger et retester écarts, vérifier kit support séparément, sauvegarder preuves, retour CP00 avec kit validé, contrôle clone selon Pascal. Consolider couverture/temps/QCM et conducteur privé final ; Conducteurs refondus après validation des deux parcours selon PED-022.
 
 ## Suivi actif au 21/12/2026
+
+**PED-022 :** le formateur confirme la validation de la nouvelle version Docker sur staging et des TP Docker ; ces deux jalons sont achevés, sans rejeu imposé. Les lignes R/T/CP conservent leurs limites de pièces, durées et preuves détaillées ; ne pas inventer PASS ou temps, ne pas confondre avec recette du kit/PREP/clonage. Revue et recette Ansible A01–A08 désormais prioritaires ; conducteurs et kit après validation des deux parcours.
 
 | Correctifs | État / preuve |
 |---|---|
