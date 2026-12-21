@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**PED-023 — Ansible (1/8), prochaine micro-séquence : choisir et inspecter le contrôleur avant installation.** Ouverture besoin/scénario et modèle Push acceptée par le formateur ; les remarques et décisions sont dans le [dossier évolutif Ansible](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md). Enseigner en persan les vérifications OS, Python et présence des outils sur le contrôleur ; recueillir ses observations avant toute installation, puis compléter le dossier. Concepts avancés introduits au moment utile, renvois explicites. La refonte éventuelle se fera à la fin de la leçon, après revue de l'ensemble, pas à chaque remarque. [Source A01 au dev d2e492b](https://github.com/ben-edu/soria-academie-web/blob/d2e492b8e3b95a447fd4b1e41494bd6ad1fa6f24/src/components/AnsibleInstallWorkshop.astro). Aucun changement web ni TP exécuté ici.
+**PED-023 — Ansible (1/8), prochaine micro-séquence : préparer pipx sur le contrôleur.** Ouverture validée : Control Node/Managed Node seuls introduits comme rôles, notions suivantes au moment utile. Inspection réelle transmise : Ubuntu 24.04.5 LTS, Python 3.12.3, ansible et pipx non trouvés dans PATH. Reprendre le modèle Docker 2 (choix environnement, documents officiels, TP de référence Ubuntu mais variantes possibles) ; guide Ansible, matrice 2.21 et guide pipx vérifiés. Présenter l'isolation puis préparer pipx via APT sur cette VM, recueillir le résultat avant installation de Core 2.21.7. [Dossier évolutif](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) actualisé ; refonte web à la fin de la leçon. Aucun changement de site.
 
 ## État courant
 
