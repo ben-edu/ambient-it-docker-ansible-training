@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**PED-025/026 — scénario SORIA Boutique et ordre approuvés, précontrôle A02.** Le formateur confirme explicitement scénario, progression et notion au besoin réel ; schémas/images quand utiles. Les trois cibles Ubuntu SSH/Python du profil mono-VM doivent être préparées, sans HAProxy/Nginx préinstallés, via lab épinglé (neuf fichiers vérifiés). Dossier `~/ansible-soria-lab` créé par file local, mode 0700, contenu vide non vérifié ; ne pas refaire mkdir. **Attendre les sorties de `ls -la ~/ansible-soria-lab` et `sudo docker context inspect default`** pour confirmer dossier et moteur local ; ensuite seulement contrôles de collisions et récupération des fichiers. Aucun build, conteneur, nouvelle preuve VM ou changement web dans cette tâche. Aucun PASS complet A01/CP06 ni CP07. [Dossier A01/A02](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) · [plan IaC](docs/pedagogy/IAC_ROADMAP.md).
+**PED-027 — préparer les cibles Ansible hors cours, recette manuelle du formateur.** Scénario et ordre approuvés. Dossier `~/ansible-soria-lab` vide (sortie ls, mode 0700, compte local), contexte default `unix:///var/run/docker.sock` confirmé par sortie ; démon et collisions non encore vérifiés. Le formateur décide de préparer les trois Ubuntu SSH/Python avant l'exercice, sans HAProxy/Nginx, puis d'écrire les outils CP07 après recette manuelle ; les apprenants identifient les cibles et construisent inventaires/vérifient SSH. CP00 initial propre ; préparation après disponibilité de Docker avant Ansible proposée. **Attendre les sorties du précontrôle Docker/ports et récupération manuelle des six fichiers infra épinglés** (voir [dossier A02-02](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md)) ; ensuite seulement clés et build si absence de collision. Ne pas refaire mkdir, écraser fichiers, remplacer un ancien lab ou lancer build/up à l'aveugle. Aucun nouveau script ni site modifiés ni déploiement participants. [Politique VM](docs/architecture/VM_SUPPORT.md).
 
 ## État courant
 
@@ -15,13 +15,13 @@
 | Linux/Réseaux | Six compléments recensés ; Unix Socket refondu via AI Studio et déployé selon formateur. Commit [d2e492b](https://github.com/ben-edu/soria-academie-web/commit/d2e492b8e3b95a447fd4b1e41494bd6ad1fa6f24), MDX + atelier Astro + logique/test vérifiés ; Actions #724/#193 success, TP socat non confirmé. |
 | Collaboration | ChatGPT et AI Studio selon lots ; GitHub dev canonique, pull AI Studio effectué régulièrement par le formateur. Main 2867e49d inchangé ; contrôles PED-019 avant push, pas d'écrasement. Pilote dédié abandonné, credential Gemini conservé. |
 | Conducteurs | D04 approuvé détenu par formateur, export reçu invalide (Cookie check) ; D05 privé approuvé et conservé, alignement ancien. D06 non créé ; tous à refondre après validation Docker ET Ansible, préférence AI Studio depuis zéro non définitive. |
-| VM | CP00 A préparée rapportée, base clonable non validée. Kit CHECK/REPAIR/RESTORE : 10 contrôles Bash et 42 simulations OK le 17/12 ; développement, PREP NFS et recette du kit différés après revue Ansible. |
+| VM | CP00 A préparée rapportée, base clonable non validée. Kit CHECK/REPAIR/RESTORE : 10 contrôles Bash et 42 simulations OK le 17/12 ; reste du développement, PREP NFS et recette du kit différés après revue Ansible ; exception CP07 autorisée PED-027 après manuel. |
 
 ## Gardes / travaux distincts
 
 - Préserver VM B, CloudShop, NFS, cibles historiques ; interventions VM ciblées et autorisées uniquement. Sauvegarder preuves avant retour CP00/clone. Distinguer preuves, validation formateur et tests.
 - PED-024 : futur cours bibliothèques/dépendances au backlog non prioritaire, matière Programming envisagée à arbitrer ultérieurement ; aucune création ni modification du site autorisée.
-- Gabarit, commandes simples, résultats interprétés et liens canoniques ; contenu suffisant pour catalogue/TP ; granularité Ansible libre selon PED-026 ; Terraform/intégration, promotion et finitions séparés. Pas de nouveau conducteur ou script de support pendant la revue, sauf protection indispensable autorisée.
+- Gabarit, commandes simples, résultats interprétés et liens canoniques ; contenu suffisant pour catalogue/TP ; granularité Ansible libre selon PED-026 ; Terraform/intégration, promotion et finitions séparés. Pas de nouveau conducteur ou autre script de support pendant la revue, sauf protection indispensable autorisée et exception CP07 PED-027 après manuel.
 
 ## Références de reprise
 

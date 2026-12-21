@@ -5,6 +5,8 @@ Décision approuvée le 15/12/2026. Autorité : [PROJECT_RULES](../../PROJECT_RU
 ## Périmètre
 Outils exclusivement destinés au formateur, pour préparer son environnement et intervenir ponctuellement si un incident perturbe la classe. Les participants ne lancent pas ces scripts ; ils exécutent les TP du cours web. PREP (préparation privée), SUPPORT (assistance ponctuelle), CLASS (manipulations pédagogiques), RECETTE (le formateur exécute les TP comme un apprenant) sont distincts. Un exercice restauré ne prouve pas sa réussite manuelle.
 
+**PED-027 — préparation des cibles du TP Ansible :** tester d'abord la préparation manuelle sur la VM de recette, puis écrire et tester un outil PREP CP07 et CHECK/récupération ciblée au besoin pour le formateur. Fournir trois cibles SSH/Python, sans HAProxy/Nginx, et un répertoire de travail dédié avant le TP ; les participants identifient ces cibles et réalisent eux-mêmes les apprentissages inventaire/SSH/Ansible. Préparer une fois Docker disponible et avant le bloc Ansible (organisation proposée), sans modifier CP00 ni cloner secrets, clés clients ou hôtes. Générer les identités par VM, contrôler les ports loopback, objets de lab, permissions du compte et confiance SSH, refuser collisions ou restauration destructive non confirmée. Outils réservés au formateur ; autres outils du kit/conducteurs restent différés selon PED-022.
+
 Une copie versionnée du kit pourra rester sur chaque VM, dans un dossier dédié, par exemple /opt/soria/vm-support (emplacement à confirmer après diagnostic), non modifiable par un compte ordinaire. Le formateur l'utilise par SSH ou console si nécessaire ; aucun lancement automatique, aucune surveillance permanente. Dépôt public : usage réservé ne signifie pas confidentialité du code. Aucun secret, clé privée, inventaire réel des participants ni journal nominatif dans Git. Aucun lien pédagogique vers les scripts.
 
 ## Arborescence approuvée
@@ -41,7 +43,7 @@ Le [README](../../labs/vm-support/README.md) matérialise la racine ; les sous-d
 | CP04 | Réseaux et HAProxy |
 | CP05 | Docker Compose |
 | CP06 | Ansible Core installé et vérifié |
-| CP07 | Cibles SSH et inventaires prêts |
+| CP07 | PREP : trois cibles SSH/Python fournies avant TP (PED-027) ; CLASS : inventaires et ciblage/SSH vérifiés |
 | CP08 | Playbooks HAProxy/Nginx convergés |
 | CP09 | Variables, conditions, boucles, handlers, templates et rôles |
 | CP10 | Vault fictif et gestion des erreurs |

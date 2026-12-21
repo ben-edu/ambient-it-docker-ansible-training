@@ -19,6 +19,10 @@ Usage exclusif du formateur, hors TP participants. [Politique et checkpoints](..
 | [Tests CP02/CP03](validation/test-cp02-cp03.py) | 30 cas simulés OK, sans Docker réel ; résultats distincts du TP. |
 | [Contrôle syntaxe](validation/check-syntax.sh) | Bash -n : 10 fichiers OK, sans exécution des outils. |
 
+## CP07 — préparation du lab Ansible (PED-027, à réaliser)
+
+Préparation manuelle en cours sur la VM de recette ; aucune preuve de build/démarrage pour cette tâche. Après réussite attestée, concevoir PREP CP07 et CHECK/récupération ciblée, scénarios nominal/erreur/rejeu, limites et validation VM séparée. Trois cibles SSH/Python fournies aux apprenants avant le TP, pas de HAProxy/Nginx installés ; préserver les inventaires à construire en classe, les autres labs et les clés uniques de chaque VM. CP00 reste propre ; préparation après disponibilité de Docker, pas de déploiement sur les VM participants sans instruction. Ne pas ajouter de nouveau script avant recette manuelle. [Dossier](../../docs/pedagogy/ANSIBLE_REDESIGN_LOG.md).
+
 ## Utilisation des CHECK
 
 CP02/CP03 : depuis la racine du dépôt, `bash labs/vm-support/diagnostics/check-cp02.sh` ou `bash labs/vm-support/diagnostics/check-cp03.sh`. Lire les fiches ; absence après nettoyage normale. Rapports privés. PREP NFS ne fait qu'afficher un plan ; RESTORE de données, bind et NFS reste manuel et confirmé. Pour la seule recréation d'un conteneur A/B manquant, voir le candidat RESTORE volume local et les gardes de la fiche CP03. Ne jamais exécuter PREP CP00 pour valider ces outils.
