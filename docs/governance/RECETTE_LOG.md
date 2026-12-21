@@ -225,6 +225,11 @@ Mise à jour : 21/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Le formateur autorise la suite après l'explication rectifiée de l'inventaire par défaut ; aucun nouvel essai transmis. Source A02 et cours Linux YAML relus sur dev d2e492b. Reprendre le même inventaire en YAML conformément au fichier canonique `labs/mono-vm-probe/inventory.yml`, sans modifier les cibles ni le choix par défaut ; expliquer YAML comme format de données également utilisé par Compose et les futurs playbooks (pas même schéma applicatif), `all`, `children`, `vars`, `hosts`, indentation.
 - Contrôle proposé : `ansible-inventory -i inventory.yml --graph` pour vérifier la même hiérarchie et illustrer le choix explicite d'une autre source malgré `ansible.cfg`. Ne pas prétendre prouver les variables ou accès par le seul graphe ; pas de ping répété ni changement site. Attendre retour. Référence officielle : https://docs.ansible.com/projects/ansible-core/2.21/collections/ansible/builtin/yaml_inventory.html.
 
+## 21/12/2026 — A02 : hiérarchie YAML vérifiée, question de double TP
+
+- Sortie du formateur en réponse à `ansible-inventory -i inventory.yml --graph` : groupe all, ungrouped vide, lab avec proxies→proxy et web→web1/web2 ; même structure que l'INI, avertissement DSA non bloquant. Ni résolution de toutes les variables ni accès Ansible via YAML attestés par ce graphe.
+- Le formateur questionne la double manipulation INI/YAML dans le budget 630 min. Catalogue interne relu : inventaires, inventaire par défaut, ciblage nécessaires ; pas de double exercice de format prescrit. L'objectif de la page actuelle couvre les deux formats, mais PED-026 autorise recentrage sans réduction catalogue. Recommandation : YAML d'emblée comme seul format exercé, bref exemple INI pour reconnaissance/consultation, conserver preuve INI de conception sans l'imposer aux stagiaires, choisir YAML par défaut si approuvé. Attendre arbitrage ; pas de changement web ou configuration dans ce tour.
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
