@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**PED-023 — Ansible (1/8), prochaine micro-séquence : préparer pipx sur le contrôleur.** Ouverture validée : Control Node/Managed Node seuls introduits comme rôles, notions suivantes au moment utile. Inspection réelle transmise : Ubuntu 24.04.5 LTS, Python 3.12.3, ansible et pipx non trouvés dans PATH. Reprendre le modèle Docker 2 (choix environnement, documents officiels, TP de référence Ubuntu mais variantes possibles) ; guide Ansible, matrice 2.21 et guide pipx vérifiés. Présenter l'isolation puis préparer pipx via APT sur cette VM, recueillir le résultat avant installation de Core 2.21.7. [Dossier évolutif](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) actualisé ; refonte web à la fin de la leçon. Aucun changement de site.
+**PED-023 — Ansible (1/8), prochaine micro-séquence : installer Ansible Core.** Contrôleur Ubuntu 24.04.5 LTS, Python 3.12.3 ; pipx opérationnel, version 1.4.3 transmise par le formateur. Expliquer les deux paquets Core/Ansible et la raison du choix minimal ; installer Core 2.21.7 de référence en utilisateur avec pipx, puis recueillir `pipx list` et `ansible --version`. [Dossier évolutif](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) actualisé ; suivre méthode officielle adaptée à l'environnement et attendre le résultat avant le test local. Refonte web à la fin de la leçon. Aucun changement de site.
 
 ## État courant
 
