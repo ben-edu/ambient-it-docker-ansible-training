@@ -49,6 +49,8 @@ Mise à jour : 21/12/2026. Ce registre n'est pas une autorité de règles parall
 
 | PED-024 | 21/12/2026 | ACTIVE | Inscrire au backlog non prioritaire un futur cours bibliothèques/dépendances ; matière Programming envisagée, à développer progressivement si approuvée. | Décision limitée à la mise en backlog ; création de la matière et du cours non autorisée maintenant, structure à arbitrer ; PED-022/023 et catalogue inchangés. | [ROADMAP](../../ROADMAP.md), [dossier A01](../pedagogy/ANSIBLE_REDESIGN_LOG.md) |
 
+| PED-025 | 21/12/2026 | ACTIVE | Modules principaux enseignés à partir d'un scénario cohérent expliqué et illustré, continuité Docker/SORIA Boutique ; synthèse concise des autres usages, sans TP manuels redondants. | Précise PED-017/021/022/023 ; remplace la proposition A01-12 de comparaison manuelle exercée, la comparaison explicative reste possible. Conserver catalogue, A01–A08, sécurité, profils, modèles, aucun chantier web anticipé ni Terraform. | [PROJECT_RULES](../../PROJECT_RULES.md), [plan IaC](../pedagogy/IAC_ROADMAP.md), [dossier A01](../pedagogy/ANSIBLE_REDESIGN_LOG.md) |
+
 ## Mise à jour
 
 Ajouter une ligne unique pour une décision nouvelle (ID, date, portée, statut, autorité, décision remplacée/dépendance). Statuts : PROPOSÉE, ACTIVE, REMPLACÉE, CLOSE (autorisation ponctuelle terminée). Si remplacée, indiquer son successeur ; modifier la règle active et les documents concernés au même changement. Une proposition n'autorise aucune action. Une simple observation/test va dans le journal de recette, pas ici. En cas de conflit non résolu, demander arbitrage avant d'agir. Appliquer [le contrôle de clôture](../../PROJECT_ENTRYPOINT.md#3-à-la-clôture--transmettre-et-contrôler). Aucune donnée privée.
