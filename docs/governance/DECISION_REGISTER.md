@@ -59,7 +59,9 @@ Mise à jour : 21/12/2026. Ce registre n'est pas une autorité de règles parall
 
 | PED-029 | 21/12/2026 | ACTIVE | Inventaire YAML seul exercé dès le début ; INI présenté en bref, sans TP redondant. | Précise PED-026 et R06 ; utiliser YAML par défaut localement, préserver les preuves INI ; aucun retrait catalogue, aucune refonte web autorisée par cette décision. | [PROJECT_RULES](../../PROJECT_RULES.md), [plan IaC](../pedagogy/IAC_ROADMAP.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md) |
 
-| PED-030 | 21/12/2026 | ACTIVE | Définition formelle du module après les premiers usages ping et setup ; repère final concis des modules utiles même non exercés. | Précise PED-025 (placement de l'explication formelle et synthèse en fin de parcours), maintient modules au besoin, PED-026, catalogue et gardes, sans nouveau TP ni changement web. | [PROJECT_RULES](../../PROJECT_RULES.md), [plan IaC](../pedagogy/IAC_ROADMAP.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md) |
+| PED-030 | 21/12/2026 | REMPLACÉE | Définition formelle du module après les premiers usages ping et setup ; repère final concis des modules utiles même non exercés. | Précisait PED-025 ; remplacée par PED-031 sur le placement de la définition, synthèse finale conservée. | [PROJECT_RULES](../../PROJECT_RULES.md), [plan IaC](../pedagogy/IAC_ROADMAP.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md) |
+
+| PED-031 | 21/12/2026 | ACTIVE | Définition formelle du module au premier ping local A01 ; simple rappel lors du ping distant et setup présenté comme nouveau module. | Remplace PED-030 à la demande du formateur, conserve repère final des autres modules utiles, PED-025/026, catalogue et gardes ; aucun nouveau TP ni changement web. | [PROJECT_RULES](../../PROJECT_RULES.md), [plan IaC](../pedagogy/IAC_ROADMAP.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md) |
 
 ## Mise à jour
 

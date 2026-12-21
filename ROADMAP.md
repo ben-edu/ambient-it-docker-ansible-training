@@ -45,7 +45,7 @@ Mise à jour : 21/12/2026. Autorité [PROJECT_RULES](PROJECT_RULES.md) ; point d
 
 **PED-029 :** un seul inventaire exercé, YAML et configuration locale par défaut ; INI présenté brièvement, preuves techniques antérieures conservées. Pas de duplication des TP ni changement web maintenant.
 
-**PED-030 :** définition formelle du module après les premiers usages ping/setup sur le fil rouge ; synthèse finale légère des autres modules utiles, même non exercés, sans TP supplémentaire.
+**PED-031 :** à la demande du formateur, définition formelle du module dès le premier ping local A01 (remplace PED-030), rappel sur ping distant et setup comme autre module ; synthèse finale légère des autres modules utiles, même non exercés, sans TP supplémentaire.
 
 ## Contraintes et budget
 
