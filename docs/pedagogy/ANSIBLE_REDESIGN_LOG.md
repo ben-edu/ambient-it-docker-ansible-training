@@ -68,6 +68,8 @@
 
 **A02-05 — PREP manuel : démarrage du lab de classe (21/12).** Retour `compose up` et `ps -a` du formateur : réseau soriaansibleclass_lab Created, les trois cibles proxy/web1/web2 Started et Up au contrôle immédiat, image classe et ports loopback 22211/22212/22213 vers 22 plus 28083 vers 80 proxy confirmés. Pas encore de preuve SSH/HTTP ou de stabilité. Préparer la confiance SSH locale selon le modèle A02 (source dev d2e492b) : clés hôtes par le canal Docker de confiance, vérifier trois empreintes distinctes, config locale StrictHostKeyChecking yes, puis tests SSH de hostname, Python et sudo non interactif sur chaque cible. À réaliser par le formateur en PREP cette fois, préserver apprentissage/contrôles SSH et inventaires en classe. Pas de déploiement applicatif ni de modification web, ni scripts CP07 avant résultat manuel complet.
 
+**A02-06 — PREP manuel : accès SSH vérifié (21/12).** Trois empreintes hôtes Ed25519 distinctes relevées par le formateur, authentification SSH stricte fonctionnelle aux trois ports, hostnames proxy/web1/web2, Python 3.12.3 et sudo non interactif OK sur chaque cible. Identités et accès de préparation validés pour cet état, pas d'inventaire Ansible ni de ping distant exécuté. Vérifier en lecture seule que les applications restent absentes et qu'aucun inventaire/ansible.cfg n'est prérempli ; si conforme, terminer PREP manuel avant création des outils dédiés. Conserver explication des identités hôtes, inventaire et tests SSH au moment de la classe, ne pas refaire Docker. Aucun changement web ni déploiement participants.
+
 ### Suivi de livraison (à compléter à la fin de la revue)
 
 - Source finale relue : non encore déterminée.

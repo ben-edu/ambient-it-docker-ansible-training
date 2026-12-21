@@ -185,6 +185,11 @@ Mise à jour : 21/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Sortie du formateur : `up 4/4`, réseau `soriaansibleclass_lab` Created ; trois conteneurs `soriaansibleclass-proxy-1`, `soriaansibleclass-web1-1`, `soriaansibleclass-web2-1` Started et Up au contrôle immédiat, tous image `soria-ansible-class:local`. Publications constatées : 127.0.0.1:22211→22 proxy, :22212→22 web1, :22213→22 web2 et :28083→80 proxy. Ne prouve ni disponibilité SSH/HTTP, ni stabilité, ni état des autres projets après l'opération. Aucun ancien projet ciblé par la commande.
 - Contrôle suivant proposé sur la seule classe : récupérer les clés publiques hôtes via `compose exec`, vérifier leurs trois identités distinctes sans désactiver la vérification SSH, créer configuration SSH locale stricte et vérifier authentification, hostname, Python et sudo sans mot de passe sur les trois cibles. Ne pas précréer inventaires ni déployer les applications. Attendre sortie ; PREP et CP07 encore ouverts, sans nouveau script ni changement web.
 
+## 21/12/2026 — CP07 manuel : confiance et accès SSH confirmés
+
+- Sortie du formateur : trois empreintes hôtes Ed25519 de 256 bits distinctes (proxy/web1/web2), puis trois sessions successives via configuration locale stricte et clé de lab : hostname respectivement proxy, web1, web2 ; Python 3.12.3 sur chacune ; `sudo: OK` pour chaque `sudo -n true`. Les empreintes exactes et clés restent locales ; aucune donnée d'accès publiée. Les trois cibles répondent par SSH, aucune preuve Ansible distant, de service HTTP ou de recette de classe.
+- Dernier contrôle manuel proposé : état initial des trois cibles (absence de paquets/binaire Nginx et HAProxy), absence des inventaires INI/YAML et ansible.cfg dans le dossier dédié. Ne pas installer les applications ni préremplir ces fichiers. Attendre la sortie avant clôture PREP manuel et conception des outils ; CP07 classe et validation outils distinctes, aucun changement web ni déploiement participants.
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
