@@ -134,6 +134,8 @@ flowchart TB
 
 Distinguer source par défaut configurable et format INI/YAML ; aucun besoin de copier/reécrire les hôtes. Interpréter le résultat et attendre retour sur compréhension, pas de répétition de ping. La suite YAML reste à traiter ; correction web R06 non réalisée. [Référence officielle](https://docs.ansible.com/projects/ansible-core/2.21/reference_appendices/config.html#default-host-list).
 
+**A02-13 — Inventaire YAML (21/12).** Formateur demande de poursuivre après l'explication de la source par défaut ; pas de nouvelle preuve VM. Rappeler YAML employé dans Docker Compose (format de données structuré, pas même schéma de configuration), renvoyer en complément au cours Linux « Comprends et écris des fichiers YAML » déjà existant (`linux/comprendre-ecrire-yaml`, source dev d2e492b), annoncer playbooks YAML sans les introduire maintenant. Même besoin et mêmes groupes/alias/paramètres, aucune nouvelle cible ; expliquer correspondance entre sections INI et `all`, `children`, `vars`, `hosts` en YAML, indentation par espaces. Créer manuellement `inventory.yml` à partir de la source canonique `labs/mono-vm-probe/inventory.yml` ; contrôle `ansible-inventory -i inventory.yml --graph` (structure attendue identique). Conserver `inventory.ini` comme source par défaut dans `ansible.cfg`, -i démontre une sélection ponctuelle différente ; ni répétition ping ni changement global. Graphe ne valide pas toutes les variables ou accès ; attendre sortie. [Documentation officielle](https://docs.ansible.com/projects/ansible-core/2.21/collections/ansible/builtin/yaml_inventory.html). Aucun changement web ou outil.
+
 ### Suivi de livraison (à compléter à la fin de la revue)
 
 - Source finale relue : non encore déterminée.

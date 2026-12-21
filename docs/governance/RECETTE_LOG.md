@@ -220,6 +220,11 @@ Mise à jour : 21/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Sortie du formateur en réponse aux commandes sans -i : `hosts (3)` proxy/web1/web2, puis chacun `SUCCESS`, `changed:false`, `ping:pong`. Avertissement DSA non bloquant. La ligne `config file` n'apparaît pas dans l'extrait tronqué de `ansible --version` ; ne pas prétendre avoir vérifié directement le chemin ni l'ensemble des paramètres. Fonctionnement rapporté après configuration locale, aucune configuration applicative modifiée.
 - Retour pédagogique : notion d'inventaire par défaut mal comprise malgré commande réussie ; expliciter avant la manipulation qu'il ne s'agit pas d'un autre type/fichier d'inventaire mais de la source sélectionnée automatiquement, rôle distinct d'`ansible.cfg`, comparaison avec `-i` et possibilité de sélectionner une autre source ; défaut natif `/etc/ansible/hosts` en l'absence de surcharge. Voir A02-12. Ne pas rejouer le ping ni avancer avant compréhension. R06 correction web reste ouverte ; pas de script/édition du site.
 
+## 21/12/2026 — A02 : séquence YAML proposée
+
+- Le formateur autorise la suite après l'explication rectifiée de l'inventaire par défaut ; aucun nouvel essai transmis. Source A02 et cours Linux YAML relus sur dev d2e492b. Reprendre le même inventaire en YAML conformément au fichier canonique `labs/mono-vm-probe/inventory.yml`, sans modifier les cibles ni le choix par défaut ; expliquer YAML comme format de données également utilisé par Compose et les futurs playbooks (pas même schéma applicatif), `all`, `children`, `vars`, `hosts`, indentation.
+- Contrôle proposé : `ansible-inventory -i inventory.yml --graph` pour vérifier la même hiérarchie et illustrer le choix explicite d'une autre source malgré `ansible.cfg`. Ne pas prétendre prouver les variables ou accès par le seul graphe ; pas de ping répété ni changement site. Attendre retour. Référence officielle : https://docs.ansible.com/projects/ansible-core/2.21/collections/ansible/builtin/yaml_inventory.html.
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
