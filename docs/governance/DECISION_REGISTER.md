@@ -59,6 +59,8 @@ Mise à jour : 21/12/2026. Ce registre n'est pas une autorité de règles parall
 
 | PED-029 | 21/12/2026 | ACTIVE | Inventaire YAML seul exercé dès le début ; INI présenté en bref, sans TP redondant. | Précise PED-026 et R06 ; utiliser YAML par défaut localement, préserver les preuves INI ; aucun retrait catalogue, aucune refonte web autorisée par cette décision. | [PROJECT_RULES](../../PROJECT_RULES.md), [plan IaC](../pedagogy/IAC_ROADMAP.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md) |
 
+| PED-030 | 21/12/2026 | ACTIVE | Définition formelle du module après les premiers usages ping et setup ; repère final concis des modules utiles même non exercés. | Précise PED-025 (placement de l'explication formelle et synthèse en fin de parcours), maintient modules au besoin, PED-026, catalogue et gardes, sans nouveau TP ni changement web. | [PROJECT_RULES](../../PROJECT_RULES.md), [plan IaC](../pedagogy/IAC_ROADMAP.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md) |
+
 ## Mise à jour
 
 Ajouter une ligne unique pour une décision nouvelle (ID, date, portée, statut, autorité, décision remplacée/dépendance). Statuts : PROPOSÉE, ACTIVE, REMPLACÉE, CLOSE (autorisation ponctuelle terminée). Si remplacée, indiquer son successeur ; modifier la règle active et les documents concernés au même changement. Une proposition n'autorise aucune action. Une simple observation/test va dans le journal de recette, pas ici. En cas de conflit non résolu, demander arbitrage avant d'agir. Appliquer [le contrôle de clôture](../../PROJECT_ENTRYPOINT.md#3-à-la-clôture--transmettre-et-contrôler). Aucune donnée privée.

@@ -37,13 +37,15 @@ Mise à jour : 21/12/2026. Autorité [PROJECT_RULES](PROJECT_RULES.md) ; point d
 
 **Backlog pédagogique non prioritaire (PED-024, 21/12/2026) :** concevoir ultérieurement un cours transversal « Bibliothèques et dépendances logicielles » (bibliothèques, dépendances, versions, conflits, gestionnaires de paquets, isolation des environnements), à partir du besoin apparu dans A01. Le formateur envisage une matière SORIA « Programming » à créer et enrichir progressivement ; son nom, sa structure et son intégration restent à arbitrer après inventaire des cours existants. Aucun travail de conception, de création de matière/cours ou de publication autorisé maintenant ; aucun ajout au catalogue Ambient IT 21 h ni blocage de la revue Ansible. Reprise uniquement sur instruction distincte. [Dossier A01](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md).
 
-**Fil rouge Ansible (PED-025, 21/12) :** scénario expliqué et illustré en continuité avec SORIA Boutique Docker D06/D07 ; modules essentiels introduits au besoin, autres usages orientés en synthèse, pas de rejeu manuel redondant. Distinction administration des cibles Linux et automatisation Docker A08 ; scénario et ordre expressément approuvés, précontrôle des cibles A02 en cours ; file local réussi techniquement mais démarrage pédagogiquement rejeté, voir HANDOFF. [Plan IaC](docs/pedagogy/IAC_ROADMAP.md).
+**Fil rouge Ansible (PED-025, 21/12) :** scénario expliqué et illustré en continuité avec SORIA Boutique Docker D06/D07 ; modules essentiels introduits au besoin, autres usages orientés en synthèse, pas de rejeu manuel redondant. Distinction administration des cibles Linux et automatisation Docker A08 ; scénario et ordre expressément approuvés, précontrôles A02 et facts de distribution A03 réussis selon retours ; file local réussi techniquement mais démarrage pédagogiquement rejeté, voir HANDOFF. [Plan IaC](docs/pedagogy/IAC_ROADMAP.md).
 
 **PED-027/028 :** préparation des trois cibles Ansible hors cours par le formateur, recette manuelle réussie, reprise pédagogique immédiate, outils Support CP07 au backlog ; CP00 propre, Docker disponible avant PREP, apprentissage des inventaires/SSH et automatisation Docker finale conservés. [Politique VM](docs/architecture/VM_SUPPORT.md).
 
 **PED-026 :** 630 min Docker et 630 min Ansible, QCM final compris ; Ansible essentiel, aucune obligation de huit pages ; regroupement possible après revue et accord de livraison, avancé éventuel au backlog. Exigences catalogue intactes, pas de nouveau chantier web maintenant.
 
 **PED-029 :** un seul inventaire exercé, YAML et configuration locale par défaut ; INI présenté brièvement, preuves techniques antérieures conservées. Pas de duplication des TP ni changement web maintenant.
+
+**PED-030 :** définition formelle du module après les premiers usages ping/setup sur le fil rouge ; synthèse finale légère des autres modules utiles, même non exercés, sans TP supplémentaire.
 
 ## Contraintes et budget
 
