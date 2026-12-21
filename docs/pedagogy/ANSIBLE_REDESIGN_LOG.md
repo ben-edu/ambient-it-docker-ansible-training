@@ -74,6 +74,50 @@
 
 **A02-08 — Reprise apprenant (PED-028, 21/12).** Le formateur confirme la priorité de conception/enseignement, scripts CP07 au backlog. Dev d2e492b vérifié ; atelier A02 contient encore la préparation Docker et le téléchargement d'inventaires, à retirer du chemin de classe lors de la refonte. Démarrer par le besoin réel : créer ultérieurement deux serveurs web derrière un proxy, les cibler séparément ou ensemble. Schéma administration (contrôleur natif / SSH / trois cibles) distinct du flux HTTP futur ; profil mono-VM fourni, expliquer l'adresse loopback commune et les ports différents, profil machines indépendantes adaptable. Action courte d'identification (`cd ~/ansible-soria-lab`, `sudo docker --context default compose ps`), puis créer soi-même `inventory.ini` avec groupes proxies, web, parent lab et variables partagées (source canonique `labs/mono-vm-probe/inventory.ini`), interpréter toutes les lignes. Les paramètres SSH préétablis pointent vers les fichiers locaux ; identité et accès seront approfondis à l'étape suivante. Vérifier la structure via `ansible-inventory -i inventory.ini --graph` sans contact des hôtes ; résultat attendu seulement, pas encore de sortie formateur. YAML, ciblage, inventaire par défaut et ping/facts restent à couvrir. [Documentation officielle](https://docs.ansible.com/projects/ansible/latest/inventory_guide/intro_inventory.html). Aucun changement web ni nouveau script.
 
+**A02-09 — premier inventaire INI, preuve et retour visuel (21/12).** Sortie formateur de `ansible-inventory -i inventory.ini --graph` : `all`, `ungrouped` vide, `lab` parent de `proxies` (proxy) et `web` (web1/web2), DSA non bloquant. Confirmer hiérarchie correcte ; expliquer brièvement les deux groupes implicites, distinguer affichage de la structure et connexion. Le formateur demande expressément un schéma distinct de comparaison d'architectures : Docker choisi pour isoler plusieurs cibles Linux dans une seule VM pédagogique, pas une exigence d'Ansible ; mêmes rôles possibles sur des VM indépendantes, hôtes physiques ou instances cloud. Illustrer le flux SSH et non HTTP ; adapter inventaire, adresses, compte, port et prérequis au scénario. Il approuve la représentation de l'inventaire dans son principe, avec labels français (noms techniques inchangés). Les deux schémas suivants sont des références de conception, à intégrer lors de refonte autorisée, sans fixer le layout final.
+
+**Schéma distinct — même administration, différentes architectures**
+
+```mermaid
+flowchart TB
+  subgraph TP["Architecture du TP : une seule VM pédagogique"]
+    direction TB
+    C["Nœud de contrôle : Ansible installé dans la VM"]
+    subgraph D["Docker : trois cibles Linux (SSH + Python)"]
+      P["proxy — Conteneur"]
+      W1["web1 — Conteneur"]
+      W2["web2 — Conteneur"]
+    end
+    C -->|"SSH 127.0.0.1:22211"| P
+    C -->|"SSH 127.0.0.1:22212"| W1
+    C -->|"SSH 127.0.0.1:22213"| W2
+  end
+  subgraph ALT["Exemple alternatif : hôtes Linux indépendants"]
+    direction TB
+    C2["Nœud de contrôle : poste ou VM Ansible"]
+    P2["proxy — Machine virtuelle"]
+    W12["web1 — Instance cloud"]
+    W22["web2 — Serveur physique"]
+    C2 -->|"SSH réseau"| P2
+    C2 -->|"SSH réseau"| W12
+    C2 -->|"SSH réseau"| W22
+  end
+```
+
+**Schéma Inventory — conserver le modèle approuvé, franciser les libellés**
+
+```mermaid
+flowchart TB
+  I["Inventaire — inventory.ini"] --> L["Groupe lab"]
+  L --> P["Groupe proxies"]
+  L --> W["Groupe web"]
+  P --> H["proxy"]
+  W --> H1["web1"]
+  W --> H2["web2"]
+```
+
+Groupes implicites `all` et `ungrouped` expliqués dans l'interprétation de la sortie sans alourdir le schéma de groupes métier. Étape suivante proposée : contrôler le ciblage de `web` et `lab` via `ansible -i inventory.ini <groupe> --list-hosts`, avant toute exécution distante. Attendre sortie. Aucun changement de site ni script Support.
+
 ### Suivi de livraison (à compléter à la fin de la revue)
 
 - Source finale relue : non encore déterminée.

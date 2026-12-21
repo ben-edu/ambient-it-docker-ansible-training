@@ -200,6 +200,11 @@ Mise à jour : 21/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Formateur confirme la demande de reprendre immédiatement le contenu de classe après PREP manuel. Les scripts Support CP07 restent au backlog, à reprendre sur instruction distincte, non prérequis. Source dev `d2e492b8e3b95a447fd4b1e41494bd6ad1fa6f24` vérifiée, MDX A02 et atelier relus ; la préparation Docker et le téléchargement d'inventaires de la version actuelle ne seront pas des activités de classe.
 - Première séquence A02 proposée : besoin et schéma de gestion du service SORIA Boutique, cibles fournies avec paramètres de connexion, entrée dans le dossier, `compose ps` pour identifier seulement, rédaction d'un inventaire INI (proxies/web/lab et variables de connexion communes issues du lab), puis `ansible-inventory -i inventory.ini --graph` pour vérifier la structure sans SSH. Explication des alias/groupes et paramètres, profil hôtes indépendants distingué, test non encore réalisé ; attendre retour avant ciblage/SSH. Documentation officielle Ansible : https://docs.ansible.com/projects/ansible/latest/inventory_guide/intro_inventory.html. Pas de modification web, ni script, ni nouvelle preuve VM.
 
+## 21/12/2026 — A02 : structure INI confirmée par Ansible
+
+- Sortie du formateur : `ansible-inventory -i inventory.ini --graph` affiche `all`, `ungrouped` vide, `lab` avec `proxies` → `proxy` et `web` → `web1`, `web2`. Avertissement de dépréciation DSA non bloquant. Preuve de parsing des groupes et hôtes INI, pas des variables résolues, de connexion ou d'exécution distante. Aucune nouvelle preuve Compose requise.
+- Retour pédagogique : schéma autonome distinguant la VM de formation unique avec conteneurs des autres topologies possibles (VM indépendantes ou hôtes physiques/cloud) ; Docker est ici un choix pédagogique, pas un prérequis Ansible classique. Schéma inventaire proposé approuvé dans son principe, labels en français. Représentations consignées dans le dossier, aucune modification du site. Contrôle de ciblage web puis lab via `--list-hosts` proposé, résultat à recevoir.
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
