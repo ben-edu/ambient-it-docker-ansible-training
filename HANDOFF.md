@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**PED-023 — Ansible (1/8), prochaine micro-séquence : corriger le PATH du shell courant.** Sorties formateur : lien `~/.local/bin/ansible` valide vers le venv pipx, exécution directe Core 2.21.7 / Python 3.12.3 réussie ; `~/.local/bin` absent du PATH. Diagnostic confirmé, avertissement DSA non bloquant. Demander `export PATH="$HOME/.local/bin:$PATH"`, puis `command -v ansible` et `ansible --version` ; attendre les sorties avant le contrôle de persistance (nouveau shell) et le test local. Ne pas réinstaller Core par APT. [Dossier évolutif](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) actualisé ; refonte web à la fin de la leçon.
+**PED-023 — Ansible (1/8), prochaine micro-séquence : vérifier la persistance du PATH.** Après correction du PATH courant, les sorties formateur confirment `command -v ansible` → `~/.local/bin/ansible` et `ansible --version` → Core 2.21.7 / Python 3.12.3 ; avertissement DSA non bloquant. Ouvrir un terminal neuf depuis le bureau (ou une nouvelle connexion indépendante), sans hériter de l'export manuel ; vérifier `command -v ansible` et `ansible --version`. Attendre les résultats avant éventuelle correction persistante et test local. Ne pas réinstaller Core par APT. Le formateur réaffirme A01-05 : sélection guidée selon OS/hôte et documentation officielle, Ubuntu profil TP et non obligation. [Dossier évolutif](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) actualisé ; aucun changement web avant fin de revue.
 
 ## État courant
 
