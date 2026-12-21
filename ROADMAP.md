@@ -43,6 +43,8 @@ Mise à jour : 21/12/2026. Autorité [PROJECT_RULES](PROJECT_RULES.md) ; point d
 
 **PED-026 :** 630 min Docker et 630 min Ansible, QCM final compris ; Ansible essentiel, aucune obligation de huit pages ; regroupement possible après revue et accord de livraison, avancé éventuel au backlog. Exigences catalogue intactes, pas de nouveau chantier web maintenant.
 
+**PED-029 :** un seul inventaire exercé, YAML et configuration locale par défaut ; INI présenté brièvement, preuves techniques antérieures conservées. Pas de duplication des TP ni changement web maintenant.
+
 ## Contraintes et budget
 
 - Le blocage CI Linux de `167ffaca` a été levé par `a3096351` (Jenkins #402, trois Actions success, SHA staging contrôlé). D04 : première révision rejetée ; atelier guidé repensé selon retour et autorisation du formateur. Présentation de la seconde version appréciée, progression à reprendre ; aperçu HTML privé §§01–03 non validé ; Design Kit privé Google AI Studio livré, refonte directe transitoire 4ad75de4 puis export Google reçu et approuvé (PED-010), nouveau gabarit de référence des contenus apprenants. D04 intégré sur staging dev 68c1f809 (#407), CI et rendu vérifiés, conformité au modèle Google confirmée par le formateur ; TP D04 déclaré réussi par le formateur le 16/12 (commandes OK, sorties/durées et justificatifs CP02 non transmis) ; priorité D05–D08 puis refonte D01–D03 (PED-011, voir HANDOFF et journal). Pas de nouveau prérequis Linux ou visite imposée. L'ancien audit de divergence main est historique ; relever le delta exact avant promotion.

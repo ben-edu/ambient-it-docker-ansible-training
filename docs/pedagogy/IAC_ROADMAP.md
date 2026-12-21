@@ -22,6 +22,8 @@ Docker D01–D08 et page matière : supports web approuvés ; validation pratiqu
 
 **PED-025 — modules au fil d'un scénario expliqué et illustré.** Le formateur confirme la continuité pédagogique Docker D06/D07 et Ansible : reprendre le service SORIA Boutique (HAProxy + deux Nginx), distinguer les flux HTTP, l'administration par SSH des cibles Linux et, à la fin, l'automatisation des objets Docker par API. Pas de rejeu des TP Docker ni de démonstration manuelle préalable pour chaque module. Enseigner les modules principaux au moment où ils résolvent un besoin du scénario ; repère final léger besoin→module pour les autres usages. Un ou plusieurs schémas répondent aux besoins réels de compréhension. Le [fil rouge](ANSIBLE_REDESIGN_LOG.md) et son ordre sont expressément approuvés ; détails des actions à préciser et valider leçon par leçon, sans ajouter artificiellement de TP ou réduire le catalogue ni dupliquer les cours. A01 contrôle local et définition du scénario avant pratique (file local réussi mais maintien pédagogique non approuvé), A02 inventaires/SSH, A03 ad hoc/facts, A04–A07 configuration et évolutions, A08 Docker via API. Préserver les profils et les limites de sécurité, R09 build image, aucun changement web avant fin de revue. 
 
+**PED-029 — inventaire :** YAML dès l'ouverture comme seul format exercé, groupes/ciblage/variables et source par défaut locale sur ce même fichier ; exemple bref INI pour reconnaissance. Conserver essais INI du formateur, sans TP répété ni réduction de la couverture catalogue.
+
 ## Parcours Ansible (8 sources historiques en revue, granularité finale libre selon PED-026)
 | N° | Leçon | État au 20/12 | Priorité pédagogique en classe (à affiner avant et après recette) |
 |---|---|---|---|

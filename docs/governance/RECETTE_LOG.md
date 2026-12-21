@@ -230,6 +230,11 @@ Mise à jour : 21/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Sortie du formateur en réponse à `ansible-inventory -i inventory.yml --graph` : groupe all, ungrouped vide, lab avec proxies→proxy et web→web1/web2 ; même structure que l'INI, avertissement DSA non bloquant. Ni résolution de toutes les variables ni accès Ansible via YAML attestés par ce graphe.
 - Le formateur questionne la double manipulation INI/YAML dans le budget 630 min. Catalogue interne relu : inventaires, inventaire par défaut, ciblage nécessaires ; pas de double exercice de format prescrit. L'objectif de la page actuelle couvre les deux formats, mais PED-026 autorise recentrage sans réduction catalogue. Recommandation : YAML d'emblée comme seul format exercé, bref exemple INI pour reconnaissance/consultation, conserver preuve INI de conception sans l'imposer aux stagiaires, choisir YAML par défaut si approuvé. Attendre arbitrage ; pas de changement web ou configuration dans ce tour.
 
+## 21/12/2026 — PED-029, transition A02 vers A03 : YAML et facts
+
+- Suite demandée par le formateur après recommandation A02-14 : retenir YAML seul pratiqué dès le début, INI reconnu par un exemple bref. Ne pas supprimer les preuves INI, ni rejouer le ping. L'ajustement du choix local `inventory = inventory.yml` dans `ansible.cfg` concerne la VM de recette de cette transition, pas une double manipulation apprenant.
+- Action proposée suivante : `ansible lab -m setup -a 'filter=ansible_distribution*'` après cet ajustement. Besoin du scénario : connaître la distribution/version réelle avant de gérer les paquets des trois cibles. Le module setup relève les facts, le filtre limite les clés retournées de premier niveau ; pas de modification de configuration cible attendue. Aucune nouvelle sortie VM, ni validation d'accès via YAML, ni collecte attestée, ni durée mesurée. Attendre résultat. Référence officielle : https://docs.ansible.com/projects/ansible-core/2.21/collections/ansible/builtin/setup_module.html. Aucun changement web ou outil Support.
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
