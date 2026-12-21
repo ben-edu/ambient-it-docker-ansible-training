@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**PED-023 — Ansible (1/8), prochaine micro-séquence : contrôler les CLI et la documentation du premier module.** Suite à la demande de terminal neuf sans export manuel, le formateur transmet `command -v ansible` → `~/.local/bin/ansible` et version Core 2.21.7 / Python 3.12.3 ; résolution dans ce nouveau contexte présumée selon la consigne (pas de preuve de redémarrage). Avertissement DSA non bloquant. Contrôler `ansible-playbook --version` et `ansible-doc ansible.builtin.ping` (quitter avec q si lecteur), expliquer brièvement module et différence ping/ICMP ; attendre les sorties avant le test local A01 étape 06B. [Dossier évolutif](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) actualisé ; aucun changement web avant fin de revue.
+**PED-023 — Ansible (1/8), prochaine micro-séquence : première exécution locale (étape 06B).** Sorties formateur : `ansible-playbook --version` confirme Core 2.21.7 dans le venv pipx et `ansible-doc ansible.builtin.ping` affiche le module et l'option data (pong par défaut). DSA non bloquant. Quitter le lecteur avec q si besoin ; expliquer cible, inventaire en ligne (virgule), connexion locale et module, puis demander `ansible -i localhost, localhost -c local -m ansible.builtin.ping`. Attendre la sortie réelle avant défi ou suite ; aucun SSH ni ICMP testé. [Dossier évolutif](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) actualisé ; aucun changement web avant fin de revue.
 
 ## État courant
 

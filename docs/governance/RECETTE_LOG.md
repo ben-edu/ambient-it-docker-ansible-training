@@ -135,6 +135,11 @@ Mise à jour : 21/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - En réponse à la consigne d'ouvrir un terminal indépendant depuis le bureau sans relancer l'export, le formateur transmet `command -v ansible` → `~/.local/bin/ansible` et `ansible --version` → Core 2.21.7, Python 3.12.3 du venv, Jinja 3.1.6, PyYAML 6.0.5. Avertissement DSA non bloquant, aucun fichier de configuration détecté. Résultat positif de la commande ; nouveau contexte présumé d'après la consigne, aucun redémarrage testé ni preuve du fichier de démarrage modifié. Pas de nouvelle installation.
 - Source A01 étape 06 relue au dev d2e492b inchangé : contrôle des CLI et documentation (`ansible-playbook --version`, `ansible-doc ansible.builtin.ping`), puis première exécution locale séparée. [Documentation officielle du module ping](https://docs.ansible.com/projects/ansible-core/2.21/collections/ansible/builtin/ping_module.html) et [ansible-doc](https://docs.ansible.com/projects/ansible-core/2.21/cli/ansible-doc.html) relues ; introduire le module au moment de son usage, distinguer test Ansible et ICMP. Aucun résultat de documentation ou d'exécution de module encore reçu, aucun PASS final A01, pas de modification web.
 
+## 21/12/2026 — A01, vérification des CLI et documentation du module ping
+
+- Sorties du formateur : `ansible-playbook --version` → Core 2.21.7, exécutable `~/.local/bin/ansible-playbook`, Python 3.12.3 du venv pipx, Jinja 3.1.6, PyYAML 6.0.5, config file None. `ansible-doc ansible.builtin.ping` affiche le module installé dans le venv, sa finalité, la distinction avec ICMP et l'option data (chaîne, pong par défaut). Avertissement DSA constaté sans échec des deux commandes. Aucune exécution de playbook ni de module par ces vérifications.
+- Source étape 06B vérifiée au dev d2e492b : première commande locale `ansible -i localhost, localhost -c local -m ansible.builtin.ping`. Expliquer les arguments en amont et interpréter la sortie réelle ; aucune preuve de ce test, ni de SSH distant ni PASS CP06/A01. Aucun changement de site.
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
