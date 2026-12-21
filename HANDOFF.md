@@ -4,7 +4,7 @@
 
 ## Point de reprise immédiat
 
-**PED-023 — Ansible (1/8), prochaine micro-séquence : première exécution locale (étape 06B).** Sorties formateur : `ansible-playbook --version` confirme Core 2.21.7 dans le venv pipx et `ansible-doc ansible.builtin.ping` affiche le module et l'option data (pong par défaut). DSA non bloquant. Quitter le lecteur avec q si besoin ; expliquer cible, inventaire en ligne (virgule), connexion locale et module, puis demander `ansible -i localhost, localhost -c local -m ansible.builtin.ping`. Attendre la sortie réelle avant défi ou suite ; aucun SSH ni ICMP testé. [Dossier évolutif](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) actualisé ; aucun changement web avant fin de revue.
+**PED-023 — Ansible (1/8), prochaine micro-séquence : arbitrer l'introduction pédagogique des modules, sans avancer.** Test local réel `ansible -i localhost, localhost -c local -m ansible.builtin.ping` réussi : SUCCESS, changed:false, pong, interpréteur découvert /usr/bin/python3.12 ; avertissements DSA et découverte non bloquants. Le formateur juge l'entrée par ping trop abstraite pour comprendre les modules et demande de rester sur ce point. Proposition à discuter : distinguer fin de validation technique (ping) et première action métier observable dans le scénario HAProxy/Nginx, dossier de travail utilisateur dédié via module file ; comparer besoin/état, commande manuelle, paramètres, exécution locale et résultat. Aucun nouveau TP autorisé ni exécuté ; attendre l'arbitrage du formateur avant toute suite, défi ou modification web. [Dossier évolutif](docs/pedagogy/ANSIBLE_REDESIGN_LOG.md) actualisé.
 
 ## État courant
 
