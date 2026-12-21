@@ -155,6 +155,11 @@ Mise à jour : 21/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Le formateur fixe 1,5 jour pour Docker et autant pour Ansible, refuse un nombre imposé de huit pages et une couverture exhaustive ; socle essentiel, avancé éventuel plus tard. Décision enregistrée et portée catalogue préservée (630 min chacun sur 21 h, QCM final dans le dernier créneau). Trois créneaux proposés, minutage réel non mesuré. Aucune refonte de site ni création de cours avancé.
 - Sources A01 MDX et atelier, A02 MDX et atelier relues au dev d2e492b inchangé. Première commande file sur un nouveau répertoire privé `~/ansible-soria-lab` proposée après vérification d'absence, sans sudo ; A02 exige actuellement ce répertoire neuf et mkdir 700, adaptation de continuité à examiner lors de sa revue. Documentations officielles Ansible file/ad hoc consultées. Aucune sortie nouvelle, exécution ni test VM attesté ; attente du retour.
 
+## 21/12/2026 — A01, preuve file et retour critique
+
+- Sortie du formateur : `ansible -i localhost, localhost -c local -m ansible.builtin.file -a "path='$HOME/ansible-soria-lab' state=directory mode=0700"` → localhost CHANGED, changed:true, state:directory, mode:0700, uid/gid 1000, propriétaire/groupe compte local, Python découvert /usr/bin/python3.12 ; avertissements DSA et découverte non bloquants. Aucun résultat de ls préalable ni preuve du contenu vide, aucune deuxième exécution ou preuve d'idempotence. Ne pas inférer validation A01.
+- Le formateur rejette l'entrée pédagogique par ce seul exemple même commenté ; demande retour à la définition précise du scénario avant manipulations, schémas, puis interprétation claire des commandes liée au besoin. Précision de PED-025/026, consignée A01-13/14 ; scénario SORIA Boutique proposé (service HTTP cible, contrôle SSH, deux profils de cibles, automatisation Docker en fin de parcours) à approuver. File local reste résultat technique, pas un exemple pédagogique validé ; aucune nouvelle commande, modification web ou intervention VM par l'assistant.
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
