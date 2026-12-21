@@ -66,6 +66,8 @@
 
 **A02-04 — PREP manuel : build de classe attesté (21/12).** Sortie du formateur : image `soria-ansible-class:local` ID `6b053221b171` construite et listée (196 MB disque, 48,4 MB contenu). Extrait limité à la fin du build, donc pas de preuve directe de clé ou de l'adaptation Compose. Vérifier la configuration et la clé publique, la disponibilité des ports et l'absence de collision des nouvelles ressources avant démarrage des trois services, sans rebuild, puis relever l'état des conteneurs. Ancien projet inchangé dans le périmètre prévu ; pas de démarrage simultané sur les mêmes ports. Pas encore de preuve d'accès SSH, de préparation complète ni de recette CP07. Cette manipulation est réservée au formateur selon PED-027 ; aucune nouvelle activité Docker pour apprenant ni changement du site.
 
+**A02-05 — PREP manuel : démarrage du lab de classe (21/12).** Retour `compose up` et `ps -a` du formateur : réseau soriaansibleclass_lab Created, les trois cibles proxy/web1/web2 Started et Up au contrôle immédiat, image classe et ports loopback 22211/22212/22213 vers 22 plus 28083 vers 80 proxy confirmés. Pas encore de preuve SSH/HTTP ou de stabilité. Préparer la confiance SSH locale selon le modèle A02 (source dev d2e492b) : clés hôtes par le canal Docker de confiance, vérifier trois empreintes distinctes, config locale StrictHostKeyChecking yes, puis tests SSH de hostname, Python et sudo non interactif sur chaque cible. À réaliser par le formateur en PREP cette fois, préserver apprentissage/contrôles SSH et inventaires en classe. Pas de déploiement applicatif ni de modification web, ni scripts CP07 avant résultat manuel complet.
+
 ### Suivi de livraison (à compléter à la fin de la revue)
 
 - Source finale relue : non encore déterminée.

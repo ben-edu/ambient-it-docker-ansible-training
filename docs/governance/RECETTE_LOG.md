@@ -180,6 +180,11 @@ Mise à jour : 21/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Extrait de sortie du formateur : image nommée `docker.io/library/soria-ansible-class:local`, unpack terminé, `image ls` affiche `soria-ansible-class:local` ID `6b053221b171`, 196 MB d'espace disque, 48,4 MB de contenu. Build de la nouvelle image attesté ; l'extrait ne montre pas les gardes précédentes, la création de clé ni la configuration Compose. Aucun up ni SSH attestés.
 - Démarrage proposé après contrôles de configuration, présence de clé publique, absence de ressources nouvelles en collision et de réoccupation des quatre ports loopback ; `compose up -d --no-build` puis `compose ps -a` dans le dossier dédié. Ne pas modifier/démarrer l'ancien projet, ni les autres ressources Docker. Attendre la sortie ; PREP manuel et CP07 non validés, pas de nouveau script ni modification site/VM participants.
 
+## 21/12/2026 — CP07 manuel : démarrage des trois cibles attesté
+
+- Sortie du formateur : `up 4/4`, réseau `soriaansibleclass_lab` Created ; trois conteneurs `soriaansibleclass-proxy-1`, `soriaansibleclass-web1-1`, `soriaansibleclass-web2-1` Started et Up au contrôle immédiat, tous image `soria-ansible-class:local`. Publications constatées : 127.0.0.1:22211→22 proxy, :22212→22 web1, :22213→22 web2 et :28083→80 proxy. Ne prouve ni disponibilité SSH/HTTP, ni stabilité, ni état des autres projets après l'opération. Aucun ancien projet ciblé par la commande.
+- Contrôle suivant proposé sur la seule classe : récupérer les clés publiques hôtes via `compose exec`, vérifier leurs trois identités distinctes sans désactiver la vérification SSH, créer configuration SSH locale stricte et vérifier authentification, hostname, Python et sudo sans mot de passe sur les trois cibles. Ne pas précréer inventaires ni déployer les applications. Attendre sortie ; PREP et CP07 encore ouverts, sans nouveau script ni changement web.
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
