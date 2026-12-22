@@ -311,6 +311,11 @@ Mise à jour : 22/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Sortie formateur : `ansible-playbook site.yml --syntax-check`, `playbook: site.yml`, avertissement DSA non bloquant, aucune erreur de syntaxe rapportée. Ce contrôle n'exécute pas les tasks et n'atteste pas leur succès ou leur idempotence.
 - Exécution réelle `ansible-playbook site.yml` proposée pour observer les résultats par hôte ; attendre sortie. Le cache APT peut évoluer même avec le paquet présent. Aucun nouveau retour d'exécution VM, aucune modification web, CP07/08 ouverts. [Dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md).
 
+## 22/12/2026 — A04-09 : exécution sans modification rapportée
+
+- PLAY RECAP transmis par le formateur après demande d'exécution de site.yml : web1 et web2 chacun `ok=5 changed=0 unreachable=0 failed=0 skipped=0 rescued=0 ignored=0`. Succès rapporté sur état préexistant ; observable de convergence, pas une recette à froid, pas de détail des tâches ni de mesure pédagogique.
+- Expliquer idempotence et intégrer dans le fichier complet site.yml un contrôle URI final simple (GET local sur chaque backend, status 200 par défaut). Attendre retour réel : ok=6 par hôte attendu si succès, changement possible du cache APT. Identité HTTP locale déjà attestée A04-05, nouvelle vérification limitée à disponibilité ; proxy non testé. CP07/08 ouverts, site inchangé. [Dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md).
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
