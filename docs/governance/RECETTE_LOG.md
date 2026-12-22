@@ -296,6 +296,11 @@ Mise à jour : 22/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Build Astro/MDX isolé, six tests unitaires, six largeurs 1440→320, 11 copies exactes, inspecteurs, QCM/reset/score, rail persistant, aucune erreur JS ; captures relues. Core 2.21.7 : ciblages et ansible-doc apt OK ; invocation directe locale setup/stat OK ; CLI ad hoc local bloquée par RPC (Local RPC server did not start), clone Git intégral bloqué par TLS. [Repository validation #727](https://github.com/ben-edu/soria-academie-web/actions/runs/51010654829), [BTS production publication QA #196](https://github.com/ben-edu/soria-academie-web/actions/runs/51010654942) et [Jenkins dev #427](https://jenkins.proxbenovh.cloud/job/soria-academie-web/job/dev/427/display/redirect) success. Staging deploy-version.txt confirme d225e581c8eaeb1d0a65554af521bbcf13b50012 et build #427 ; HTML réel de la route contrôlé (ID, huit ancres, cinq questions, onze copies exactes, simulateur et mission). Rendu interactif testé seulement dans le harnais local.
 - Pas de test nouveau des cibles SSH, APT/Nginx ou diagnostic FAILED : preuves reçues le 21/12 maintenues, distinction extraits observés/résultats attendus. CP07/08 ouverts ; attendre l'approbation A03 avant A04. [Dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md).
 
+## 22/12/2026 — reprise de la pratique A04 (PED-032)
+
+- Instruction formateur : achever le contenu et l'apprentissage avant la refonte A04 ; revenir au point d'arrêt, HTTP local web1/web2 status 200 et identité de chaque backend prouvés le 21/12. A03 non explicitement approuvée ; aucune autorisation web A04/production ni changement global.
+- Sources projet et site dev d225e58 relues. Premier complément A04-06 proposé, tâche apt en tête du play web existant, vérification syntaxique, attendre retour formateur avant progression. Pas de nouvelle exécution ou preuve ni durée ; CP07/08 ouverts, HAProxy et rejeu restent à traiter. [Dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md).
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.

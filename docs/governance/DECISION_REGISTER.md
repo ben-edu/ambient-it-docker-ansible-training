@@ -63,6 +63,8 @@ Mise à jour : 21/12/2026. Ce registre n'est pas une autorité de règles parall
 
 | PED-031 | 21/12/2026 | ACTIVE | Définition formelle du module au premier ping local A01 ; simple rappel lors du ping distant et setup présenté comme nouveau module. | Remplace PED-030 à la demande du formateur, conserve repère final des autres modules utiles, PED-025/026, catalogue et gardes ; aucun nouveau TP ni changement web. | [PROJECT_RULES](../../PROJECT_RULES.md), [plan IaC](../pedagogy/IAC_ROADMAP.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md) |
 
+| PED-032 | 22/12/2026 | ACTIVE | Reprendre la pédagogie A04 après HTTP local attesté, compléter la revue et les manipulations avant refonte. | Précise PED-022/023/025/026 ; autorise la pratique A04 seule sur les cibles existantes, pas la refonte web, ni validation implicite A03, ni réorganisation globale, ni travaux Support. Vérifier les résultats par petites séquences ; demander validation avant refonte. | [PROJECT_RULES](../../PROJECT_RULES.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md), [ROADMAP](../../ROADMAP.md) |
+
 ## Mise à jour
 
 Ajouter une ligne unique pour une décision nouvelle (ID, date, portée, statut, autorité, décision remplacée/dépendance). Statuts : PROPOSÉE, ACTIVE, REMPLACÉE, CLOSE (autorisation ponctuelle terminée). Si remplacée, indiquer son successeur ; modifier la règle active et les documents concernés au même changement. Une proposition n'autorise aucune action. Une simple observation/test va dans le journal de recette, pas ici. En cas de conflit non résolu, demander arbitrage avant d'agir. Appliquer [le contrôle de clôture](../../PROJECT_ENTRYPOINT.md#3-à-la-clôture--transmettre-et-contrôler). Aucune donnée privée.
