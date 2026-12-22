@@ -301,6 +301,11 @@ Mise à jour : 22/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Instruction formateur : achever le contenu et l'apprentissage avant la refonte A04 ; revenir au point d'arrêt, HTTP local web1/web2 status 200 et identité de chaque backend prouvés le 21/12. A03 non explicitement approuvée ; aucune autorisation web A04/production ni changement global.
 - Sources projet et site dev d225e58 relues. Premier complément A04-06 proposé, tâche apt en tête du play web existant, vérification syntaxique, attendre retour formateur avant progression. Pas de nouvelle exécution ou preuve ni durée ; CP07/08 ouverts, HAProxy et rejeu restent à traiter. [Dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md).
 
+## 22/12/2026 — A04 : contenu réel de site.yml et règle PED-033
+
+- Le formateur fournit le contenu du playbook actuel : play web avec become true, template index.html.j2, validation nginx -t avec changed_when false, service nginx started use sysvinit. Le fichier correspond aux étapes historiques ; il ne constitue pas un nouveau résultat d'exécution.
+- PED-033 : toujours fournir la version complète de tout fichier à créer ou modifier dans les TP/supports, avec explication des changements. Nouvelle version complète de site.yml fournie avec apt en tête ; attente du résultat du syntax-check. Aucun test VM ni modification web nouveau. [Dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md).
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
