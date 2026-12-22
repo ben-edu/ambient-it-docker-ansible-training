@@ -1,6 +1,6 @@
 # Roadmap — Docker & Ansible
 
-Mise à jour : 21/12/2026. Autorité [PROJECT_RULES](PROJECT_RULES.md) ; point de reprise [HANDOFF](HANDOFF.md) ; preuves datées [RECETTE_LOG](docs/governance/RECETTE_LOG.md) ; corrections et critères [REVUE_INTERMEDIAIRE](docs/pedagogy/REVUE_INTERMEDIAIRE.md). Les jalons ne constituent pas des instructions concurrentes de HANDOFF.
+Mise à jour : 22/12/2026. Autorité [PROJECT_RULES](PROJECT_RULES.md) ; point de reprise [HANDOFF](HANDOFF.md) ; preuves datées [RECETTE_LOG](docs/governance/RECETTE_LOG.md) ; corrections et critères [REVUE_INTERMEDIAIRE](docs/pedagogy/REVUE_INTERMEDIAIRE.md). Les jalons ne constituent pas des instructions concurrentes de HANDOFF.
 
 ## Jalons et état
 
@@ -12,7 +12,7 @@ Mise à jour : 21/12/2026. Autorité [PROJECT_RULES](PROJECT_RULES.md) ; point d
 | Web Docker (8 leçons, modèle central 13 vues) | TERMINÉ : staging et TP de la version révisée confirmés par le formateur (PED-022, 21/12). Preuves détaillées/temps non exhaustifs et ancien browser QA non démontré résolu ; pas de rejeu imposé. Conducteurs, kit, finition et promotion distincts | [matrice apprenant](docs/pedagogy/SUPPORT_PARTICIPANT.md) |
 | Compléments Linux/Réseaux | Six compléments sur dev, Unix Socket refondu en atelier interactif via AI Studio, staging rapporté, [d2e492b](https://github.com/ben-edu/soria-academie-web/commit/d2e492b8e3b95a447fd4b1e41494bd6ad1fa6f24), deux Actions success ; TP socat non prouvé. Aucune nouvelle exigence catalogue | [inventaire](docs/pedagogy/SUPPORT_PARTICIPANT.md#références-canoniques-et-continuité-inter-matières--2112) |
 | Web introduction IaC + modèle Ansible (3 vues, 13 phases) | Introduction V3 approuvée #386 ; refonte PED-020 et page matière livrées sur staging selon formateur ; contrôle final ouvert (titre commun constaté). Modèle V2 approuvé #388, favicon corrigé #392 ; préserver | [architecture](docs/pedagogy/LEARNING_ARCHITECTURE_REDESIGN.md) |
-| Web Ansible 01–08 | PRIORITÉ : A01 refondue puis approuvée le 22/12 ; A02 seule autorisée et livrée sur dev [e581d2f](https://github.com/ben-edu/soria-academie-web/commit/e581d2f3cd6a82f4f5511f31971533331b6362eb), attente d'approbation avant A03. A03–A08 inchangés ; pratique historique suspendue à A04. | [IAC_ROADMAP](docs/pedagogy/IAC_ROADMAP.md) |
+| Web Ansible 01–08 | PRIORITÉ : A01 et A02 approuvées le 22/12 ; A03 seule autorisée puis livrée sur dev [d225e58](https://github.com/ben-edu/soria-academie-web/commit/d225e581c8eaeb1d0a65554af521bbcf13b50012), attente d'approbation avant A04. A04–A08 inchangés ; pratique historique suspendue à A04. | [IAC_ROADMAP](docs/pedagogy/IAC_ROADMAP.md) |
 | Revue intermédiaire catalogue | Audit documentaire effectué ; R01–R09 / T01–T08 / CP00–CP11 identifiés, suivi actif dans revue | [revue](docs/pedagogy/REVUE_INTERMEDIAIRE.md) |
 | Diagnostic VM & CP00 | A/B diagnostiquées ; préparation A rapportée, réserve sur preuve exhaustive ; base clonable non validée | [VM Support](docs/architecture/VM_SUPPORT.md) / [kit](labs/vm-support/README.md) |
 | Recette réelle à froid et conducteur V1 par leçon | Docker validé déclaré ; Ansible à vérifier durant revue. Refonte des conducteurs après les deux parcours, préférence AI Studio depuis zéro à confirmer ; garder références privées et contrat | [contrat oral](docs/pedagogy/SCRIPT_FORMATEUR_RULES.md) / [journal](docs/governance/RECETTE_LOG.md) |
@@ -41,9 +41,9 @@ Mise à jour : 21/12/2026. Autorité [PROJECT_RULES](PROJECT_RULES.md) ; point d
 
 **PED-027/028 :** préparation des trois cibles Ansible hors cours par le formateur, recette manuelle réussie, reprise pédagogique immédiate, outils Support CP07 au backlog ; CP00 propre, Docker disponible avant PREP, apprentissage des inventaires/SSH et automatisation Docker finale conservés. [Politique VM](docs/architecture/VM_SUPPORT.md).
 
-**PED-026 :** 630 min Docker et 630 min Ansible, QCM final compris ; Ansible essentiel, aucune obligation de huit pages ; regroupement possible après revue et accord de livraison, avancé éventuel au backlog. Exigences catalogue intactes ; A01 approuvée le 22/12, A02 seule livrée ensuite et approbation exigée avant A03. Proposition de découpage global encore à arbitrer.
+**PED-026 :** 630 min Docker et 630 min Ansible, QCM final compris ; Ansible essentiel, aucune obligation de huit pages ; regroupement possible après revue et accord de livraison, avancé éventuel au backlog. Exigences catalogue intactes ; A01 et A02 approuvées le 22/12, A03 refondue avec estimation de 50 min, approbation exigée avant A04. Proposition de découpage global encore à arbitrer.
 
-**PED-029 :** un seul inventaire exercé, YAML et configuration locale par défaut ; INI présenté brièvement, preuves techniques antérieures conservées. Pas de duplication des TP ; A02 intègre YAML seul, INI en reconnaissance brève, et attend l'approbation formateur.
+**PED-029 :** un seul inventaire exercé, YAML et configuration locale par défaut ; INI présenté brièvement, preuves techniques antérieures conservées. Pas de duplication des TP ; A02 intègre YAML seul, INI en reconnaissance brève, et a été approuvée par le formateur le 22/12.
 
 **PED-031 :** à la demande du formateur, définition formelle du module dès le premier ping local A01 (remplace PED-030), rappel sur ping distant et setup comme autre module ; synthèse finale légère des autres modules utiles, même non exercés, sans TP supplémentaire.
 

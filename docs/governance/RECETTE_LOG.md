@@ -1,6 +1,6 @@
 # Journal de recette et des livraisons
 
-Mise à jour : 21/12/2026. Registre factuel daté **non prescriptif** ; pas de commandes de reprise. [HANDOFF](../../HANDOFF.md) seul porte la prochaine action. Les résultats rapportés, preuves observées, tests simulés et sorties non reçues restent distincts. Aucune durée inventée, aucun contenu privé du conducteur. Les anciens journaux intégraux restent accessibles aux SHA épinglés ci-dessous.
+Mise à jour : 22/12/2026. Registre factuel daté **non prescriptif** ; pas de commandes de reprise. [HANDOFF](../../HANDOFF.md) seul porte la prochaine action. Les résultats rapportés, preuves observées, tests simulés et sorties non reçues restent distincts. Aucune durée inventée, aucun contenu privé du conducteur. Les anciens journaux intégraux restent accessibles aux SHA épinglés ci-dessous.
 
 ## Index des preuves et livraisons
 
@@ -288,6 +288,13 @@ Mise à jour : 21/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - SORIA dev [e581d2f](https://github.com/ben-edu/soria-academie-web/commit/e581d2f3cd6a82f4f5511f31971533331b6362eb), parent 2140f6f, six fichiers A02 uniquement ; main 2867e49d inchangé. Route/ID, draft:true et 65 min indicatives conservés. Retrait du chemin apprenant de la construction Docker et du double TP INI/YAML ; cibles fournies, YAML unique, ansible.cfg, ciblage, deux identités SSH, ping distant et diagnostics intégrés.
 - Build Astro isolé et navigateur à six largeurs réussis ; 17 copies exactes, interactions/quiz sans erreur. Deux profils d'inventaire lus avec Ansible Core 2.21.7 : graphes, sélections, variables effectives, source DEFAULT_HOST_LIST et HOST_KEY_CHECKING validés sans connexion distante. [Repository validation #726](https://github.com/ben-edu/soria-academie-web/actions/runs/50990364503), [BTS production publication QA #195](https://github.com/ben-edu/soria-academie-web/actions/runs/50990364586) et [Jenkins dev #426](https://jenkins.proxbenovh.cloud/job/soria-academie-web/job/dev/426/display/redirect) success. Staging `deploy-version.txt` confirme e581d2f3cd6a82f4f5511f31971533331b6362eb et build #426 ; HTML réel contrôlé (identité, mission, 5 questions, 17 copies exactes, simulateur, sécurité et YAML).
 - Aucune nouvelle preuve VM/SSH ni durée ; les sorties du 21/12 restent bornées. Attendre l'approbation A02 avant A03. [Dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md).
+
+## 22/12/2026 — validation A02 et livraison technique A03
+
+- Le formateur approuve explicitement A02 et autorise A03 seule ; pas de nouvelle autorisation A04, de refonte globale ni de reprise de la pratique.
+- SORIA dev [d225e58](https://github.com/ben-edu/soria-academie-web/commit/d225e581c8eaeb1d0a65554af521bbcf13b50012), parent e581d2f : cinq fichiers uniquement A03, main 2867e49d inchangé ; route, ID, draft:true, ancres/rail conservés, estimation 50 min non mesurée. Mission et schémas français, facts du groupe lab, apt/become sur groupe web uniquement, version Nginx, distinction FAILED/UNREACHABLE et CHANGED, relevé service_mgr, défi stat, QCM. Sources exactes vérifiées.
+- Build Astro/MDX isolé, six tests unitaires, six largeurs 1440→320, 11 copies exactes, inspecteurs, QCM/reset/score, rail persistant, aucune erreur JS ; captures relues. Core 2.21.7 : ciblages et ansible-doc apt OK ; invocation directe locale setup/stat OK ; CLI ad hoc local bloquée par RPC (Local RPC server did not start), clone Git intégral bloqué par TLS. [Repository validation #727](https://github.com/ben-edu/soria-academie-web/actions/runs/51010654829), [BTS production publication QA #196](https://github.com/ben-edu/soria-academie-web/actions/runs/51010654942) et [Jenkins dev #427](https://jenkins.proxbenovh.cloud/job/soria-academie-web/job/dev/427/display/redirect) success. Staging deploy-version.txt confirme d225e581c8eaeb1d0a65554af521bbcf13b50012 et build #427 ; HTML réel de la route contrôlé (ID, huit ancres, cinq questions, onze copies exactes, simulateur et mission). Rendu interactif testé seulement dans le harnais local.
+- Pas de test nouveau des cibles SSH, APT/Nginx ou diagnostic FAILED : preuves reçues le 21/12 maintenues, distinction extraits observés/résultats attendus. CP07/08 ouverts ; attendre l'approbation A03 avant A04. [Dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md).
 
 ## Archives immuables antérieures
 
