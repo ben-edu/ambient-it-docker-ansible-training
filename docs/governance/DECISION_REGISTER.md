@@ -69,7 +69,9 @@ Mise à jour : 21/12/2026. Ce registre n'est pas une autorité de règles parall
 
 | PED-034 | 22/12/2026 | ACTIVE | Frontière A04/Nginx et A05/HAProxy confirmée ; autorisation de refondre A04 seule sur dev/staging. | Clôture pratique PED-032, précise PED-022/023/025/026/033 ; HAProxy, HTTP externe, deux identités et rejeu pile complète à A05 sans exigence supprimée ; aucun changement A05 ni main, pas de recette à froid, CP07/08 ouverts ; approbation explicite A04 reçue, PED-035. | [PROJECT_RULES](../../PROJECT_RULES.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md), [plan](../pedagogy/IAC_ROADMAP.md) |
 
-| PED-035 | 22/12/2026 | ACTIVE | A04 refondue approuvée par le formateur, apprentissage pratique A05 autorisé. | Applique PED-022/023/025/026/033/034 : continuer site.yml, séquences courtes et retour réel ; pas de refonte A05, ni publication, kit Support, ni approbation implicite A03. CP07/08 ouverts. | [PROJECT_RULES](../../PROJECT_RULES.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md), [plan](../pedagogy/IAC_ROADMAP.md) |
+| PED-035 | 22/12/2026 | ACTIVE | A04 refondue approuvée par le formateur, apprentissage pratique A05 autorisé. | Applique PED-022/023/025/026/033/034 : continuer site.yml, séquences courtes et retour réel ; refonte A05 seulement après nouvel accord (PED-036), ni promotion, kit Support, ni approbation implicite A03. CP07/08 ouverts. | [PROJECT_RULES](../../PROJECT_RULES.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md), [plan](../pedagogy/IAC_ROADMAP.md) |
+
+| PED-036 | 22/12/2026 | ACTIVE | Après fin pratique A05-13, le formateur autorise explicitement la refonte complète A05 seule sur dev/staging. | Applique PED-022/023/025/026/033/034/035, levée bornée de l'interdiction web A05 ; preuves, catalogue et CP07/08/09 préservés, approbation A05 à obtenir. A06–A08, main, Support et conducteur hors périmètre. | [PROJECT_RULES](../../PROJECT_RULES.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md), [plan](../pedagogy/IAC_ROADMAP.md) |
 
 ## Mise à jour
 
