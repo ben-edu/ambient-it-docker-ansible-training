@@ -71,7 +71,9 @@ Mise à jour : 21/12/2026. Ce registre n'est pas une autorité de règles parall
 
 | PED-035 | 22/12/2026 | ACTIVE | A04 refondue approuvée par le formateur, apprentissage pratique A05 autorisé. | Applique PED-022/023/025/026/033/034 : continuer site.yml, séquences courtes et retour réel ; refonte A05 seulement après nouvel accord (PED-036), ni promotion, kit Support, ni approbation implicite A03. CP07/08 ouverts. | [PROJECT_RULES](../../PROJECT_RULES.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md), [plan](../pedagogy/IAC_ROADMAP.md) |
 
-| PED-036 | 22/12/2026 | ACTIVE | Après fin pratique A05-13, le formateur autorise explicitement la refonte complète A05 seule sur dev/staging. | Applique PED-022/023/025/026/033/034/035, levée bornée de l'interdiction web A05 ; preuves, catalogue et CP07/08/09 préservés, approbation A05 à obtenir. A06–A08, main, Support et conducteur hors périmètre. | [PROJECT_RULES](../../PROJECT_RULES.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md), [plan](../pedagogy/IAC_ROADMAP.md) |
+| PED-036 | 22/12/2026 | ACTIVE | Après fin pratique A05-13, le formateur autorise explicitement la refonte complète A05 seule sur dev/staging. | Applique PED-022/023/025/026/033/034/035, levée bornée de l'interdiction web A05 ; preuves, catalogue et CP07/08/09 préservés, approbation A05 à obtenir (relecture différée par PED-037). A06–A08, main, Support et conducteur hors périmètre de PED-036. | [PROJECT_RULES](../../PROJECT_RULES.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md), [plan](../pedagogy/IAC_ROADMAP.md) |
+
+| PED-037 | 22/12/2026 | ACTIVE | Autorisation explicite de refondre directement A06 seule, faute de temps pour relire A05. | Dérogation ponctuelle à PED-023/036, sans approbation implicite A05 ni recette A06 ; mêmes règles de scénario, fichiers complets, simplicité, preuves, catalogue et CP07/08/09. Dev/staging A06 seul ; A07–A08, promotion, Support et conducteur non autorisés. | [PROJECT_RULES](../../PROJECT_RULES.md), [dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md), [plan](../pedagogy/IAC_ROADMAP.md) |
 
 ## Mise à jour
 
