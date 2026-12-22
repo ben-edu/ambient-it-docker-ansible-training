@@ -316,6 +316,11 @@ Mise à jour : 22/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - PLAY RECAP transmis par le formateur après demande d'exécution de site.yml : web1 et web2 chacun `ok=5 changed=0 unreachable=0 failed=0 skipped=0 rescued=0 ignored=0`. Succès rapporté sur état préexistant ; observable de convergence, pas une recette à froid, pas de détail des tâches ni de mesure pédagogique.
 - Expliquer idempotence et intégrer dans le fichier complet site.yml un contrôle URI final simple (GET local sur chaque backend, status 200 par défaut). Attendre retour réel : ok=6 par hôte attendu si succès, changement possible du cache APT. Identité HTTP locale déjà attestée A04-05, nouvelle vérification limitée à disponibilité ; proxy non testé. CP07/08 ouverts, site inchangé. [Dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md).
 
+## 22/12/2026 — A04-10 : HTTP intégré réussi rapporté
+
+- Tâches Démarrer Nginx et Vérifier la réponse HTTP ok sur web1/web2 ; recap de site.yml chacun `ok=6 changed=0 unreachable=0 failed=0 skipped=0 rescued=0 ignored=0`. HTTP local intégré et absence de modification observés sur état préparé ; ni contrôle du corps lors de ce passage, ni proxy, ni recette à froid.
+- Dérive contrôlée proposée dans le lab : arrêt de Nginx sur web1 seul via service/sysvinit, puis si succès `ansible-playbook site.yml --check` (prévision du démarrage, tâches non compatibles skipped). Attendre retour, puis réparer avec site.yml ; relancer réellement si interruption pour restaurer le service. Aucun résultat de dérive, prévisualisation ou réparation encore attesté, CP07/08 ouverts, site inchangé. [Dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md).
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
