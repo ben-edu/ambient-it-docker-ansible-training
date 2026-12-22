@@ -306,6 +306,11 @@ Mise à jour : 22/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Le formateur fournit le contenu du playbook actuel : play web avec become true, template index.html.j2, validation nginx -t avec changed_when false, service nginx started use sysvinit. Le fichier correspond aux étapes historiques ; il ne constitue pas un nouveau résultat d'exécution.
 - PED-033 : toujours fournir la version complète de tout fichier à créer ou modifier dans les TP/supports, avec explication des changements. Nouvelle version complète de site.yml fournie avec apt en tête ; attente du résultat du syntax-check. Aucun test VM ni modification web nouveau. [Dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md).
 
+## 22/12/2026 — A04-08 : syntax-check réussi rapporté
+
+- Sortie formateur : `ansible-playbook site.yml --syntax-check`, `playbook: site.yml`, avertissement DSA non bloquant, aucune erreur de syntaxe rapportée. Ce contrôle n'exécute pas les tasks et n'atteste pas leur succès ou leur idempotence.
+- Exécution réelle `ansible-playbook site.yml` proposée pour observer les résultats par hôte ; attendre sortie. Le cache APT peut évoluer même avec le paquet présent. Aucun nouveau retour d'exécution VM, aucune modification web, CP07/08 ouverts. [Dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md).
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
