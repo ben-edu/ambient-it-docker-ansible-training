@@ -321,6 +321,11 @@ Mise à jour : 22/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Tâches Démarrer Nginx et Vérifier la réponse HTTP ok sur web1/web2 ; recap de site.yml chacun `ok=6 changed=0 unreachable=0 failed=0 skipped=0 rescued=0 ignored=0`. HTTP local intégré et absence de modification observés sur état préparé ; ni contrôle du corps lors de ce passage, ni proxy, ni recette à froid.
 - Dérive contrôlée proposée dans le lab : arrêt de Nginx sur web1 seul via service/sysvinit, puis si succès `ansible-playbook site.yml --check` (prévision du démarrage, tâches non compatibles skipped). Attendre retour, puis réparer avec site.yml ; relancer réellement si interruption pour restaurer le service. Aucun résultat de dérive, prévisualisation ou réparation encore attesté, CP07/08 ouverts, site inchangé. [Dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md).
 
+## 22/12/2026 — A04-11 : prévisualisation de dérive rapportée
+
+- Retour formateur du check mode : Démarrer Nginx ok web2, changed web1 ; URI skipped sur les deux ; recap web1 `ok=4 changed=1 skipped=2`, web2 `ok=4 changed=0 skipped=2`, autres compteurs à zéro. Sortie de la commande d'arrêt non transmise. Prévision conforme, ni correction réelle ni disponibilité HTTP nouvelle attestée ; second skipped cohérent avec command sans creates/removes, ligne non fournie.
+- Réparation proposée immédiatement par `ansible-playbook site.yml` sans --check ; attendre retour réel du démarrage, URI et recap. État de service web1 à restaurer ; aucun nouveau changement web, CP07/08 ouverts, pas de recette à froid. [Dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md).
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
