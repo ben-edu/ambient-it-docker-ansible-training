@@ -326,6 +326,11 @@ Mise à jour : 22/12/2026. Registre factuel daté **non prescriptif** ; pas de c
 - Retour formateur du check mode : Démarrer Nginx ok web2, changed web1 ; URI skipped sur les deux ; recap web1 `ok=4 changed=1 skipped=2`, web2 `ok=4 changed=0 skipped=2`, autres compteurs à zéro. Sortie de la commande d'arrêt non transmise. Prévision conforme, ni correction réelle ni disponibilité HTTP nouvelle attestée ; second skipped cohérent avec command sans creates/removes, ligne non fournie.
 - Réparation proposée immédiatement par `ansible-playbook site.yml` sans --check ; attendre retour réel du démarrage, URI et recap. État de service web1 à restaurer ; aucun nouveau changement web, CP07/08 ouverts, pas de recette à froid. [Dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md).
 
+## 22/12/2026 — A04-12 : correction ciblée rapportée réussie
+
+- Retour formateur de l'exécution réelle : Démarrer Nginx ok web2, changed web1 ; URI ok sur les deux ; recap web1 `ok=6 changed=1`, web2 `ok=6 changed=0`, tous autres compteurs à zéro. Correction ciblée et contrôle HTTP local attestés selon sortie ; aucun rejeu post-réparation, froid, proxy ni durée. Rejeu convergé sur état conforme déjà rapporté A04-09.
+- Proposition à arbitrer : terminer A04 par ce TP Nginx, poursuivre HAProxy en A05 avec le même playbook, sans supprimer exigence catalogue ni répéter inutilement Nginx ; intégrer contrôle de rejeu de la pile complète et --diff pertinent sur fichier non sensible. Si HAProxy conservé dans A04, poursuivre pratique avant refonte. Attendre accord du formateur, CP07/08 ouverts ; aucune modification web. [Dossier](../pedagogy/ANSIBLE_REDESIGN_LOG.md).
+
 ## Archives immuables antérieures
 
 - [HANDOFF intégral](https://github.com/ben-edu/ambient-it-docker-ansible-training/blob/2dbf526ca1a9990e68d5244658438d4b9379c705/HANDOFF.md) : historique des décisions, VM, D02/D03/D04, preuves et anciennes reprises.
