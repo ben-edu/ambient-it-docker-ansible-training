@@ -1,6 +1,6 @@
 # Lot de récupération — 26/12/2026
 
-Statut : le diagnostic initial a été transmis ; son rapport indique une base locale incomplète et altérée, sans Git ni accès aux blobs privés. Le prompt de diagnostic ci-dessous est conservé comme trace historique, ne pas le rejouer sur cet espace. Le prompt de récupération révisé reste bloqué dans AI Studio tant que la base saine et les sources originales ne sont pas disponibles et vérifiées. Proposition privilégiée (à autoriser séparément) : réintégration sélective externe sur une branche de lot issue du dev sain, contrôle CI et PR, puis import propre. Aucun push direct AI Studio autorisé.
+Statut : **historique, ne pas transmettre à AI Studio.** Le diagnostic initial rapporte une base locale incomplète et altérée ; le formateur a autorisé la récupération externe SITE-006. Les sources des trois travaux sont réintégrées sur la branche de lot, [PR site #103](https://github.com/ben-edu/soria-academie-web/pull/103), non fusionnée. Attendre la CI, l'accord et le contrôle staging après fusion avant de créer un environnement AI Studio propre. Le protocole technique permanent reste pertinent ; ne pas réexécuter la récupération dans AI Studio et ne pas effectuer de push direct.
 
 # Diagnostic et réparation ciblée du Pull — historique, déjà transmis
 
